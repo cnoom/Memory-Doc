@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="73" result="Passed" total="73" passed="73" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="1.6858905">
+  <test-suite type="TestSuite" id="1000" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="73" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="1.685891" total="73" passed="73" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1084" name="MemoryRouge.Tests.EditMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.EditMode.dll" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="1.673799" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="27580" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1085" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="1.673323" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1086" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="1.672873" total="72" passed="72" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1002" name="ArtImportGuardTests" fullname="MemoryRouge.Tests.ArtImportGuardTests" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.670160" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1009" name="Addressables_正式精灵和两字体_地址为完整路径" fullname="MemoryRouge.Tests.ArtImportGuardTests.Addressables_正式精灵和两字体_地址为完整路径" methodname="Addressables_正式精灵和两字体_地址为完整路径" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="321551093" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.060082" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="Importer_公共参数_全量达标" fullname="MemoryRouge.Tests.ArtImportGuardTests.Importer_公共参数_全量达标" methodname="Importer_公共参数_全量达标" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="1934111464" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.070044" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="Importer_类别参数_压缩与maxSize按C2表" fullname="MemoryRouge.Tests.ArtImportGuardTests.Importer_类别参数_压缩与maxSize按C2表" methodname="Importer_类别参数_压缩与maxSize按C2表" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="2086909171" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.004053" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="九宫格_slice十一项换算留痕_其余零边距" fullname="MemoryRouge.Tests.ArtImportGuardTests.九宫格_slice十一项换算留痕_其余零边距" methodname="九宫格_slice十一项换算留痕_其余零边距" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="1306034680" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.005374" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="准入_V02组合底图不入键集且不在正式目录" fullname="MemoryRouge.Tests.ArtImportGuardTests.准入_V02组合底图不入键集且不在正式目录" methodname="准入_V02组合底图不入键集且不在正式目录" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="262630073" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.002077" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="字体_三件套在库且TMP默认字体指向MapleMono" fullname="MemoryRouge.Tests.ArtImportGuardTests.字体_三件套在库且TMP默认字体指向MapleMono" methodname="字体_三件套在库且TMP默认字体指向MapleMono" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="1299194279" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.044888" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="键完备_ArtKeys声明数量与精灵一致" fullname="MemoryRouge.Tests.ArtImportGuardTests.键完备_ArtKeys声明数量与精灵一致" methodname="键完备_ArtKeys声明数量与精灵一致" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="1161534349" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.425263" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="键完备_正式目录精灵与ArtKeys双向对齐" fullname="MemoryRouge.Tests.ArtImportGuardTests.键完备_正式目录精灵与ArtKeys双向对齐" methodname="键完备_正式目录精灵与ArtKeys双向对齐" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="60673002" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.006234" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="隔离区_已退役目录不存在" fullname="MemoryRouge.Tests.ArtImportGuardTests.隔离区_已退役目录不存在" methodname="隔离区_已退役目录不存在" classname="MemoryRouge.Tests.ArtImportGuardTests" runstate="Runnable" seed="1287953342" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:10:59Z" duration="0.000357" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1012" name="CardDetailContractGuardTests" fullname="MemoryRouge.Tests.CardDetailContractGuardTests" classname="MemoryRouge.Tests.CardDetailContractGuardTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 07:10:59Z" end-time="2026-11-29 07:11:00Z" duration="0.101531" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="战斗程序集依赖边界不变" fullname="MemoryRouge.Tests.CardDetailContractGuardTests.战斗程序集依赖边界不变" methodname="战斗程序集依赖边界不变" classname="MemoryRouge.Tests.CardDetailContractGuardTests" runstate="Runnable" seed="35217145" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.005087" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="背面请求工厂不接受卡牌定义或实例" fullname="MemoryRouge.Tests.CardDetailContractGuardTests.背面请求工厂不接受卡牌定义或实例" methodname="背面请求工厂不接受卡牌定义或实例" classname="MemoryRouge.Tests.CardDetailContractGuardTests" runstate="Runnable" seed="518196798" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002640" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="详情组件不在战斗引擎程序集且不引用对局状态" fullname="MemoryRouge.Tests.CardDetailContractGuardTests.详情组件不在战斗引擎程序集且不引用对局状态" methodname="详情组件不在战斗引擎程序集且不引用对局状态" classname="MemoryRouge.Tests.CardDetailContractGuardTests" runstate="Runnable" seed="213580598" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001450" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="详情预制体在体且根组件与挂点齐备" fullname="MemoryRouge.Tests.CardDetailContractGuardTests.详情预制体在体且根组件与挂点齐备" methodname="详情预制体在体且根组件与挂点齐备" classname="MemoryRouge.Tests.CardDetailContractGuardTests" runstate="Runnable" seed="806906996" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.055596" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1017" name="LibraryChoiceModelTests" fullname="MemoryRouge.Tests.LibraryChoiceModelTests" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.329164" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1033" name="全库诅咒_无合法目标_只能返回" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.全库诅咒_无合法目标_只能返回" methodname="全库诅咒_无合法目标_只能返回" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="459129848" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.239829" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1034" name="加入空位_只在Acquire语境且未满时可用" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.加入空位_只在Acquire语境且未满时可用" methodname="加入空位_只在Acquire语境且未满时可用" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1214261953" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000771" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="同名多副本_按原始下标逐张独立" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.同名多副本_按原始下标逐张独立" methodname="同名多副本_按原始下标逐张独立" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="2035100874" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.003775" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="弹层期间库被改写_过期下标作废_不换错牌" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.弹层期间库被改写_过期下标作废_不换错牌" methodname="弹层期间库被改写_过期下标作废_不换错牌" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1950433352" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001856" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="强制诅咒超容13比12_满额无加入_合法旧牌仍可换" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.强制诅咒超容13比12_满额无加入_合法旧牌仍可换" methodname="强制诅咒超容13比12_满额无加入_合法旧牌仍可换" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1632937317" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001393" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="满库12张_首页8格_次页4格加4空位_空位不可选" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.满库12张_首页8格_次页4格加4空位_空位不可选" methodname="满库12张_首页8格_次页4格加4空位_空位不可选" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="191178943" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001593" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="点选旧牌仅改选中_确认前可换选_确认后给出原始下标" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.点选旧牌仅改选中_确认前可换选_确认后给出原始下标" methodname="点选旧牌仅改选中_确认前可换选_确认后给出原始下标" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="705846519" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001422" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="空库_唯一页全空位_无可选目标" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.空库_唯一页全空位_无可选目标" methodname="空库_唯一页全空位_无可选目标" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="737690702" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000985" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1029" name="第二页选中_翻回首页再翻回_选中保留且确认给出原始下标" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.第二页选中_翻回首页再翻回_选中保留且确认给出原始下标" methodname="第二页选中_翻回首页再翻回_选中保留且确认给出原始下标" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1384578915" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001254" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="诅咒显示但不可选_确认仍禁用" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.诅咒显示但不可选_确认仍禁用" methodname="诅咒显示但不可选_确认仍禁用" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="788259488" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001009" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1036" name="选中项被移出界_确认作废" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.选中项被移出界_确认作废" methodname="选中项被移出界_确认作废" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="505069611" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001160" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1025" name="页数按全量张数计_至少一页" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.011935" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1018" name="页数按全量张数计_至少一页(0,1)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(0,1)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1233468685" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002056" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="页数按全量张数计_至少一页(1,1)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(1,1)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1321135294" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000924" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="页数按全量张数计_至少一页(8,1)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(8,1)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1217422878" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000517" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1021" name="页数按全量张数计_至少一页(9,2)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(9,2)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="1006536133" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000367" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="页数按全量张数计_至少一页(12,2)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(12,2)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="324072198" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000478" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="页数按全量张数计_至少一页(16,2)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(16,2)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="822668128" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000350" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="页数按全量张数计_至少一页(17,3)" fullname="MemoryRouge.Tests.LibraryChoiceModelTests.页数按全量张数计_至少一页(17,3)" methodname="页数按全量张数计_至少一页" classname="MemoryRouge.Tests.LibraryChoiceModelTests" runstate="Runnable" seed="401230544" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000681" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1037" name="LibraryChoiceTemplateGuardTests" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.093035" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1042" name="奖励页_牌库只读行在体且接线" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests.奖励页_牌库只读行在体且接线" methodname="奖励页_牌库只读行在体且接线" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" seed="359586561" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.034720" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1038" name="宿主面板_模板引用在体且指向共享正本" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests.宿主面板_模板引用在体且指向共享正本" methodname="宿主面板_模板引用在体且指向共享正本" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" seed="1312400235" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.038141" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="模板V2_字体合规_零legacy文本" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests.模板V2_字体合规_零legacy文本" methodname="模板V2_字体合规_零legacy文本" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" seed="1712388870" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.003362" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="模板V2_挂点齐备_旧行列与加入按钮退役" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests.模板V2_挂点齐备_旧行列与加入按钮退役" methodname="模板V2_挂点齐备_旧行列与加入按钮退役" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" seed="1926311831" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.011097" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="模板V2_根遮罩拦截_ESC组件_纸面A03九宫格" fullname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests.模板V2_根遮罩拦截_ESC组件_纸面A03九宫格" methodname="模板V2_根遮罩拦截_ESC组件_纸面A03九宫格" classname="MemoryRouge.Tests.LibraryChoiceTemplateGuardTests" runstate="Runnable" seed="737727129" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000954" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1043" name="PanelGeometryGuardTests" fullname="MemoryRouge.Tests.PanelGeometryGuardTests" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.026983" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1049" name="预制体_三面板无默认残组" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_三面板无默认残组" methodname="预制体_三面板无默认残组" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="2035245979" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.009586" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1045" name="预制体_两面板顶条子件带内落位" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_两面板顶条子件带内落位" methodname="预制体_两面板顶条子件带内落位" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="415299998" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.004294" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1046" name="预制体_篝火三区纸底满幅" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_篝火三区纸底满幅" methodname="预制体_篝火三区纸底满幅" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="343340875" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000990" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1048" name="预制体_篝火升级列表滚动栈" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_篝火升级列表滚动栈" methodname="预制体_篝火升级列表滚动栈" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="1850664690" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001547" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1047" name="预制体_篝火升级列表覆盖层置顶" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_篝火升级列表覆盖层置顶" methodname="预制体_篝火升级列表覆盖层置顶" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="2050913522" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000556" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="预制体_结果组与父同域满幅" fullname="MemoryRouge.Tests.PanelGeometryGuardTests.预制体_结果组与父同域满幅" methodname="预制体_结果组与父同域满幅" classname="MemoryRouge.Tests.PanelGeometryGuardTests" runstate="Runnable" seed="703324367" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000599" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1050" name="PrefabShellGuardTests" fullname="MemoryRouge.Tests.PrefabShellGuardTests" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.330359" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1065" name="预制体_CardCore卡面核心结构契约" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_CardCore卡面核心结构契约" methodname="预制体_CardCore卡面核心结构契约" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="2078587027" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002424" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1066" name="预制体_CardCore预览着装随机卡" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_CardCore预览着装随机卡" methodname="预制体_CardCore预览着装随机卡" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1082147329" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.003472" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1058" name="预制体_MapPanel_右下图例七行在体" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_MapPanel_右下图例七行在体" methodname="预制体_MapPanel_右下图例七行在体" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="2885230" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.026134" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1057" name="预制体_Run域七面板动态面模板在体且inactive" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_Run域七面板动态面模板在体且inactive" methodname="预制体_Run域七面板动态面模板在体且inactive" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1755602058" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.025864" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1060" name="预制体_S02暗化遮罩在体且层序正确" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S02暗化遮罩在体且层序正确" methodname="预制体_S02暗化遮罩在体且层序正确" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1214170599" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.024020" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1069" name="预制体_S02预览卡烘焙效果带Desc与卡名" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S02预览卡烘焙效果带Desc与卡名" methodname="预制体_S02预览卡烘焙效果带Desc与卡名" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1092735591" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.017470" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1070" name="预制体_S05候选卡Effect退役核心Desc承接" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S05候选卡Effect退役核心Desc承接" methodname="预制体_S05候选卡Effect退役核心Desc承接" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1446090265" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.030458" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1068" name="预制体_S05候选卡交互缩放接线" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S05候选卡交互缩放接线" methodname="预制体_S05候选卡交互缩放接线" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1467039225" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.012010" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="预制体_S05结果反馈界面退役不在体" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S05结果反馈界面退役不在体" methodname="预制体_S05结果反馈界面退役不在体" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1467516047" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002553" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1071" name="预制体_S07商店卡Effect退役核心Desc承接" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S07商店卡Effect退役核心Desc承接" methodname="预制体_S07商店卡Effect退役核心Desc承接" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1770873590" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.005596" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1061" name="预制体_S11结算底图与遮罩对齐组合稿" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_S11结算底图与遮罩对齐组合稿" methodname="预制体_S11结算底图与遮罩对齐组合稿" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1729506081" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.022888" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1059" name="预制体_主菜单按钮收编与模板在体且inactive" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_主菜单按钮收编与模板在体且inactive" methodname="预制体_主菜单按钮收编与模板在体且inactive" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="757289091" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.008607" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1063" name="预制体_事件面板根层无重复栈" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_事件面板根层无重复栈" methodname="预制体_事件面板根层无重复栈" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="352880473" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000852" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1064" name="预制体_事件面板选项钮无嵌套Button遮蔽" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_事件面板选项钮无嵌套Button遮蔽" methodname="预制体_事件面板选项钮无嵌套Button遮蔽" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="943840515" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000534" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1067" name="预制体_卡位模板嵌套CardCore正本" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_卡位模板嵌套CardCore正本" methodname="预制体_卡位模板嵌套CardCore正本" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="550128184" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.022800" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1054" name="预制体_卡槽覆盖层根为格位直属子节点" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_卡槽覆盖层根为格位直属子节点" methodname="预制体_卡槽覆盖层根为格位直属子节点" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="140250403" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001018" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1062" name="预制体_四面板暗化遮罩透明度对齐组合稿" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_四面板暗化遮罩透明度对齐组合稿" methodname="预制体_四面板暗化遮罩透明度对齐组合稿" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1745919440" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000689" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1051" name="预制体_已烘焙面板非空壳" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_已烘焙面板非空壳" methodname="预制体_已烘焙面板非空壳" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="631246361" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.011449" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1053" name="预制体_战斗HUD关键挂点存在" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_战斗HUD关键挂点存在" methodname="预制体_战斗HUD关键挂点存在" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1233141036" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.006115" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1056" name="预制体_战斗HUD动态面模板在体且inactive" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_战斗HUD动态面模板在体且inactive" methodname="预制体_战斗HUD动态面模板在体且inactive" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="258813686" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002486" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1073" name="预制体_战斗模板富件归位卡框文本带" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_战斗模板富件归位卡框文本带" methodname="预制体_战斗模板富件归位卡框文本带" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1921205758" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.009479" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1052" name="预制体_根组件为面板脚本" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_根组件为面板脚本" methodname="预制体_根组件为面板脚本" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="1439135885" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.003718" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1055" name="预制体_重铺确认挂点存在" fullname="MemoryRouge.Tests.PrefabShellGuardTests.预制体_重铺确认挂点存在" methodname="预制体_重铺确认挂点存在" classname="MemoryRouge.Tests.PrefabShellGuardTests" runstate="Runnable" seed="394527168" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000599" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1074" name="RuntimeStateClassificationTests" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.009806" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1078" name="只读自动属性与编译器生成字段均纳入扫描" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.只读自动属性与编译器生成字段均纳入扫描" methodname="只读自动属性与编译器生成字段均纳入扫描" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="1584300145" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.003513" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1076" name="声明值与豁免理由合法" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.声明值与豁免理由合法" methodname="声明值与豁免理由合法" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="100618971" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001623" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1077" name="已知字段声明与D2一致" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.已知字段声明与D2一致" methodname="已知字段声明与D2一致" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="316646328" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000749" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1075" name="所有运行时字段与可写属性均声明生命周期" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.所有运行时字段与可写属性均声明生命周期" methodname="所有运行时字段与可写属性均声明生命周期" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="381891791" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000889" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1079" name="TestSourceHygieneGuardTests" fullname="MemoryRouge.Tests.TestSourceHygieneGuardTests" classname="MemoryRouge.Tests.TestSourceHygieneGuardTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.044287" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1081" name="inline夹具文件_UnityTearDown方法体须含timeScale复位与关停" fullname="MemoryRouge.Tests.TestSourceHygieneGuardTests.inline夹具文件_UnityTearDown方法体须含timeScale复位与关停" methodname="inline夹具文件_UnityTearDown方法体须含timeScale复位与关停" classname="MemoryRouge.Tests.TestSourceHygieneGuardTests" runstate="Runnable" seed="652962816" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.002921" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1080" name="测试源码_禁主线程空体自旋等待" fullname="MemoryRouge.Tests.TestSourceHygieneGuardTests.测试源码_禁主线程空体自旋等待" methodname="测试源码_禁主线程空体自旋等待" classname="MemoryRouge.Tests.TestSourceHygieneGuardTests" runstate="Runnable" seed="286545513" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.040359" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1082" name="UiNoFromScratchBuildGuardTests" fullname="MemoryRouge.Tests.UiNoFromScratchBuildGuardTests" classname="MemoryRouge.Tests.UiNoFromScratchBuildGuardTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.063589" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1083" name="UiRuntimeSources_FromScratchConstruction_StaysWithinFrozenAllowlist" fullname="MemoryRouge.Tests.UiNoFromScratchBuildGuardTests.UiRuntimeSources_FromScratchConstruction_StaysWithinFrozenAllowlist" methodname="UiRuntimeSources_FromScratchConstruction_StaysWithinFrozenAllowlist" classname="MemoryRouge.Tests.UiNoFromScratchBuildGuardTests" runstate="Runnable" seed="42841044" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.062443" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1089" name="Unity.Addressables.DocExampleCode.Editor.Tests.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/Unity.Addressables.DocExampleCode.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001420" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="27580" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1090" name="AddressableAssets" fullname="AddressableAssets" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.001057" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1091" name="DocExampleCode" fullname="AddressableAssets.DocExampleCode" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000877" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1087" name="TestStub" fullname="AddressableAssets.DocExampleCode.TestStub" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000737" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1088" name="RequiredTest" fullname="AddressableAssets.DocExampleCode.TestStub.RequiredTest" methodname="RequiredTest" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" seed="1780542476" result="Passed" start-time="2026-11-29 07:11:00Z" end-time="2026-11-29 07:11:00Z" duration="0.000150" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
