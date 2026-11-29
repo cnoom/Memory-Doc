@@ -1,0 +1,4 @@
+D1 final head: a73c64fcca9c3ecf0108c3231446db06b0c103eb
+D1 final tree: 3a6f296ed05a76b142db134af1e5b73a5327477c
+bundle: G:\project\memoryrouge-backups\memoryrouge-feat-v73-d1-final-a73c64f.bundle
+bundle sha256: 5773122a1ab636ee85db12de1a4776d7e053df55cb4cfbdfd6a378d7a34684bf
