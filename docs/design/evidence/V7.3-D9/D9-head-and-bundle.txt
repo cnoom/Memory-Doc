@@ -1,0 +1,6 @@
+schema2 fixture sha256:
+6e67ed17afa40bb24866ef403a9541a51a378c19041918cbcaccf83a745b5357
+final head: be6a272954816e092d680c627735325656e5055a
+final tree: c7643b6f501dbcbc00ed510275555cb2cc2f1a4c
+bundle: G:\project\memoryrouge-backups\memoryrouge-v73-d9-be6a272.bundle
+bundle sha256: 633ef444d5a02606ef082def4e85204bebdab3fc7646877e6808716dbebb028a
