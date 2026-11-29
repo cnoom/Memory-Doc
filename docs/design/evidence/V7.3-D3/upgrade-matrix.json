@@ -1,0 +1,2524 @@
+{
+  "schema": 1,
+  "source": "A1-3 bef29a9 + D3-P0 2026-11-29",
+  "rows": [
+    {
+      "name": "速读",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11点格挡。[翻开] 获得3点格挡。",
+      "designId": "S01",
+      "productionId": "速读",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "墨锋",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害。[翻开] 造成2点伤害。",
+      "designId": "S02",
+      "productionId": "墨锋",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "初勘",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人在负面状态」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11格挡。[翻开] 敌人有负面状态时，获得5格挡。",
+      "designId": "S03",
+      "productionId": "初勘",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "考据",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；本实例曾翻回时，追加1段5点伤害。",
+      "designId": "S07",
+      "productionId": "考据",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "复习",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11点格挡。[翻回] 获得3点格挡。",
+      "designId": "S08",
+      "productionId": "复习",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "书脊",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「自身有护甲」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；自身有护甲时，额外施加2层流血。",
+      "designId": "S14",
+      "productionId": "书脊",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "页角",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "[翻回] 每次基础格挡 +2（成长）",
+        "本场最多 2 次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡。[翻回] 本实例基础格挡+2，最多2次。",
+      "designId": "S15",
+      "productionId": "页角",
+      "status": "CONTRACT_DIFF_PENDING",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "封卷",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        },
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；本实例曾翻回时，施加2层流血；敌人已有流血时，额外造成1包5点附加伤害。",
+      "designId": "S19",
+      "productionId": "封卷",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "开篇",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 2,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成11点伤害，施加2层流血。",
+      "designId": "S20",
+      "productionId": "开篇",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "息笔",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「配对前格挡为 0」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 8,
+          "upAmount": 12,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得12格挡；自身配对前格挡为0时额外获得3格挡。",
+      "designId": "S21",
+      "productionId": "息笔",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "旁注",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        },
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得9点格挡，造成3点附加伤害。",
+      "designId": "S25",
+      "productionId": "旁注",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "重击",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 9,
+          "upAmount": 14,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成14点伤害。",
+      "designId": "N01",
+      "productionId": "重击",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "破盾锤",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人有格挡」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成11点伤害；敌人有格挡时，额外造成5点伤害。",
+      "designId": "N02",
+      "productionId": "破盾锤",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "挫锋",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成11点伤害，施加3层流血。",
+      "designId": "N04",
+      "productionId": "挫锋",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "破绽打击",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "1 回合易伤：持续回合数不升级（V7.3 P2-G1 白名单只含流血/中毒层数）",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 9,
+          "upAmount": 14,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 1,
+          "upgraded": false
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成14点伤害，施加1回合易伤。",
+      "designId": "N05",
+      "productionId": "破绽打击",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "铁卫",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 9,
+          "upAmount": 14,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得14点格挡。",
+      "designId": "N06",
+      "productionId": "铁卫",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "皮甲",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；若配对前自身护甲为0，整对获得1护甲。",
+      "designId": "N07",
+      "productionId": "皮甲",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "急救包",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11点格挡，恢复3点生命。",
+      "designId": "N08",
+      "productionId": "急救包",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "稳步",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；整对获得1护甲。[消耗]。",
+      "designId": "N09",
+      "productionId": "稳步",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "熏烟",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "1 回合虚弱：持续回合数不升级（V7.3 P2-G1 白名单只含流血/中毒层数）"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 1,
+          "upgraded": false
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11点格挡，施加1回合虚弱。",
+      "designId": "N18",
+      "productionId": "熏烟",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "轻刃",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "第 2/3 段基础 +1/+2（已含在 json 3/4 中）",
+        "自身力量≥2 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成5段3点伤害；其中第3段基础伤害+1、第3段基础伤害+2；自身力量≥2时，追加1段2点伤害。",
+      "designId": "X01",
+      "productionId": "轻刃",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "三拍",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成5段5点伤害；第三段有效命中时，施加2层流血。",
+      "designId": "X06",
+      "productionId": "三拍",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "划痕",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 2,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成9点伤害，施加3层流血；敌人已有流血时，额外造成2点附加伤害。",
+      "designId": "X09",
+      "productionId": "划痕",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "锯齿",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成2段5点伤害；第二段有效命中时，施加2层流血。",
+      "designId": "X10",
+      "productionId": "锯齿",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "毒雾",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人已有中毒」判定"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        },
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得9点格挡，施加3层中毒；敌人已有中毒时，改为施加2层。",
+      "designId": "X17",
+      "productionId": "毒雾",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "毒刺",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "[翻开] 本场最多 2 次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成9点伤害。[翻开] 施加2层中毒；本实例本场最多2次。",
+      "designId": "X18",
+      "productionId": "毒刺",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "挪页",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "移动 1 张（张数）"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；可移动一张合法背面牌1格。",
+      "designId": "X31",
+      "productionId": "挪页",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "藏锋",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得9格挡。[翻开] 本实例本场曾真实翻回时，额外获得3格挡。",
+      "designId": "X33",
+      "productionId": "藏锋",
+      "status": "CONTRACT_DIFF_PENDING",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "移页签",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "获得9格挡。[翻开] 本实例本场首次真实翻开时获得6格挡。",
+      "designId": "X34",
+      "productionId": "移页签",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "错位刃",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成11点伤害；敌人有易伤时额外造成1包5点独立附伤。",
+      "designId": "X35",
+      "productionId": "错位刃",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "影袭",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成3段5点伤害；第二段有效命中后施加2层流血。",
+      "designId": "X38",
+      "productionId": "影袭",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "脚印",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成11点伤害。[翻开] 本实例本场首次真实翻开时，造成3点独立附伤。",
+      "designId": "X39",
+      "productionId": "脚印",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "飞墨",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "每场最多 2 次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "获得9格挡。[翻回] 本实例每次真实翻回施加2层中毒，每场最多2次。",
+      "designId": "X40",
+      "productionId": "飞墨",
+      "status": "CONTRACT_DIFF_PENDING",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "续甲",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；自身格挡≥4时，额外获得5点格挡。",
+      "designId": "X45",
+      "productionId": "续甲",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "余盾",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；自身有护甲时，额外获得5点格挡。",
+      "designId": "X46",
+      "productionId": "余盾",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "铁壁击",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成11点伤害；敌人虚弱时，获得3点格挡。",
+      "designId": "X48",
+      "productionId": "铁壁击",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "旧识",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11格挡；本实例曾真实翻回时额外造成1包3点独立附伤。",
+      "designId": "X51",
+      "productionId": "旧识",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "倒书",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成11点伤害；本实例曾翻回时，施加2层中毒。",
+      "designId": "X52",
+      "productionId": "倒书",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "脉络",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "获得11格挡；敌人配对前有负面状态时，每实例施加2层流血；否则若自身配对前护甲为0，整对获得1护甲。",
+      "designId": "X53",
+      "productionId": "脉络",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "探卷",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "[翻开] 每段基础伤害 +1（成长）",
+        "本场累计最多 2 次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        },
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成3段3点伤害。[翻开] 本实例每段基础伤害+1，本场累计最多2次。",
+      "designId": "S04",
+      "productionId": "探卷",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "夹页",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "追加段数 2"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11格挡；整对为下一次攻击牌成功配对追加2段基础5点直接攻击。",
+      "designId": "S10",
+      "productionId": "夹页",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "近注",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "自身配对前力量≥1 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段5点伤害；自身配对前力量≥1时获得5格挡。",
+      "designId": "S13",
+      "productionId": "近注",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "对照",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人有流血」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；敌人有流血时，额外施加2层流血。",
+      "designId": "S16",
+      "productionId": "对照",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "逆题",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人虚弱」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；敌人虚弱时，追加1段6点伤害。",
+      "designId": "S22",
+      "productionId": "逆题",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "墨蚀",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 2,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害，施加2层中毒；本实例曾翻回时，额外施加2层中毒。",
+      "designId": "S24",
+      "productionId": "墨蚀",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "学术直觉",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 8,
+          "upAmount": 12,
+          "upgraded": true
+        },
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得12点格挡，施加3层流血。",
+      "designId": "S26",
+      "productionId": "学术直觉",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "承接",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 1,
+          "upAmount": 2,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11点格挡，施加3层流血；敌人已有流血时，改为施加2层流血。",
+      "designId": "S28",
+      "productionId": "承接",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "整理",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "每场首次（次数）",
+        "整对获得 1 护甲"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11格挡；敌人配对前有流血时，每场首次满足条件的成功配对整对恢复3生命；若同时自身配对前护甲为0，整对获得1护甲。",
+      "designId": "S29",
+      "productionId": "整理",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "追猎",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「敌人有流血」条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；敌人有流血时，追加1段5点伤害。",
+      "designId": "N03",
+      "productionId": "追猎",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "应急护符",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 8,
+          "upAmount": 12,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得12格挡；整对获得1护甲。[翻开] 本实例本场首次真实翻开时获得5格挡。[消耗]。",
+      "designId": "N10",
+      "productionId": "应急护符",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "毒针",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成3段6点伤害；第二段有效命中时，施加2层中毒。",
+      "designId": "N13",
+      "productionId": "毒针",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "磨砺",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得6格挡；整对获得1层力量。[消耗]。",
+      "designId": "N16",
+      "productionId": "磨砺",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "试锋",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量",
+        "自身配对前力量为 0 条件"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成2段5点伤害；自身配对前力量为0时，整对获得1层力量。",
+      "designId": "N17",
+      "productionId": "试锋",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "盾击",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "基础最多 8 点上限",
+        "配对前自身格挡÷2 动态公式"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": null,
+          "baseValue": null
+        }
+      ],
+      "upgradedDescription": "造成9点直接伤害；额外造成1包等于配对前自身格挡的一半（向下取整，基础最多8点）的独立附伤；基础值为0时不生成该包。",
+      "designId": "N19",
+      "productionId": "盾击",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "孤注",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "第 2/3 段基础 +1/+2（已含在 json 4/5 中）",
+        "自身格挡≥4 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成8段3点伤害；其中第2段基础伤害+1、第3段基础伤害+2；自身格挡≥6时，追加1段6点伤害。",
+      "designId": "N20",
+      "productionId": "孤注",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "并击",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；自身有力量时，追加1段5点伤害。",
+      "designId": "X02",
+      "productionId": "并击",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "磨锋纹",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；自身配对前力量为0时，整对获得1层力量。",
+      "designId": "X03",
+      "productionId": "磨锋纹",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "逆握",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量",
+        "消耗 2 护甲",
+        "配对前护甲≥2 阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；自身配对前护甲≥2时，整对获得1层力量。[消耗]。",
+      "designId": "X04",
+      "productionId": "逆握",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "破势",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 9,
+          "upAmount": 14,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 8,
+          "baseValue": 5
+        }
+      ],
+      "upgradedDescription": "造成14点伤害；自身力量≥2时，追加1段8点伤害。",
+      "designId": "X05",
+      "productionId": "破势",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "沉红",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得11格挡；敌人配对前流血≥5时额外获得3格挡。",
+      "designId": "X11",
+      "productionId": "沉红",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "撕裂",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "额外触发 1 次（次数）",
+        "减 1 层"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成2段5点直接伤害；整对结算后若敌人仍存活且有流血，额外触发一次正常流血伤害并减1层。",
+      "designId": "X12",
+      "productionId": "撕裂",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "伤痕反制",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "获得11格挡；整对准备下一次敌人有效直接攻击命中自身时，向敌人施加6层流血。",
+      "designId": "X14",
+      "productionId": "伤痕反制",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "鲜红涂刃",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "获得11格挡；整对准备下一次玩家有效直接攻击命中时，向敌人施加6层流血。",
+      "designId": "X15",
+      "productionId": "鲜红涂刃",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "缓毒",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "每场首次（次数）",
+        "敌人配对前中毒≥2 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11格挡；敌人配对前中毒≥3时，本场首次满足条件的成功配对整对恢复2生命。",
+      "designId": "X19",
+      "productionId": "缓毒",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "毒血互换",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；敌人有流血时，额外施加3层中毒。",
+      "designId": "X20",
+      "productionId": "毒血互换",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "毒发",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "等于配对前中毒层数（动态）",
+        "不减层"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成9点直接伤害；若配对前敌人有中毒，整对额外造成等于配对前中毒层数的一次状态来源伤害，不减层。",
+      "designId": "X21",
+      "productionId": "毒发",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "游刃",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "[翻回] 每段基础伤害 +1（成长）",
+        "本场最多 2 次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成2段5点伤害。[翻回] 本实例每段基础伤害+1，最多2次。",
+      "designId": "X32",
+      "productionId": "游刃",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "排阵",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 10,
+          "upAmount": 15,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "获得15格挡；整对额外获得6格挡。[消耗]。",
+      "designId": "X36",
+      "productionId": "排阵",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "穿书",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得9格挡；若本实例曾真实翻回，下一次玩家直接命中造成1包5点独立附伤。",
+      "designId": "X37",
+      "productionId": "穿书",
+      "status": "BLOCKED_D1_D4",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "流影",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成9点伤害。[翻开] 本实例本场首次真实翻开时施加2层流血。",
+      "designId": "X42",
+      "productionId": "流影",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "刃甲",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "基础最多 6 点上限",
+        "护甲×2 动态公式"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": null,
+          "baseValue": null
+        }
+      ],
+      "upgradedDescription": "造成11点直接伤害；额外造成1包等于配对前自身护甲层数×2（基础最多6点）的独立附伤，护甲为0时不生成附伤包。",
+      "designId": "X47",
+      "productionId": "刃甲",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "反制",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "基础最多 12 点上限",
+        "被消耗格挡数动态公式"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": null,
+          "baseValue": null
+        }
+      ],
+      "upgradedDescription": "获得11格挡；整对准备下一次敌人直接攻击实际消耗己方格挡时，造成1包等于该段被消耗格挡数的独立附伤（基础最多12点）。",
+      "designId": "X49",
+      "productionId": "反制",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "虎魄盾",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 12,
+          "baseValue": 8
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；自身护甲≥2时，造成12点附加伤害。",
+      "designId": "X50",
+      "productionId": "虎魄盾",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "追注",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；敌人配对前有易伤时追加1段5点伤害。",
+      "designId": "X54",
+      "productionId": "追注",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "号令",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对最多 6 格挡上限",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "获得11格挡；整对准备下一次攻击牌成功配对，每个有效直接攻击段命中后获得2格挡，整对最多6格挡。[消耗]。",
+      "designId": "X57",
+      "productionId": "号令",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "燃志",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量（低血再 +1）",
+        "生命≤50% 阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得8格挡；整对获得1层力量；若配对前自身生命≤50%，整对额外获得1层力量。[消耗]。",
+      "designId": "X58",
+      "productionId": "燃志",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "苦药",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "获得11点格挡；敌人中毒≥2时，额外造成1包6点附加伤害。",
+      "designId": "N15",
+      "productionId": "苦药",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "渗毒斩",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；每段有效命中中毒目标时，额外造成2包1点附加伤害。",
+      "designId": "X22",
+      "productionId": "渗毒斩",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "草稿",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "自身配对前格挡≥6 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；自身配对前格挡≥6时追加1段6点伤害。",
+      "designId": "S05",
+      "productionId": "草稿",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "长夜编目",
+      "canUpgrade": false,
+      "notUpgraded": [
+        "整对获得 2 层力量",
+        "整对获得 1 护甲",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [],
+      "fixedUpgrades": [],
+      "upgradedDescription": "整对获得2层力量和1护甲。[消耗]。",
+      "designId": "S06",
+      "productionId": "长夜编目",
+      "status": "NOT_UPGRADABLE",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "订正",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "本场首次真实翻开（次数）",
+        "配对前敌人中毒≥4 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 2,
+          "baseValue": 1
+        },
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成3段5点伤害。[翻开] 本实例本场首次真实翻开时施加2层中毒；若配对前敌人中毒≥4，整对额外施加2层中毒。",
+      "designId": "S09",
+      "productionId": "订正",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "校对",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "配对前敌人流血≥3 阈值",
+        "2 包（包数）",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 2,
+          "upAmount": 3,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 8,
+          "baseValue": 5
+        }
+      ],
+      "upgradedDescription": "施加3层流血；若配对前敌人流血≥3，整对额外造成2包基础8点独立附伤。[消耗]。",
+      "designId": "S11",
+      "productionId": "校对",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "定稿",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "敌人流血≥4 阈值",
+        "每段伤害 +2（加成系数）",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        },
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        },
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成3段8点伤害；敌人流血≥4时，每段伤害+2。",
+      "designId": "S12",
+      "productionId": "定稿",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "连环索引",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "每段基础伤害 +3（加成系数）",
+        "前 6 段作用域",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 6,
+          "upAmount": 9,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得9格挡；整对使下一次攻击牌成功配对中前6个原生直接攻击段基础伤害+3。[消耗]。",
+      "designId": "S18",
+      "productionId": "连环索引",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "续写",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "配对前自身格挡≥12 阈值",
+        "追加段数 2"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成2段6点伤害；若配对前自身格挡≥12，整对追加2段基础5点直接攻击。",
+      "designId": "S27",
+      "productionId": "续写",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "论证成篇",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "自身力量≥2 阈值",
+        "每段伤害 +2（加成系数）",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "造成6段6点伤害；自身力量≥2时，每段伤害+2。",
+      "designId": "S30",
+      "productionId": "论证成篇",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "余震",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "第 2/3 段基础 +2/+4（已含在 json 5/7 中）",
+        "自身力量≥3 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 5,
+          "upAmount": 8,
+          "upgraded": true
+        },
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成8段3点伤害；其中第2段基础伤害+2、第3段基础伤害+6；自身力量≥3时，追加1段4点伤害。",
+      "designId": "X07",
+      "productionId": "余震",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "千刃",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "自身配对前力量≥3 阈值"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "造成5段5点伤害；自身配对前力量≥5时追加1段5点伤害。",
+      "designId": "X08",
+      "productionId": "千刃",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "血祭",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量",
+        "敌人配对前流血≥4 阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 8,
+          "upAmount": 12,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 5,
+          "baseValue": 3
+        }
+      ],
+      "upgradedDescription": "获得12格挡；敌人配对前流血≥4时，整对获得1层力量并恢复5生命。[消耗]。",
+      "designId": "X13",
+      "productionId": "血祭",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "血潮",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "「第三次流血结算」计数",
+        "整对一次"
+      ],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "造成5段5点伤害；整对第三次实际流血状态伤害结算后补3层流血，整对一次。",
+      "designId": "X16",
+      "productionId": "血潮",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "腐蚀环",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "配对前敌人中毒≥4 阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 3,
+          "baseValue": 2
+        }
+      ],
+      "upgradedDescription": "获得11格挡，施加5层中毒；若配对前敌人中毒≥4，整对额外施加3层中毒。[消耗]。",
+      "designId": "X23",
+      "productionId": "腐蚀环",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "追影",
+      "canUpgrade": true,
+      "notUpgraded": [],
+      "baseEffects": [
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        },
+        {
+          "amount": 3,
+          "upAmount": 5,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成5段5点伤害；若本对至少一实例本场曾真实翻回，整对获得6格挡。",
+      "designId": "X41",
+      "productionId": "追影",
+      "status": "BASE_EFFECT_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "迷踪",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；若本对至少一实例本场曾真实翻回且配对前自身护甲为0，整对获得1护甲。",
+      "designId": "X43",
+      "productionId": "迷踪",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "随风成阵",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 护甲（已消耗≥2 对再 +1）",
+        "至少 2 对阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；整对获得1护甲，若配对前本场已实际消耗至少2对，再获得1护甲。[消耗]。",
+      "designId": "X44",
+      "productionId": "随风成阵",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "构篇",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "整对获得 1 层力量（已消耗≥2 对再 +1）",
+        "至少 2 对阈值",
+        "[消耗]",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 7,
+          "upAmount": 11,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [],
+      "upgradedDescription": "获得11格挡；整对获得1层力量，若配对前本场已实际消耗至少2对，再获得1层力量。[消耗]。",
+      "designId": "X56",
+      "productionId": "构篇",
+      "status": "TEXT_ONLY_CHANGED",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    },
+    {
+      "name": "绝唱",
+      "canUpgrade": true,
+      "notUpgraded": [
+        "≥2 种负面状态阈值",
+        "追加段数 2",
+        "modifier [Exhaust]"
+      ],
+      "baseEffects": [
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        },
+        {
+          "amount": 4,
+          "upAmount": 6,
+          "upgraded": true
+        }
+      ],
+      "fixedUpgrades": [
+        {
+          "up": 6,
+          "baseValue": 4
+        }
+      ],
+      "upgradedDescription": "造成6段6点伤害；敌人同时具有至少2种不同负面状态时，追加2段6点伤害。",
+      "designId": "X60",
+      "productionId": "绝唱",
+      "status": "CANDIDATE_CURRENT",
+      "baselineSHA": "bef29a92680a9ce358a426b407093cbbdc4f2bad"
+    }
+  ]
+}
