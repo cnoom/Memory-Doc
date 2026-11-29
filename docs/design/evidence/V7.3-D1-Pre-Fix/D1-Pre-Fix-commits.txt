@@ -1,0 +1,13 @@
+# D1-Pre-Fix commits
+
+8217b3f fix(v73-d1pre): align preparation registry with D1 F.1-F.6
+ .../Battle/Core/BattleSession.PreparedQueue.cs     | 134 +++++++++------------
+ Assets/Game/Battle/Core/BattleSession.RewardV2.cs  |   2 +-
+ Assets/Game/Battle/Core/BattleSession.V5Cards.cs   |  17 +--
+ .../Battle/V73D1PreparationRegistryTests.cs        | 118 ++++++++++++++++++
+ Assets/GameTests/Battle/V73P2CCardTests.cs         |  12 +-
+ .../GameTests/Battle/V73PreparedQueueProbeTests.cs |   9 +-
+ 6 files changed, 193 insertions(+), 99 deletions(-)
+
+HEAD=90b599864760a1aa6404ae44436814788633ad79
+TREE=5bbb55949c94362423be33bbbe220bfc8e89fffb
