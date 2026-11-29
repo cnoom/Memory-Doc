@@ -1,0 +1,39 @@
+test_both_streams_resume_identically (tools.guiacc.tests.test_memory_model.P2Checkpoint.test_both_streams_resume_identically)
+P2-08：保存并恢复检查点后，两条随机流与连续运行一致。 ... ok
+test_checkpoint_written_by_human_run_has_both_streams (tools.guiacc.tests.test_memory_model.P2Checkpoint.test_checkpoint_written_by_human_run_has_both_streams)
+P2-08：真实 checkpoint() 写出的 policy-state 含协议版本与两条流。 ... ok
+test_legacy_checkpoint_without_memory_still_resumes (tools.guiacc.tests.test_memory_model.P2Checkpoint.test_legacy_checkpoint_without_memory_still_resumes)
+P2-10：未启用 memory 的旧检查点保持兼容（协议版本按 1 处理）。 ... ok
+test_memory_mismatch_rejected (tools.guiacc.tests.test_memory_model.P2Checkpoint.test_memory_mismatch_rejected)
+P2-09：memory 参数与检查点不一致时拒绝续跑。 ... ok
+test_old_memory_checkpoint_rejected_explicitly (tools.guiacc.tests.test_memory_model.P2Checkpoint.test_old_memory_checkpoint_rejected_explicitly)
+P2-10：V1 记忆实验检查点（无 memory_rng）明确拒绝续跑。 ... ok
+test_cli_memory_mismatch_is_rejected (tools.guiacc.tests.test_memory_model.P2HumanPlayerCli.test_cli_memory_mismatch_is_rejected) ... ok
+test_legacy_checkpoint_without_memory_still_parses (tools.guiacc.tests.test_memory_model.P2HumanPlayerCli.test_legacy_checkpoint_without_memory_still_parses) ... ok
+test_v1_memory_checkpoint_is_rejected_by_cli (tools.guiacc.tests.test_memory_model.P2HumanPlayerCli.test_v1_memory_checkpoint_is_rejected_by_cli) ... ok
+test_v2_checkpoint_resumes (tools.guiacc.tests.test_memory_model.P2HumanPlayerCli.test_v2_checkpoint_resumes) ... ok
+test_legacy_keeps_every_flip_back (tools.guiacc.tests.test_memory_model.P2LegacyUnchanged.test_legacy_keeps_every_flip_back)
+旧策略不在翻回瞬间遗忘：记忆保留到 battle_choice 的概率遗忘。 ... ok
+test_memory_none_keeps_policy_stream (tools.guiacc.tests.test_memory_model.P2LegacyUnchanged.test_memory_none_keeps_policy_stream)
+P2-01：memory=None 的策略随机流与 V1 完全一致，且不建立记忆抽样。 ... ok
+test_memory_none_never_consumes_memory_stream (tools.guiacc.tests.test_memory_model.P2LegacyUnchanged.test_memory_none_never_consumes_memory_stream)
+P2-01：未启用 memory 时记忆流一次都不抽（旧用法保持兼容）。 ... ok
+test_memory_seed_is_stable_and_level_free (tools.guiacc.tests.test_memory_model.P2Reproducibility.test_memory_seed_is_stable_and_level_free)
+种子派生只依赖实验种子：跨进程稳定、不含 memory 档位。 ... ok
+test_same_seed_same_input_repeats (tools.guiacc.tests.test_memory_model.P2Reproducibility.test_same_seed_same_input_repeats)
+P2-04：相同种子和输入产生可重复结果。 ... ok
+test_levels_share_the_memory_draw_sequence (tools.guiacc.tests.test_memory_model.P2StreamIsolation.test_levels_share_the_memory_draw_sequence)
+P2-06：相同种子的不同 memory 档使用相同记忆随机序列（阈值不同，抽样相同）。 ... ok
+test_memory_draw_does_not_touch_policy_stream (tools.guiacc.tests.test_memory_model.P2StreamIsolation.test_memory_draw_does_not_touch_policy_stream)
+P2-05：记忆判定不消耗策略 RNG。 ... ok
+test_memory_hundred_keeps_every_flip_back (tools.guiacc.tests.test_memory_model.P2Thresholds.test_memory_hundred_keeps_every_flip_back)
+P2-03：memory=100 完整保留有效记忆。 ... ok
+test_memory_zero_forgets_every_flip_back (tools.guiacc.tests.test_memory_model.P2Thresholds.test_memory_zero_forgets_every_flip_back)
+P2-02：memory=0 不保留翻回牌的位置记忆。 ... ok
+test_threshold_is_monotone (tools.guiacc.tests.test_memory_model.P2Thresholds.test_threshold_is_monotone)
+P2-07：同一记忆事件序列下，高档保留集合包含低档保留集合。 ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.039s
+
+OK
