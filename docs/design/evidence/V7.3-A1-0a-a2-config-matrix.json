@@ -1,0 +1,1973 @@
+{
+    "source":  {
+                   "A0":  "main@bb9628c9fdd8b2c132384de10c3d7f2621439632",
+                   "A1":  "fdb6f8883a7d9024da606c4b32d09fd463d4f965 + main rarity for N09/X42",
+                   "A2a":  "fdb6f8883a7d9024da606c4b32d09fd463d4f965 (candidate rarity)",
+                   "A2b":  "PR93 b96d25a25735b982892a72fb0eda676b6322a4b1 placement + candidate rarity",
+                   "shopPrices":  "Common 45 / Rare 60 / Epic 75 (ShopShelf.CardPriceOf)",
+                   "rewardWeights":  "Common 60 / Rare 30 / Epic 10 (RewardRoll)",
+                   "probabilityNote":  "rewardFirstSlot is the first-slot marginal probability: tier weight x uniform within tier. Three distinct picks add later-slot dependencies and are not included."
+               },
+    "groups":  {
+                   "A0":  {
+                              "placement":  "main@bb9628c 39/39/18",
+                              "rarity":  "main@bb9628c",
+                              "summary":  {
+                                              "1":  {
+                                                        "cumulativeTotal":  39,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  34,
+                                                                                 "Rare":  5,
+                                                                                 "Epic":  0
+                                                                             },
+                                                        "newTotal":  39,
+                                                        "newRarity":  {
+                                                                          "Common":  34,
+                                                                          "Rare":  5,
+                                                                          "Epic":  0
+                                                                      }
+                                                    },
+                                              "2":  {
+                                                        "cumulativeTotal":  78,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  45,
+                                                                                 "Rare":  31,
+                                                                                 "Epic":  2
+                                                                             },
+                                                        "newTotal":  39,
+                                                        "newRarity":  {
+                                                                          "Common":  11,
+                                                                          "Rare":  26,
+                                                                          "Epic":  2
+                                                                      }
+                                                    },
+                                              "3":  {
+                                                        "cumulativeTotal":  96,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  45,
+                                                                                 "Rare":  39,
+                                                                                 "Epic":  12
+                                                                             },
+                                                        "newTotal":  18,
+                                                        "newRarity":  {
+                                                                          "Common":  0,
+                                                                          "Rare":  8,
+                                                                          "Epic":  10
+                                                                      }
+                                                    }
+                                          },
+                              "chapters":  {
+                                               "1":  [
+                                                         {
+                                                             "name":  "三拍",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "书脊",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "划痕",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "速读",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "铁卫",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "页角",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "移页签",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "皮甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "脉络",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "毒刺",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "破盾锤",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "复习",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "重击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "锯齿",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "挫锋",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "挪页",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "开篇",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "脚印",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "毒雾",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "息笔",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "藏锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "旁注",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "错位刃",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "封卷",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "倒书",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "考据",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "稳步",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "熏烟",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "急救包",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "余盾",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "续甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "轻刃",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "飞墨",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "铁壁击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "旧识",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "墨锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "初勘",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "影袭",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "破绽打击",
+                                                             "rarity":  "Rare"
+                                                         }
+                                                     ],
+                                               "2":  [
+                                                         {
+                                                             "name":  "墨蚀",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "磨砺",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "苦药",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "撕裂",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "追猎",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "流影",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "整理",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "磨锋纹",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "鲜红涂刃",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "逆握",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "渗毒斩",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "对照",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "并击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "游刃",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "缓毒",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "探卷",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "破势",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "毒发",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "近注",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "虎魄盾",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "孤注",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "沉红",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "应急护符",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "试锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "排阵",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "燃志",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "号令",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "穿书",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "盾击",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "毒血互换",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "夹页",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "逆题",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "刃甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "反制",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "承接",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "毒针",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "学术直觉",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "追注",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "伤痕反制",
+                                                             "rarity":  "Common"
+                                                         }
+                                                     ],
+                                               "3":  [
+                                                         {
+                                                             "name":  "余震",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "血潮",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "迷踪",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "长夜编目",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "绝唱",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "续写",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "校对",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "血祭",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "随风成阵",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "订正",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "定稿",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "腐蚀环",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "草稿",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "千刃",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "论证成篇",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "连环索引",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "追影",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "构篇",
+                                                             "rarity":  "Epic"
+                                                         }
+                                                     ]
+                                           }
+                          },
+                   "A1":  {
+                              "placement":  "fdb6f88 39/39/18",
+                              "rarity":  "main@bb9628c (N09/X42 restored)",
+                              "summary":  {
+                                              "1":  {
+                                                        "cumulativeTotal":  39,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  34,
+                                                                                 "Rare":  5,
+                                                                                 "Epic":  0
+                                                                             },
+                                                        "newTotal":  39,
+                                                        "newRarity":  {
+                                                                          "Common":  34,
+                                                                          "Rare":  5,
+                                                                          "Epic":  0
+                                                                      }
+                                                    },
+                                              "2":  {
+                                                        "cumulativeTotal":  78,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  45,
+                                                                                 "Rare":  31,
+                                                                                 "Epic":  2
+                                                                             },
+                                                        "newTotal":  39,
+                                                        "newRarity":  {
+                                                                          "Common":  11,
+                                                                          "Rare":  26,
+                                                                          "Epic":  2
+                                                                      }
+                                                    },
+                                              "3":  {
+                                                        "cumulativeTotal":  96,
+                                                        "cumulativeRarity":  {
+                                                                                 "Common":  45,
+                                                                                 "Rare":  39,
+                                                                                 "Epic":  12
+                                                                             },
+                                                        "newTotal":  18,
+                                                        "newRarity":  {
+                                                                          "Common":  0,
+                                                                          "Rare":  8,
+                                                                          "Epic":  10
+                                                                      }
+                                                    }
+                                          },
+                              "chapters":  {
+                                               "1":  [
+                                                         {
+                                                             "name":  "三拍",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "书脊",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "划痕",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "速读",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "铁卫",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "页角",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "移页签",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "皮甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "脉络",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "毒刺",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "破盾锤",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "复习",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "重击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "锯齿",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "挫锋",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "挪页",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "开篇",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "脚印",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "毒雾",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "息笔",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "藏锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "旁注",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "错位刃",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "封卷",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "倒书",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "考据",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "稳步",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "熏烟",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "急救包",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "余盾",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "续甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "轻刃",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "飞墨",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "铁壁击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "旧识",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "墨锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "初勘",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "影袭",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "破绽打击",
+                                                             "rarity":  "Rare"
+                                                         }
+                                                     ],
+                                               "2":  [
+                                                         {
+                                                             "name":  "墨蚀",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "磨砺",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "苦药",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "撕裂",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "追猎",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "流影",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "整理",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "磨锋纹",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "鲜红涂刃",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "逆握",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "渗毒斩",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "对照",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "并击",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "游刃",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "缓毒",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "探卷",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "破势",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "毒发",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "近注",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "虎魄盾",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "孤注",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "沉红",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "应急护符",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "试锋",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "排阵",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "燃志",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "号令",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "穿书",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "盾击",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "毒血互换",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "夹页",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "逆题",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "刃甲",
+                                                             "rarity":  "Common"
+                                                         },
+                                                         {
+                                                             "name":  "反制",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "承接",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "毒针",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "学术直觉",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "追注",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "伤痕反制",
+                                                             "rarity":  "Common"
+                                                         }
+                                                     ],
+                                               "3":  [
+                                                         {
+                                                             "name":  "余震",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "血潮",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "迷踪",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "长夜编目",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "绝唱",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "续写",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "校对",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "血祭",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "随风成阵",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "订正",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "定稿",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "腐蚀环",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "草稿",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "千刃",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "论证成篇",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "连环索引",
+                                                             "rarity":  "Epic"
+                                                         },
+                                                         {
+                                                             "name":  "追影",
+                                                             "rarity":  "Rare"
+                                                         },
+                                                         {
+                                                             "name":  "构篇",
+                                                             "rarity":  "Epic"
+                                                         }
+                                                     ]
+                                           }
+                          },
+                   "A2a":  {
+                               "placement":  "fdb6f88 39/39/18",
+                               "rarity":  "fdb6f88 (N09/X42 candidate)",
+                               "summary":  {
+                                               "1":  {
+                                                         "cumulativeTotal":  39,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  33,
+                                                                                  "Rare":  6,
+                                                                                  "Epic":  0
+                                                                              },
+                                                         "newTotal":  39,
+                                                         "newRarity":  {
+                                                                           "Common":  33,
+                                                                           "Rare":  6,
+                                                                           "Epic":  0
+                                                                       }
+                                                     },
+                                               "2":  {
+                                                         "cumulativeTotal":  78,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  45,
+                                                                                  "Rare":  31,
+                                                                                  "Epic":  2
+                                                                              },
+                                                         "newTotal":  39,
+                                                         "newRarity":  {
+                                                                           "Common":  12,
+                                                                           "Rare":  25,
+                                                                           "Epic":  2
+                                                                       }
+                                                     },
+                                               "3":  {
+                                                         "cumulativeTotal":  96,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  45,
+                                                                                  "Rare":  39,
+                                                                                  "Epic":  12
+                                                                              },
+                                                         "newTotal":  18,
+                                                         "newRarity":  {
+                                                                           "Common":  0,
+                                                                           "Rare":  8,
+                                                                           "Epic":  10
+                                                                       }
+                                                     }
+                                           },
+                               "chapters":  {
+                                                "1":  [
+                                                          {
+                                                              "name":  "三拍",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "书脊",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "划痕",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "速读",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "铁卫",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "页角",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "移页签",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "皮甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "脉络",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "毒刺",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "破盾锤",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "复习",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "重击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "锯齿",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "挫锋",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "挪页",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "开篇",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "脚印",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "毒雾",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "息笔",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "藏锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "旁注",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "错位刃",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "封卷",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "倒书",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "考据",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "稳步",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "熏烟",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "急救包",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "余盾",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "续甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "轻刃",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "飞墨",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "铁壁击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "旧识",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "墨锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "初勘",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "影袭",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "破绽打击",
+                                                              "rarity":  "Rare"
+                                                          }
+                                                      ],
+                                                "2":  [
+                                                          {
+                                                              "name":  "墨蚀",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "磨砺",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "苦药",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "撕裂",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "追猎",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "流影",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "整理",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "磨锋纹",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "鲜红涂刃",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "逆握",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "渗毒斩",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "对照",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "并击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "游刃",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "缓毒",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "探卷",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "破势",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "毒发",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "近注",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "虎魄盾",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "孤注",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "沉红",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "应急护符",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "试锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "排阵",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "燃志",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "号令",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "穿书",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "盾击",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "毒血互换",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "夹页",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "逆题",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "刃甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "反制",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "承接",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "毒针",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "学术直觉",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "追注",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "伤痕反制",
+                                                              "rarity":  "Common"
+                                                          }
+                                                      ],
+                                                "3":  [
+                                                          {
+                                                              "name":  "余震",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "血潮",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "迷踪",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "长夜编目",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "绝唱",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "续写",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "校对",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "血祭",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "随风成阵",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "订正",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "定稿",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "腐蚀环",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "草稿",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "千刃",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "论证成篇",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "连环索引",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "追影",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "构篇",
+                                                              "rarity":  "Epic"
+                                                          }
+                                                      ]
+                                            }
+                           },
+                   "A2b":  {
+                               "placement":  "PR93 b96d25a 42/39/15",
+                               "rarity":  "fdb6f88 (N09/X42 candidate)",
+                               "summary":  {
+                                               "1":  {
+                                                         "cumulativeTotal":  42,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  36,
+                                                                                  "Rare":  6,
+                                                                                  "Epic":  0
+                                                                              },
+                                                         "newTotal":  42,
+                                                         "newRarity":  {
+                                                                           "Common":  36,
+                                                                           "Rare":  6,
+                                                                           "Epic":  0
+                                                                       }
+                                                     },
+                                               "2":  {
+                                                         "cumulativeTotal":  81,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  45,
+                                                                                  "Rare":  33,
+                                                                                  "Epic":  3
+                                                                              },
+                                                         "newTotal":  39,
+                                                         "newRarity":  {
+                                                                           "Common":  9,
+                                                                           "Rare":  27,
+                                                                           "Epic":  3
+                                                                       }
+                                                     },
+                                               "3":  {
+                                                         "cumulativeTotal":  96,
+                                                         "cumulativeRarity":  {
+                                                                                  "Common":  45,
+                                                                                  "Rare":  39,
+                                                                                  "Epic":  12
+                                                                              },
+                                                         "newTotal":  15,
+                                                         "newRarity":  {
+                                                                           "Common":  0,
+                                                                           "Rare":  6,
+                                                                           "Epic":  9
+                                                                       }
+                                                     }
+                                           },
+                               "chapters":  {
+                                                "1":  [
+                                                          {
+                                                              "name":  "三拍",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "书脊",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "划痕",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "速读",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "铁卫",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "移页签",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "皮甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "磨锋纹",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "毒刺",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "破盾锤",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "复习",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "重击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "页角",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "毒发",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "挫锋",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "挪页",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "开篇",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "脚印",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "试锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "毒雾",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "息笔",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "藏锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "旁注",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "错位刃",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "锯齿",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "倒书",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "考据",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "稳步",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "夹页",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "熏烟",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "急救包",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "刃甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "续甲",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "轻刃",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "飞墨",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "铁壁击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "旧识",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "缓毒",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "承接",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "墨锋",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "初勘",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "破绽打击",
+                                                              "rarity":  "Rare"
+                                                          }
+                                                      ],
+                                                "2":  [
+                                                          {
+                                                              "name":  "墨蚀",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "磨砺",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "盾击",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "苦药",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "撕裂",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "血潮",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "追猎",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "流影",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "整理",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "脉络",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "鲜红涂刃",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "逆握",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "渗毒斩",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "对照",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "并击",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "游刃",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "探卷",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "破势",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "近注",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "虎魄盾",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "孤注",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "沉红",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "应急护符",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "排阵",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "燃志",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "号令",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "穿书",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "订正",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "封卷",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "毒血互换",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "逆题",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "余盾",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "草稿",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "反制",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "毒针",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "学术直觉",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "追注",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "伤痕反制",
+                                                              "rarity":  "Common"
+                                                          },
+                                                          {
+                                                              "name":  "影袭",
+                                                              "rarity":  "Rare"
+                                                          }
+                                                      ],
+                                                "3":  [
+                                                          {
+                                                              "name":  "余震",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "迷踪",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "长夜编目",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "绝唱",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "续写",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "校对",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "血祭",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "随风成阵",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "定稿",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "腐蚀环",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "千刃",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "论证成篇",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "连环索引",
+                                                              "rarity":  "Epic"
+                                                          },
+                                                          {
+                                                              "name":  "追影",
+                                                              "rarity":  "Rare"
+                                                          },
+                                                          {
+                                                              "name":  "构篇",
+                                                              "rarity":  "Epic"
+                                                          }
+                                                      ]
+                                            }
+                           }
+               },
+    "changes":  [
+                    {
+                        "name":  "草稿",
+                        "a1Chapter":  3,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "承接",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "订正",
+                        "a1Chapter":  3,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "毒发",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "封卷",
+                        "a1Chapter":  1,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "缓毒",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "夹页",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "流影",
+                        "a1Chapter":  2,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Common",
+                        "a1Price":  60,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "脉络",
+                        "a1Chapter":  1,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "磨锋纹",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "刃甲",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "试锋",
+                        "a1Chapter":  2,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    },
+                    {
+                        "name":  "稳步",
+                        "a1Chapter":  1,
+                        "a2bChapter":  1,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  45,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "血潮",
+                        "a1Chapter":  3,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Epic",
+                        "a2aRarity":  "Epic",
+                        "a1Price":  75,
+                        "a2Price":  75
+                    },
+                    {
+                        "name":  "影袭",
+                        "a1Chapter":  1,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Rare",
+                        "a2aRarity":  "Rare",
+                        "a1Price":  60,
+                        "a2Price":  60
+                    },
+                    {
+                        "name":  "余盾",
+                        "a1Chapter":  1,
+                        "a2bChapter":  2,
+                        "a1Rarity":  "Common",
+                        "a2aRarity":  "Common",
+                        "a1Price":  45,
+                        "a2Price":  45
+                    }
+                ],
+    "keyProbability":  {
+                           "A1/稳步":  {
+                                         "rarity":  "Common",
+                                         "rewardFirstSlot":  {
+                                                                 "1":  0.017647,
+                                                                 "2":  0.013333,
+                                                                 "3":  0.013333
+                                                             },
+                                         "shopSlot":  {
+                                                          "1":  0.029412,
+                                                          "2":  0.022222,
+                                                          "3":  0.022222
+                                                      }
+                                     },
+                           "A1/流影":  {
+                                         "rarity":  "Rare",
+                                         "rewardFirstSlot":  {
+                                                                 "1":  0,
+                                                                 "2":  0.009677,
+                                                                 "3":  0.007692
+                                                             },
+                                         "shopSlot":  {
+                                                          "1":  0,
+                                                          "2":  0.032258,
+                                                          "3":  0.025641
+                                                      }
+                                     },
+                           "A2a/稳步":  {
+                                          "rarity":  "Rare",
+                                          "rewardFirstSlot":  {
+                                                                  "1":  0.05,
+                                                                  "2":  0.009677,
+                                                                  "3":  0.007692
+                                                              },
+                                          "shopSlot":  {
+                                                           "1":  0.166667,
+                                                           "2":  0.032258,
+                                                           "3":  0.025641
+                                                       }
+                                      },
+                           "A2a/流影":  {
+                                          "rarity":  "Common",
+                                          "rewardFirstSlot":  {
+                                                                  "1":  0,
+                                                                  "2":  0.013333,
+                                                                  "3":  0.013333
+                                                              },
+                                          "shopSlot":  {
+                                                           "1":  0,
+                                                           "2":  0.022222,
+                                                           "3":  0.022222
+                                                       }
+                                      }
+                       }
+}
