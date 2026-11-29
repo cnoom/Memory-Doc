@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.0652239">
+  <test-suite type="TestSuite" id="1000" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="73" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.065224" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1084" name="MemoryRouge.Tests.EditMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.EditMode.dll" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.054536" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28980" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1085" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.052563" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1086" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="72" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.050177" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1074" name="RuntimeStateClassificationTests" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.046443" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1078" name="只读自动属性与编译器生成字段均纳入扫描" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.只读自动属性与编译器生成字段均纳入扫描" methodname="只读自动属性与编译器生成字段均纳入扫描" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="79266917" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.017800" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1076" name="声明值与豁免理由合法" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.声明值与豁免理由合法" methodname="声明值与豁免理由合法" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="920260130" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.003004" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1077" name="已知字段声明与D2一致" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.已知字段声明与D2一致" methodname="已知字段声明与D2一致" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="1948459038" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.004663" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1075" name="所有运行时字段与可写属性均声明生命周期" fullname="MemoryRouge.Tests.RuntimeStateClassificationTests.所有运行时字段与可写属性均声明生命周期" methodname="所有运行时字段与可写属性均声明生命周期" classname="MemoryRouge.Tests.RuntimeStateClassificationTests" runstate="Runnable" seed="1523294157" result="Passed" start-time="2026-11-29 05:39:10Z" end-time="2026-11-29 05:39:10Z" duration="0.002206" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
