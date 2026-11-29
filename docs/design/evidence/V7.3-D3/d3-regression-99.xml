@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="99" result="Passed" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 11:16:25Z" end-time="2026-11-29 11:16:26Z" duration="0.3056043">
+  <test-suite type="TestSuite" id="2836" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1636" result="Passed" start-time="2026-11-29 11:16:25Z" end-time="2026-11-29 11:16:26Z" duration="0.305604" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2825" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1636" result="Passed" start-time="2026-11-29 11:16:25Z" end-time="2026-11-29 11:16:26Z" duration="0.287760" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29984" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2826" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1636" result="Passed" start-time="2026-11-29 11:16:25Z" end-time="2026-11-29 11:16:26Z" duration="0.279180" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2827" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1636" result="Passed" start-time="2026-11-29 11:16:25Z" end-time="2026-11-29 11:16:26Z" duration="0.274181" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2832" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1184" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.263929" total="99" passed="99" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1921" name="LifecycleCleanupTests" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.175415" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1951" name="D2a关键字段_生命周期声明仍存在" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.D2a关键字段_生命周期声明仍存在" methodname="D2a关键字段_生命周期声明仍存在" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="761057313" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.064906" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1928" name="同一离场流程_重复调用不重复结算" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.同一离场流程_重复调用不重复结算" methodname="同一离场流程_重复调用不重复结算" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1560203818" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.015740" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1950" name="回访记录_离场清除_回原格不恢复" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.回访记录_离场清除_回原格不恢复" methodname="回访记录_离场清除_回原格不恢复" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="984761810" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.003060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1938" name="增生副本_修改不回写源实例" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.增生副本_修改不回写源实例" methodname="增生副本_修改不回写源实例" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="638846656" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.011241" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1937" name="增生副本_同场多个副本ID唯一" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.增生副本_同场多个副本ID唯一" methodname="增生副本_同场多个副本ID唯一" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1160686578" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.005239" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1936" name="增生副本_新ID_默认状态_不继承运行历史" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.增生副本_新ID_默认状态_不继承运行历史" methodname="增生副本_新ID_默认状态_不继承运行历史" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="894590566" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1939" name="增生副本_继承定义与升级" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.增生副本_继承定义与升级" methodname="增生副本_继承定义与升级" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="580359265" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.006464" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1943" name="学者强化_正常离场保留" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.学者强化_正常离场保留" methodname="学者强化_正常离场保留" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1626253313" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.013075" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1945" name="学者强化_洗回再上桌保留" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.学者强化_洗回再上桌保留" methodname="学者强化_洗回再上桌保留" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1379211381" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000528" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1946" name="学者强化_真实手动翻开累计上限2_重铺不增加" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.学者强化_真实手动翻开累计上限2_重铺不增加" methodname="学者强化_真实手动翻开累计上限2_重铺不增加" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="209152525" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000474" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1944" name="学者强化_重铺保留" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.学者强化_重铺保留" methodname="学者强化_重铺保留" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="335791610" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000519" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1929" name="实例身份_离场再入不变" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.实例身份_离场再入不变" methodname="实例身份_离场再入不变" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="852890912" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001588" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1942" name="待决移动请求_退出清空移动汇_不判负_不污染新战斗" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.待决移动请求_退出清空移动汇_不判负_不污染新战斗" methodname="待决移动请求_退出清空移动汇_不判负_不污染新战斗" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="864799730" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002277" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1926" name="战斗失败_终局清理清空五区" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.战斗失败_终局清理清空五区" methodname="战斗失败_终局清理清空五区" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1820132423" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1925" name="战斗胜利_终局清理清空五区" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.战斗胜利_终局清理清空五区" methodname="战斗胜利_终局清理清空五区" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1611208834" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000611" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1947" name="新战斗_学者强化归零" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.新战斗_学者强化归零" methodname="新战斗_学者强化归零" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="574474820" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000352" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1934" name="新战斗不继承旧战斗运行状态" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.新战斗不继承旧战斗运行状态" methodname="新战斗不继承旧战斗运行状态" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="68322298" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002929" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1931" name="普通卡牌离场_不清空PreparedQueue" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.普通卡牌离场_不清空PreparedQueue" methodname="普通卡牌离场_不清空PreparedQueue" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="626876838" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000718" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1922" name="正常离场_清BoardPresence且InstanceId稳定" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.正常离场_清BoardPresence且InstanceId稳定" methodname="正常离场_清BoardPresence且InstanceId稳定" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1241097463" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001117" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1924" name="洗回再上桌_保留InstanceId且状态洁净" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.洗回再上桌_保留InstanceId且状态洁净" methodname="洗回再上桌_保留InstanceId且状态洁净" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1199546347" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001521" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1935" name="移动与交换_不走上桌初始化_保留临时状态" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.移动与交换_不走上桌初始化_保留临时状态" methodname="移动与交换_不走上桌初始化_保留临时状态" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="34938500" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001047" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1941" name="终局清理_未消费的NextEnemyDirectHit被清空" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.终局清理_未消费的NextEnemyDirectHit被清空" methodname="终局清理_未消费的NextEnemyDirectHit被清空" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="681783142" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000461" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1933" name="终局清理_非空PreparedQueue_失败清空" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.终局清理_非空PreparedQueue_失败清空" methodname="终局清理_非空PreparedQueue_失败清空" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="68970695" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000406" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1932" name="终局清理_非空PreparedQueue_胜利清空" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.终局清理_非空PreparedQueue_胜利清空" methodname="终局清理_非空PreparedQueue_胜利清空" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1513208345" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002934" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1949" name="翻回计数_离场保留" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.翻回计数_离场保留" methodname="翻回计数_离场保留" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="496758760" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000416" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1927" name="退出战斗_放弃入口终局" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.退出战斗_放弃入口终局" methodname="退出战斗_放弃入口终局" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="2095903538" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.013917" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1930" name="配对与回合共享状态_不被卡牌离场误清" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.配对与回合共享状态_不被卡牌离场误清" methodname="配对与回合共享状态_不被卡牌离场误清" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1777756492" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000629" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1923" name="重铺_复用统一离场入口且新桌面无残留" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.重铺_复用统一离场入口且新桌面无残留" methodname="重铺_复用统一离场入口且新桌面无残留" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="150007811" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000877" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1940" name="镜像返还_原实例身份保持_不产生副本" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.镜像返还_原实例身份保持_不产生副本" methodname="镜像返还_原实例身份保持_不产生副本" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1094570947" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.004189" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1948" name="首翻限次_离场不恢复" fullname="MemoryRouge.Tests.Battle.LifecycleCleanupTests.首翻限次_离场不恢复" methodname="首翻限次_离场不恢复" classname="MemoryRouge.Tests.Battle.LifecycleCleanupTests" runstate="Runnable" seed="1012766672" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000445" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2726" name="V73P2GComboTests" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" testcasecount="65" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.052071" total="65" passed="65" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="2775" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.025748" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2727" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,0,0,267,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,0,0,267,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1157326750" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.004516" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2728" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,0,1,249,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,0,1,249,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1959721195" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002864" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2729" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,1,0,261,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,1,0,261,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="999484773" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000980" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2730" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,1,1,243,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,0,1,1,243,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="240929312" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000554" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2731" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,0,0,256,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,0,0,256,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1857123997" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000246" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2732" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,0,1,238,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,0,1,238,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2000274586" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000266" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2733" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,1,0,248,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,1,0,248,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="402037156" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000260" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2734" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,1,1,230,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,False,1,1,1,230,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2014115619" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000302" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2735" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,0,0,247,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,0,0,247,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1368825803" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000385" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2736" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,0,1,229,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,0,1,229,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="833457049" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000328" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2737" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,1,0,237,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,1,0,237,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2095068538" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000290" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2738" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,1,1,219,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,0,1,1,219,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="195012315" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000315" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2739" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,0,0,236,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,0,0,236,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1314135122" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000205" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2740" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,0,1,218,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,0,1,218,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="187738845" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000252" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2741" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,1,0,224,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,1,0,224,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="689939631" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000258" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2742" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,1,1,206,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(0,True,1,1,1,206,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="220915526" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000307" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2743" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,0,0,245,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,0,0,245,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="89494459" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000232" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2744" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,0,1,227,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,0,1,227,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1199701813" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000357" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2745" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,1,0,235,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,1,0,235,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="788042155" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000302" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2746" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,1,1,217,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,0,1,1,217,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1799124131" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000346" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2747" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,0,0,234,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,0,0,234,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="524307049" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000209" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2748" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,0,1,216,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,0,1,216,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1570876092" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000241" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2749" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,1,0,222,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,1,0,222,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="987562047" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000278" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2750" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,1,1,204,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,False,1,1,1,204,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="605314813" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000311" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2751" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,0,0,225,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,0,0,225,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1787012894" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000197" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2752" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,0,1,207,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,0,1,207,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2145634460" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000247" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2753" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,1,0,211,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,1,0,211,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1613823158" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000297" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2754" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,1,1,193,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,0,1,1,193,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="506017752" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000308" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2755" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,0,0,214,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,0,0,214,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1952590547" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000191" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2756" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,0,1,196,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,0,1,196,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="371966645" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000281" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2757" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,1,0,198,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,1,0,198,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1900800545" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000267" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2758" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,1,1,180,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(2,True,1,1,1,180,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1069718811" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000337" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2759" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,0,0,196,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,0,0,196,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2042009753" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000219" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2760" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,0,1,178,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,0,1,178,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="305721132" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000289" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2761" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,1,0,180,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,1,0,180,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1341992291" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000259" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2762" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,1,1,162,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,0,1,1,162,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="648567868" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000321" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2763" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,0,0,183,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,0,0,183,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="382722006" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000213" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2764" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,0,1,165,12)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,0,1,165,12)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1522551501" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000246" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2765" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,1,0,165,14)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,1,0,165,14)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1069671258" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000260" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2766" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,1,1,147,26)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,False,1,1,1,147,26)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2140973434" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000337" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2767" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,0,0,172,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,0,0,172,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1319637350" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000217" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2768" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,0,1,154,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,0,1,154,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="885363486" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000253" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2769" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,1,0,152,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,1,0,152,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1093392579" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000503" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2770" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,1,1,134,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,0,1,1,134,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="408647706" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000361" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2771" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,0,0,159,0)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,0,0,159,0)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="357618104" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000229" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2772" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,0,1,141,18)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,0,1,141,18)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1309945475" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000268" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2773" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,1,0,137,22)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,1,0,137,22)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1164536303" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000270" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2774" name="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,1,1,119,40)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值(5,True,1,1,1,119,40)" methodname="组合_力量乘升级乘血契剑鞘乘准备态_千刃十段单包实际值" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1261806892" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000506" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="2776" name="组合_升级穿书直接命中附伤乘连环索引乘升级夹页_连锁核心不足六段不追加" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_升级穿书直接命中附伤乘连环索引乘升级夹页_连锁核心不足六段不追加" methodname="组合_升级穿书直接命中附伤乘连环索引乘升级夹页_连锁核心不足六段不追加" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="950437362" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002201" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2791" name="组合_探卷失败循环后配对_学者加在升级后基础段_成长不吃学者不升级_罗盘每回合一次" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_探卷失败循环后配对_学者加在升级后基础段_成长不吃学者不升级_罗盘每回合一次" methodname="组合_探卷失败循环后配对_学者加在升级后基础段_成长不吃学者不升级_罗盘每回合一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="2037079059" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001180" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2790" name="组合_毒刺飞墨故意失败循环_学者叠加_笔记本罗盘每回合一次_徽章每场一次_行动条照常加一_次数不重置" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_毒刺飞墨故意失败循环_学者叠加_笔记本罗盘每回合一次_徽章每场一次_行动条照常加一_次数不重置" methodname="组合_毒刺飞墨故意失败循环_学者叠加_笔记本罗盘每回合一次_徽章每场一次_行动条照常加一_次数不重置" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1689626101" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.002266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="2788" name="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.005056" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2785" name="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(0,279,3,276)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(0,279,3,276)" methodname="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="492252050" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.003619" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2786" name="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(4,275,7,268)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(4,275,7,268)" methodname="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="437461626" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000301" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2787" name="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(12,267,15,252)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发(12,267,15,252)" methodname="组合_毒发加毒针混对_卡牌主动毒事件不误触毒蚀心脏与酸蚀漏斗_仅定时毒触发" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1860081755" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000238" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="2784" name="组合_流血五件套_撕裂额外结算致死即停_补层不补发" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_撕裂额外结算致死即停_补层不补发" methodname="组合_流血五件套_撕裂额外结算致死即停_补层不补发" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1946046974" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001746" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="2783" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.003471" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2777" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(0,False,265,3)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(0,False,265,3)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="417520973" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001075" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2778" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(3,False,248,5)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(3,False,248,5)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="864965879" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000271" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2779" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(6,False,230,8)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(6,False,230,8)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1146046204" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000226" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2780" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(0,True,243,6)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(0,True,243,6)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="384271047" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000234" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2781" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(3,True,225,8)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(3,True,225,8)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1953765506" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000223" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2782" name="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(6,True,207,11)" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次(6,True,207,11)" methodname="组合_流血五件套_血潮棱镜撕裂指环鲜红涂刃加撕裂_各放大只发生一次" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="13511964" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000225" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="2789" name="组合_订正加腐蚀环混对_翻开施毒先于配对快照_整对加层各一次且不误触遗物" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_订正加腐蚀环混对_翻开施毒先于配对快照_整对加层各一次且不误触遗物" methodname="组合_订正加腐蚀环混对_翻开施毒先于配对快照_整对加层各一次且不误触遗物" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="405342100" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000952" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2794" name="组合_镜像回声次战恢复_新战斗首次消耗配对再次返弃" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_镜像回声次战恢复_新战斗首次消耗配对再次返弃" methodname="组合_镜像回声次战恢复_新战斗首次消耗配对再次返弃" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1000350799" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000846" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2793" name="组合_镜像返还后再配对实际消耗_构篇随风成阵封口绷带叠页行军旗记忆王冠同持_零一二四对" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_镜像返还后再配对实际消耗_构篇随风成阵封口绷带叠页行军旗记忆王冠同持_零一二四对" methodname="组合_镜像返还后再配对实际消耗_构篇随风成阵封口绷带叠页行军旗记忆王冠同持_零一二四对" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="1620916223" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.005002" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2792" name="组合_页角游刃失败循环后配对_学者加在升级后基础值_罗盘同回合不重复" fullname="MemoryRouge.Tests.Battle.V73P2GComboTests.组合_页角游刃失败循环后配对_学者加在升级后基础值_罗盘同回合不重复" methodname="组合_页角游刃失败循环后配对_学者加在升级后基础值_罗盘同回合不重复" classname="MemoryRouge.Tests.Battle.V73P2GComboTests" runstate="Runnable" seed="393210056" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000961" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2795" name="V73P2GUpgradeMatrixTests" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.018508" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2796" name="升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" methodname="升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="921151436" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.012297" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2797" name="升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" methodname="升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="823838414" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.001334" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <reason>
+                  <message><![CDATA[未设置 V73_UPGRADE_DUMP：不写文件]]></message>
+                </reason>
+              </test-case>
+              <test-case id="2799" name="学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" methodname="学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="1112243842" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000702" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2798" name="学者叠加_升级速读_加一加在升级后的基础与翻开值上" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.学者叠加_升级速读_加一加在升级后的基础与翻开值上" methodname="学者叠加_升级速读_加一加在升级后的基础与翻开值上" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="1009459266" result="Passed" start-time="2026-11-29 11:16:26Z" end-time="2026-11-29 11:16:26Z" duration="0.000577" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
