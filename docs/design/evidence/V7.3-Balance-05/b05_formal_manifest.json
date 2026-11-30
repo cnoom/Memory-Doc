@@ -1,0 +1,84 @@
+{
+  "stage": "V7.3-Balance-05",
+  "date": "2026-11-30",
+  "baseline": {
+    "MemoryRouge": "a208b79/tree efcc7174",
+    "Memory-Doc": "6c31119",
+    "Unity": "6000.3.27f1"
+  },
+  "runs": [
+    {
+      "file": "e2-resource-aware-m50-1-300.jsonl",
+      "runs": 300,
+      "memory": "50",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m50-fix1-resource-aware",
+      "sha256": "55be399e5eb8a4d7b34761376b0b5a5df3a450b5528927e7edf050aed717eb70"
+    },
+    {
+      "file": "e2-resource-aware-m50-2001-2100.jsonl",
+      "runs": 100,
+      "memory": "50",
+      "seedStart": 2001,
+      "fingerprint": "d7-e2-A1-m50-fix1-resource-aware",
+      "sha256": "6a0fb4bd8d8488920f9a85b80f2b83bd7bce72631ada65c437f9c9aca3549e32"
+    },
+    {
+      "file": "e2-score-m0-1-50.jsonl",
+      "runs": 50,
+      "memory": "0",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m0-fix1",
+      "sha256": "00bde612168298dfb69147f1a3e903e8b1a80f0b829d56c626ae891e8b0da67e"
+    },
+    {
+      "file": "e2-score-m100-1-200.jsonl",
+      "runs": 200,
+      "memory": "100",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m100-fix1",
+      "sha256": "08a8d5bab31ceea1ac42c76204ec39e457939f2330c4501cb0abf758b86116ec"
+    },
+    {
+      "file": "e2-score-m25-1-200.jsonl",
+      "runs": 200,
+      "memory": "25",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m25-fix1",
+      "sha256": "3567d92109c8838c4e80107246a0df0643bdf859bae2655733a0d5c88be754eb"
+    },
+    {
+      "file": "e2-score-m50-1-1000.jsonl",
+      "runs": 1000,
+      "memory": "50",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m50-fix1",
+      "sha256": "9c690894b1b143f5b8e6b6a1e74399619e5d8bdacecc4a2d723fa028dd066470"
+    },
+    {
+      "file": "e2-score-m50-2001-2100.jsonl",
+      "runs": 100,
+      "memory": "50",
+      "seedStart": 2001,
+      "fingerprint": "d7-e2-A1-m50-fix1",
+      "sha256": "d39b6152d21cb6eeb58a4a6cfba9e3058b8c6de67f8148fc9fe9eda415b24997"
+    },
+    {
+      "file": "e2-score-m75-1-200.jsonl",
+      "runs": 200,
+      "memory": "75",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m75-fix1",
+      "sha256": "4429166e392c8e0975923ff0609cc1d340b1a916868ff19b07bfe52cca080eaa"
+    },
+    {
+      "file": "e2-synergy-m50-1-300.jsonl",
+      "runs": 300,
+      "memory": "50",
+      "seedStart": 1,
+      "fingerprint": "d7-e2-A1-m50-fix1-synergy",
+      "sha256": "1b33ecbfb24a021c11f12dd665b8e99e21648cc87ad6596661d574b66ce43bad"
+    }
+  ],
+  "raw_root": "G:/project/memoryrouge-balance-01-evidence/b05/formal"
+}
