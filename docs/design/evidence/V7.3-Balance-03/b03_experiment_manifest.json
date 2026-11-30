@@ -133,5 +133,11 @@
     "seeds": 5,
     "memory": 100
   },
-  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b03"
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b03",
+  "pull_requests": {
+    "memory_doc": 20,
+    "memory_rouge_experiment": 99,
+    "memory_rouge_contract_pin": 98
+  },
+  "doc_commit": "b72b9bd"
 }
