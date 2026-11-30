@@ -1,0 +1,156 @@
+{
+  "before": {
+    "capacity": 12,
+    "deck": [
+      {
+        "name": "考据",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "挫锋",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": true,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "页角",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "破绽打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "考据",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "破绽打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "急救包",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "笔记",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "读书笔记",
+        "upgraded": false,
+        "resonated": false
+      }
+    ],
+    "upgraded": [
+      [
+        3,
+        "打击"
+      ]
+    ]
+  },
+  "checks": {
+    "P05": {
+      "removed_upgraded": "打击",
+      "inserted": {
+        "name": "打击",
+        "upgraded": true,
+        "resonated": false
+      },
+      "pass": false
+    }
+  },
+  "after": {
+    "capacity": 12,
+    "deck": [
+      {
+        "name": "考据",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "挫锋",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": true,
+        "resonated": false
+      },
+      {
+        "name": "打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "页角",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "破绽打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "考据",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "破绽打击",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "急救包",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "笔记",
+        "upgraded": false,
+        "resonated": false
+      },
+      {
+        "name": "读书笔记",
+        "upgraded": false,
+        "resonated": false
+      }
+    ],
+    "upgraded": [
+      [
+        3,
+        "打击"
+      ]
+    ]
+  },
+  "status": "FAIL"
+}

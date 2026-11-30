@@ -1,0 +1,28 @@
+{
+  "reason": "player could not be brought to foreground",
+  "argv": [
+    "human_player.py",
+    "--seed",
+    "12345",
+    "--memory",
+    "50",
+    "--aggression",
+    "50",
+    "--resume-probability",
+    "0.14",
+    "--stop-chapter",
+    "2",
+    "--max-nodes",
+    "60",
+    "--relic-buy",
+    "always",
+    "--shots",
+    "key",
+    "--result",
+    "G:/project/memoryrouge-balance-01-evidence/b05/player/human-result.json",
+    "--close-player"
+  ],
+  "telemetry": "G:\\project\\memoryrouge-balance-05\\tools\\guiacc",
+  "save_path": "C:\\Users\\MLTZ\\AppData\\LocalLow\\DefaultCompany\\MemoryRouge\\Saves\\main.save",
+  "latest_checkpoint": null
+}
