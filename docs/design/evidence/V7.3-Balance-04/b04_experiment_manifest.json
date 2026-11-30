@@ -30,7 +30,8 @@
     "balance03_doc": 20,
     "balance03_exp": 99,
     "balance04_exp": 100,
-    "pr93": "open b96d25a tree 35fd33be"
+    "pr93": "open b96d25a tree 35fd33be",
+    "balance04_doc": 21
   },
   "runs": [
     {
@@ -62,5 +63,6 @@
     "relic_battles": 102,
     "pressure_battles": 120
   },
-  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b04"
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b04",
+  "doc_commit": "1ef00cd"
 }
