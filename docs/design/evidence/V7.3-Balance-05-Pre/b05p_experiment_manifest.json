@@ -1,0 +1,54 @@
+{
+  "stage": "V7.3-Balance-05-Pre",
+  "date": "2026-11-30",
+  "baseline": {
+    "MemoryRouge": "88a635b2d70502c0e9bc3d16b5dfbd2bdb1d2fbc/tree 921f7645",
+    "Memory-Doc": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+    "Memory-Art": "79e355cb27c883713b378239db5ab7d9bbe4b929",
+    "Unity": "6000.3.27f1"
+  },
+  "experiment_branch": {
+    "name": "exp/v73-balance-05-pre",
+    "head": "3a3b10b",
+    "worktree": "G:/project/memoryrouge-balance-05-pre"
+  },
+  "pull_requests": {
+    "contract_pin": 98,
+    "balance03_doc": 20,
+    "balance04_doc": 21,
+    "balance03_exp": 99,
+    "balance04_exp": 100,
+    "balance05pre_exp": 101,
+    "pr93": "open b96d25a tree 35fd33be"
+  },
+  "seeds": {
+    "dev_smoke": "201-220",
+    "formal": "201-300",
+    "historical_1_1000": "reserved",
+    "independent_2001_2100": "reserved"
+  },
+  "runs": [
+    {
+      "file": "formal/e2-control-score-m50-201-300.jsonl",
+      "fingerprint": "d7-e2-A1-m50-fix1",
+      "memory": "50",
+      "seedStart": 201,
+      "sha256": "90a3bf3d730582f9acd936059fb511c9760ba5fa9746cb210b165dc3c3eb297b"
+    },
+    {
+      "file": "formal/e2-resource-aware-m50-201-300.jsonl",
+      "fingerprint": "d7-e2-A1-m50-fix1-resource-aware",
+      "memory": "50",
+      "seedStart": 201,
+      "sha256": "68733ae40483cf7888f9d163c00f39902597c79f0d2491c5eeb7192d78efa66f"
+    },
+    {
+      "file": "smoke/e2-resource-aware-v2-m50-201-220.jsonl",
+      "fingerprint": "d7-e2-A1-m50-fix1-resource-aware",
+      "memory": "50",
+      "seedStart": 201,
+      "sha256": "d6af631649556e9ca21f2e43030092c6d0502e2fa96e94ef7a536adfa9e47944"
+    }
+  ],
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b05pre"
+}

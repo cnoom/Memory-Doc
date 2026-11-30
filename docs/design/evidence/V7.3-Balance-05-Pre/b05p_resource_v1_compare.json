@@ -1,0 +1,62 @@
+[
+  {
+    "metric": "reach2",
+    "control": 0.5,
+    "candidate": 0.2,
+    "diff_pp": -30.0,
+    "ci95": [
+      -40.0,
+      -20.0
+    ]
+  },
+  {
+    "metric": "reach3",
+    "control": 0.19,
+    "candidate": 0.05,
+    "diff_pp": -14.0,
+    "ci95": [
+      -22.0,
+      -6.0
+    ]
+  },
+  {
+    "metric": "formedChapter1",
+    "control": 0.27,
+    "candidate": 0.2,
+    "diff_pp": -7.0,
+    "ci95": [
+      -16.0,
+      2.0
+    ]
+  },
+  {
+    "metric": "formedChapter2",
+    "control": 0.06,
+    "candidate": 0.02,
+    "diff_pp": -4.0,
+    "ci95": [
+      -10.0,
+      1.0
+    ]
+  },
+  {
+    "metric": "formedChapter2Strict",
+    "control": 0.04,
+    "candidate": 0.01,
+    "diff_pp": -3.0,
+    "ci95": [
+      -8.0,
+      1.0
+    ]
+  },
+  {
+    "metric": "victory",
+    "control": 0.02,
+    "candidate": 0.01,
+    "diff_pp": -1.0,
+    "ci95": [
+      -5.0,
+      2.0
+    ]
+  }
+]
