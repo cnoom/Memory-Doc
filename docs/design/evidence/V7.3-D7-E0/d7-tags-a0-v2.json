@@ -1,0 +1,1727 @@
+{
+ "items": [
+  {
+   "designId": "S01",
+   "name": "速读",
+   "version": "A0",
+   "axis": [
+    "Defense",
+    "Memory"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "翻开格挡",
+   "payoffCondition": "—",
+   "synergies": "防御/翻回",
+   "prerequisites": "翻开",
+   "basis": "A0 current: 获得7点格挡。[翻开] 获得2点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "速读"
+  },
+  {
+   "designId": "S02",
+   "name": "墨锋",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "多段伤害",
+   "synergies": "力量/多段",
+   "prerequisites": "无",
+   "basis": "A0 current: 造成2段4点伤害。[翻开] 造成1点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "墨锋"
+  },
+  {
+   "designId": "S03",
+   "name": "初勘",
+   "version": "A0",
+   "axis": [
+    "Defense",
+    "Memory"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "翻开格挡",
+   "payoffCondition": "—",
+   "synergies": "防御/翻回",
+   "prerequisites": "敌人有负面状态",
+   "basis": "A0 current: 获得7点格挡。[翻开] 敌人有负面状态时，获得2点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "初勘"
+  },
+  {
+   "designId": "S07",
+   "name": "考据",
+   "version": "A0",
+   "axis": [
+    "Memory"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "曾翻回追加段",
+   "payoffCondition": "—",
+   "synergies": "翻回/多段",
+   "prerequisites": "本实例曾翻回",
+   "basis": "A0 current: 造成2段4点伤害；本实例曾翻回时，追加1段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "考据"
+  },
+  {
+   "designId": "S08",
+   "name": "复习",
+   "version": "A0",
+   "axis": [
+    "Defense",
+    "Memory"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "翻回格挡",
+   "payoffCondition": "—",
+   "synergies": "防御/翻回",
+   "prerequisites": "真实翻回",
+   "basis": "A0 current: 获得7点格挡。[翻回] 获得2点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "复习"
+  },
+  {
+   "designId": "S14",
+   "name": "书脊",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "Bridge",
+    "DefenseSupport"
+   ],
+   "startCondition": "自身有护甲时施加流血",
+   "payoffCondition": "格挡",
+   "synergies": "护甲/流血",
+   "prerequisites": "自身有护甲",
+   "basis": "A0 current: 获得7点格挡；自身有护甲时，额外施加1层流血。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "书脊"
+  },
+  {
+   "designId": "S15",
+   "name": "页角",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "本实例曾翻回",
+   "payoffCondition": "额外2格挡",
+   "synergies": "翻回/防御",
+   "prerequisites": "本实例曾翻回",
+   "basis": "A0 current: 获得8点格挡；本实例曾翻回时，额外获得2点格挡。;[{\"op\": \"gainBlock\", \"amount\": 8}]",
+   "productionId": "页角"
+  },
+  {
+   "designId": "S19",
+   "name": "封卷",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff",
+    "Bridge",
+    "DefenseSupport"
+   ],
+   "startCondition": "曾翻回时施加流血",
+   "payoffCondition": "已有流血时独立附伤",
+   "synergies": "翻回/流血",
+   "prerequisites": "本实例曾翻回/敌人有流血",
+   "basis": "A0 current: 获得7点格挡；本实例曾翻回时，施加1层流血；敌人已有流血时，额外造成1包3点附加伤害。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "封卷"
+  },
+  {
+   "designId": "S20",
+   "name": "开篇",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "施血",
+   "payoffCondition": "伤害",
+   "synergies": "流血/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 造成7点伤害，施加1层流血。;[{\"op\": \"damage\", \"amount\": 7}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Bleed\"}]",
+   "productionId": "开篇"
+  },
+  {
+   "designId": "S21",
+   "name": "息笔",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡0时额外格挡",
+   "synergies": "防御/成长",
+   "prerequisites": "配对前格挡0",
+   "basis": "A0 current: 获得8点格挡；自身格挡为0且护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 8}]",
+   "productionId": "息笔"
+  },
+  {
+   "designId": "S25",
+   "name": "旁注",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "格挡/附伤",
+   "payoffCondition": "—",
+   "synergies": "防御/附伤",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得6点格挡，造成2点附加伤害。;[{\"op\": \"gainBlock\", \"amount\": 6}, {\"op\": \"additionalDamage\", \"amount\": 2}]",
+   "productionId": "旁注"
+  },
+  {
+   "designId": "N01",
+   "name": "重击",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "高额伤害",
+   "synergies": "力量/兑现",
+   "prerequisites": "无",
+   "basis": "A0 current: 造成9点伤害。;[{\"op\": \"damage\", \"amount\": 9}]",
+   "productionId": "重击"
+  },
+  {
+   "designId": "N02",
+   "name": "破盾锤",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 造成7点伤害；敌人有格挡时，额外造成3点伤害。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "破甲锤"
+  },
+  {
+   "designId": "N04",
+   "name": "挫锋",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "施血",
+   "payoffCondition": "伤害",
+   "synergies": "流血/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 造成7点伤害，施加2层流血。;[{\"op\": \"damage\", \"amount\": 7}, {\"op\": \"applyStatus\", \"amount\": 2, \"status\": \"Bleed\"}]",
+   "productionId": "挫锋"
+  },
+  {
+   "designId": "N05",
+   "name": "破绽打击",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "易伤",
+   "payoffCondition": "伤害",
+   "synergies": "易伤/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 造成9点伤害，施加1回合易伤。;[{\"op\": \"damage\", \"amount\": 9}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Vulnerable\"}]",
+   "productionId": "破绽打击"
+  },
+  {
+   "designId": "N06",
+   "name": "铁卫",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "格挡",
+   "payoffCondition": "—",
+   "synergies": "防御",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得9点格挡。;[{\"op\": \"gainBlock\", \"amount\": 9}]",
+   "productionId": "铁卫"
+  },
+  {
+   "designId": "N07",
+   "name": "皮甲",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对获得护甲",
+   "payoffCondition": "格挡",
+   "synergies": "防御/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡；自身护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "皮甲"
+  },
+  {
+   "designId": "N08",
+   "name": "急救包",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "格挡/治疗",
+   "payoffCondition": "—",
+   "synergies": "防御/治疗",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡，恢复2点生命。;[{\"op\": \"gainBlock\", \"amount\": 7}, {\"op\": \"heal\", \"amount\": 2}]",
+   "productionId": "急救包"
+  },
+  {
+   "designId": "N09",
+   "name": "稳步",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对获得护甲",
+   "payoffCondition": "格挡",
+   "synergies": "护甲/防御",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得8点格挡；自身生命≤50%且护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 8}]",
+   "productionId": "稳步"
+  },
+  {
+   "designId": "N18",
+   "name": "熏烟",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "虚弱",
+   "payoffCondition": "格挡",
+   "synergies": "防御/弱化",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡，施加1回合虚弱。;[{\"op\": \"gainBlock\", \"amount\": 7}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Weak\"}]",
+   "productionId": "熏烟"
+  },
+  {
+   "designId": "X01",
+   "name": "轻刃",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "多段伤害",
+   "synergies": "力量/多段",
+   "prerequisites": "自身力量≥2",
+   "basis": "A0 current: 造成3段2点伤害；其中第2段基础伤害+1、第3段基础伤害+2；自身力量≥2时，追加1段2点伤害。;[{\"op\": \"damage\", \"amount\": 2}, {\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "轻刃"
+  },
+  {
+   "designId": "X06",
+   "name": "三拍",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "第三段有效命中施加流血",
+   "payoffCondition": "三段伤害",
+   "synergies": "流血/多段",
+   "prerequisites": "命中第三段",
+   "basis": "A0 current: 造成3段3点伤害；第三段有效命中时，施加1层流血。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}]",
+   "productionId": "三拍"
+  },
+  {
+   "designId": "X09",
+   "name": "划痕",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff",
+    "Bridge"
+   ],
+   "startCondition": "命中施加流血",
+   "payoffCondition": "已有流血时附伤",
+   "synergies": "流血/附伤",
+   "prerequisites": "敌人已有流血",
+   "basis": "A0 current: 造成6点伤害，施加1层流血；敌人已有流血时，额外造成2点附加伤害。;[{\"op\": \"damage\", \"amount\": 6}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Bleed\"}]",
+   "productionId": "划痕"
+  },
+  {
+   "designId": "X10",
+   "name": "锯齿",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "第二段命中施加流血",
+   "payoffCondition": "多段伤害",
+   "synergies": "流血/多段",
+   "prerequisites": "命中第二段",
+   "basis": "A0 current: 造成2段3点伤害；第二段有效命中时，施加1层流血。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}]",
+   "productionId": "锯齿"
+  },
+  {
+   "designId": "X17",
+   "name": "毒雾",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "施加中毒",
+   "payoffCondition": "已有中毒时加层",
+   "synergies": "中毒",
+   "prerequisites": "敌人已有中毒",
+   "basis": "A0 current: 获得6点格挡，施加1层中毒；敌人已有中毒时，改为施加2层。;[{\"op\": \"gainBlock\", \"amount\": 6}]",
+   "productionId": "毒雾"
+  },
+  {
+   "designId": "X18",
+   "name": "毒刺",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "翻开施加中毒",
+   "payoffCondition": "伤害",
+   "synergies": "中毒/多段",
+   "prerequisites": "本场最多2次",
+   "basis": "A0 current: 造成6点伤害。[翻开] 施加1层中毒。（同一战斗实例每次真实翻开均生效；需与行动条代价一起验收。）;[{\"op\": \"damage\", \"amount\": 6}]",
+   "productionId": "毒刺"
+  },
+  {
+   "designId": "X31",
+   "name": "挪页",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 获得7点格挡；可移动一张合法背面牌1格。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "挪页"
+  },
+  {
+   "designId": "X33",
+   "name": "藏锋",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "本次锁定蓄步每累计2次",
+   "payoffCondition": "额外2格挡",
+   "synergies": "蓄步/防御",
+   "prerequisites": "锁定蓄步累计2",
+   "basis": "A0 current: 获得7点格挡。[翻开] 本次锁定蓄步每累计2次，获得2点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "藏锋"
+  },
+  {
+   "designId": "X34",
+   "name": "移页签",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 获得7点格挡。[翻开] 可移动另一张合法背面牌1格。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "移页签"
+  },
+  {
+   "designId": "X35",
+   "name": "错位刃",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "易伤附伤",
+   "synergies": "流血/附伤",
+   "prerequisites": "敌人易伤",
+   "basis": "A0 current: 造成7点伤害；可移动一张合法背面牌1格。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "错位刃"
+  },
+  {
+   "designId": "X38",
+   "name": "影袭",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "第二段命中后施加流血",
+   "payoffCondition": "多段伤害",
+   "synergies": "流血/多段",
+   "prerequisites": "命中第二段",
+   "basis": "A0 current: 造成2段4点伤害；可移动一张合法背面牌1格，发生交换时施加1层流血。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "影袭"
+  },
+  {
+   "designId": "X39",
+   "name": "脚印",
+   "version": "A0",
+   "axis": [
+    "Memory"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "本次锁定蓄步",
+   "payoffCondition": "额外1包等于锁定蓄步次数的附伤",
+   "synergies": "蓄步/附伤",
+   "prerequisites": "锁定蓄步>0",
+   "basis": "A0 current: 造成7点伤害；额外造成1包等于本次翻开锁定蓄步次数的附加伤害（蓄步为0则无此伤害包）。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "脚印"
+  },
+  {
+   "designId": "X40",
+   "name": "飞墨",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "本次锁定蓄步每累计2次施毒",
+   "payoffCondition": "格挡",
+   "synergies": "蓄步/中毒",
+   "prerequisites": "锁定蓄步累计2",
+   "basis": "A0 current: 获得7点格挡。[翻开] 本次锁定蓄步每累计2次，施加1层中毒。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "飞墨"
+  },
+  {
+   "designId": "X45",
+   "name": "续甲",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡≥4额外格挡",
+   "synergies": "防御/成长",
+   "prerequisites": "自身格挡≥4",
+   "basis": "A0 current: 获得7点格挡；自身格挡≥4时，额外获得3点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "续甲"
+  },
+  {
+   "designId": "X46",
+   "name": "余盾",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "有护甲额外格挡",
+   "synergies": "防御/成长",
+   "prerequisites": "自身有护甲",
+   "basis": "A0 current: 获得7点格挡；自身有护甲时，额外获得3点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "余盾"
+  },
+  {
+   "designId": "X48",
+   "name": "铁壁击",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "虚弱时格挡",
+   "synergies": "防御/多段",
+   "prerequisites": "敌人虚弱",
+   "basis": "A0 current: 造成7点伤害；敌人虚弱时，获得2点格挡。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "铁壁击"
+  },
+  {
+   "designId": "X51",
+   "name": "旧识",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "本实例曾真实翻回",
+   "payoffCondition": "条件独立附伤",
+   "synergies": "翻回/附伤",
+   "prerequisites": "本实例曾真实翻回",
+   "basis": "A0 current: 获得7点格挡。[翻回] 临时格挡+1。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "旧识"
+  },
+  {
+   "designId": "X52",
+   "name": "倒书",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Memory"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "曾翻回时施加中毒",
+   "payoffCondition": "伤害",
+   "synergies": "翻回/中毒",
+   "prerequisites": "本实例曾翻回",
+   "basis": "A0 current: 造成7点伤害；本实例曾翻回时，施加1层中毒。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "倒书"
+  },
+  {
+   "designId": "X53",
+   "name": "脉络",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 获得7点格挡；敌人有负面状态时，施加1层流血；否则自身护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "脉络"
+  },
+  {
+   "designId": "S04",
+   "name": "探卷",
+   "version": "A0",
+   "axis": [
+    "Memory"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "翻开成长",
+   "payoffCondition": "多段伤害",
+   "synergies": "翻回/多段",
+   "prerequisites": "真实翻开",
+   "basis": "A0 current: 造成2段2点伤害。[翻开] 临时伤害+1。;[{\"op\": \"damage\", \"amount\": 2}, {\"op\": \"damage\", \"amount\": 2}]",
+   "productionId": "探卷"
+  },
+  {
+   "designId": "S10",
+   "name": "夹页",
+   "version": "A0",
+   "axis": [
+    "Memory"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "准备追加段",
+   "payoffCondition": "—",
+   "synergies": "准备/多段",
+   "prerequisites": "下一次攻击配对",
+   "basis": "A0 current: 获得7点格挡；下一次玩家直接攻击追加1段3点伤害。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "夹页"
+  },
+  {
+   "designId": "S13",
+   "name": "近注",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "配对前力量≥1时格挡",
+   "payoffCondition": "2×3伤害",
+   "synergies": "力量/多段",
+   "prerequisites": "配对前力量≥1",
+   "basis": "A0 current: 造成2段4点伤害；自身有力量时，追加1段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "近注"
+  },
+  {
+   "designId": "S16",
+   "name": "对照",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 造成2段4点伤害；敌人有流血时，额外施加1层流血。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "对照"
+  },
+  {
+   "designId": "S22",
+   "name": "逆题",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "虚弱追加段",
+   "synergies": "流血/多段",
+   "prerequisites": "敌人虚弱",
+   "basis": "A0 current: 造成2段4点伤害；敌人虚弱时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "逆题"
+  },
+  {
+   "designId": "S24",
+   "name": "墨蚀",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Memory"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "曾翻回时施加中毒",
+   "payoffCondition": "—",
+   "synergies": "翻回/中毒",
+   "prerequisites": "本实例曾翻回",
+   "basis": "A0 current: 造成2段4点伤害，施加1层中毒；本实例曾翻回时，额外施加1层中毒。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Poison\"}]",
+   "productionId": "墨蚀"
+  },
+  {
+   "designId": "S26",
+   "name": "学术直觉",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "格挡/抽牌",
+   "payoffCondition": "—",
+   "synergies": "防御/通用",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得8点格挡，施加2层流血。;[{\"op\": \"gainBlock\", \"amount\": 8}, {\"op\": \"applyStatus\", \"amount\": 2, \"status\": \"Bleed\"}]",
+   "productionId": "学术直觉"
+  },
+  {
+   "designId": "S28",
+   "name": "承接",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Bridge"
+   ],
+   "startCondition": "补层",
+   "payoffCondition": "—",
+   "synergies": "流血/维持",
+   "prerequisites": "敌人已有流血",
+   "basis": "A0 current: 获得7点格挡，施加1层流血；敌人已有流血时，改为施加2层流血。;[{\"op\": \"gainBlock\", \"amount\": 7}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Bleed\"}]",
+   "productionId": "承接"
+  },
+  {
+   "designId": "S29",
+   "name": "整理",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "首次条件回血",
+   "payoffCondition": "护甲",
+   "synergies": "流血/防御",
+   "prerequisites": "每场首次",
+   "basis": "A0 current: 获得7点格挡；敌人有流血时，恢复2点生命；敌人有流血且自身护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "整理"
+  },
+  {
+   "designId": "N03",
+   "name": "追猎",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "敌人流血追加段",
+   "synergies": "流血/多段",
+   "prerequisites": "敌人有流血",
+   "basis": "A0 current: 造成2段4点伤害；敌人有流血时，追加1段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "追猎"
+  },
+  {
+   "designId": "N10",
+   "name": "应急护符",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "翻开格挡",
+   "payoffCondition": "护甲",
+   "synergies": "防御/启动",
+   "prerequisites": "首次真实翻开",
+   "basis": "A0 current: 获得8点格挡和1点护甲。[翻开] 获得3点格挡。;[{\"op\": \"gainBlock\", \"amount\": 8}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Armor\", \"target\": \"player\"}]",
+   "productionId": "应急护符"
+  },
+  {
+   "designId": "N13",
+   "name": "毒针",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "命中施加中毒",
+   "payoffCondition": "多段伤害",
+   "synergies": "中毒/多段",
+   "prerequisites": "命中第二段",
+   "basis": "A0 current: 造成2段4点伤害；第二段有效命中时，施加2层中毒。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "毒针"
+  },
+  {
+   "designId": "N16",
+   "name": "磨砺",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "整对获得力量",
+   "payoffCondition": "—",
+   "synergies": "力量/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得1层力量和4点格挡。;[{\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Strength\", \"target\": \"player\"}, {\"op\": \"gainBlock\", \"amount\": 4}]",
+   "productionId": "磨砺"
+  },
+  {
+   "designId": "N17",
+   "name": "试锋",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "整对获得力量",
+   "payoffCondition": "伤害",
+   "synergies": "力量/启动",
+   "prerequisites": "配对前力量0",
+   "basis": "A0 current: 造成2段4点伤害；自身力量为0时，获得1层力量。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "试锋"
+  },
+  {
+   "designId": "N19",
+   "name": "盾击",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡/2附伤",
+   "synergies": "防御/附伤",
+   "prerequisites": "配对前格挡",
+   "basis": "A0 current: 造成3段4点伤害；自身格挡≥8时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "盾击"
+  },
+  {
+   "designId": "N20",
+   "name": "孤注",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡≥4追加段",
+   "synergies": "防御/多段",
+   "prerequisites": "自身格挡≥4",
+   "basis": "A0 current: 造成3段3点伤害；其中第2段基础伤害+1、第3段基础伤害+2；自身格挡≥4时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 5}]",
+   "productionId": "孤注"
+  },
+  {
+   "designId": "X02",
+   "name": "并击",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "有力量追加段",
+   "synergies": "力量/多段",
+   "prerequisites": "自身有力量",
+   "basis": "A0 current: 造成2段4点伤害；自身有力量时，追加1段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "并击"
+  },
+  {
+   "designId": "X03",
+   "name": "磨锋纹",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "整对获得力量",
+   "payoffCondition": "—",
+   "synergies": "力量/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡；自身力量为0时，获得1层力量。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "磨锋纹"
+  },
+  {
+   "designId": "X04",
+   "name": "逆握",
+   "version": "A0",
+   "axis": [
+    "Strength",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 获得7点格挡；自身护甲≥2时，获得1层力量。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "逆握"
+  },
+  {
+   "designId": "X05",
+   "name": "破势",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "力量≥2追加段",
+   "synergies": "力量/多段",
+   "prerequisites": "自身力量≥2",
+   "basis": "A0 current: 造成9点伤害；自身力量≥2时，追加1段5点伤害。;[{\"op\": \"damage\", \"amount\": 9}]",
+   "productionId": "破势"
+  },
+  {
+   "designId": "X11",
+   "name": "沉红",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Defense"
+   ],
+   "roles": [
+    "DefenseSupport"
+   ],
+   "startCondition": "",
+   "payoffCondition": "",
+   "synergies": "",
+   "prerequisites": "",
+   "basis": "A0 current: 获得7点格挡；敌人流血≥3且自身护甲为0时，获得1点护甲。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "沉红"
+  },
+  {
+   "designId": "X12",
+   "name": "撕裂",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "额外触发流血",
+   "synergies": "流血/兑现",
+   "prerequisites": "敌人有流血",
+   "basis": "A0 current: 造成2段4点伤害；敌人流血≥2时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "撕裂"
+  },
+  {
+   "designId": "X14",
+   "name": "伤痕反制",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "准备反伤施血",
+   "payoffCondition": "格挡",
+   "synergies": "流血/防御",
+   "prerequisites": "下一次敌人命中",
+   "basis": "A0 current: 获得7点格挡；下一次受到敌人有效直接攻击时，向敌人施加2层流血。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "伤痕反制"
+  },
+  {
+   "designId": "X15",
+   "name": "鲜红涂刃",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "准备下一次命中施血",
+   "payoffCondition": "—",
+   "synergies": "流血/准备",
+   "prerequisites": "下一次玩家命中",
+   "basis": "A0 current: 获得7点格挡；下一次玩家有效直接攻击命中时，额外施加2层流血。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "鲜红涂刃"
+  },
+  {
+   "designId": "X19",
+   "name": "缓毒",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "首次满足条件恢复生命",
+   "payoffCondition": "—",
+   "synergies": "中毒/治疗",
+   "prerequisites": "敌人中毒≥2",
+   "basis": "A0 current: 获得7点格挡；敌人中毒≥2时，恢复2点生命。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "缓毒"
+  },
+  {
+   "designId": "X20",
+   "name": "毒血互换",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Bridge"
+   ],
+   "startCondition": "敌人有流血时施加中毒",
+   "payoffCondition": "—",
+   "synergies": "流血/中毒",
+   "prerequisites": "敌人有流血",
+   "basis": "A0 current: 获得7点格挡；敌人有流血时，额外施加2层中毒。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "毒血互换"
+  },
+  {
+   "designId": "X21",
+   "name": "毒发",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "按中毒层数造成伤害",
+   "synergies": "中毒/兑现",
+   "prerequisites": "敌人有中毒",
+   "basis": "A0 current: 造成8点伤害；敌人中毒≥2时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 8}]",
+   "productionId": "毒发"
+  },
+  {
+   "designId": "X32",
+   "name": "游刃",
+   "version": "A0",
+   "axis": [
+    "Memory"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "本次锁定蓄步",
+   "payoffCondition": "每1蓄步使各攻击段+1（重新翻开仅刷新）",
+   "synergies": "蓄步/多段",
+   "prerequisites": "本次翻开锁定蓄步",
+   "basis": "A0 current: 造成2段3点伤害。[翻开] 本次锁定蓄步每1次，使本实例各攻击段基础伤害+1；重新翻开仅刷新本实例由蓄步提供的修正，不重复累计。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}]",
+   "productionId": "游刃"
+  },
+  {
+   "designId": "X36",
+   "name": "排阵",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对额外格挡",
+   "payoffCondition": "—",
+   "synergies": "防御/启动",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡；可移动一张合法背面牌1格，发生交换时额外获得3点格挡。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "排阵"
+  },
+  {
+   "designId": "X37",
+   "name": "穿书",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "本次锁定蓄步≥2",
+   "payoffCondition": "下一次玩家直接攻击追加2段3点",
+   "synergies": "蓄步/附伤/防御",
+   "prerequisites": "锁定蓄步≥2",
+   "basis": "A0 current: 获得7点格挡；本实例本次翻开锁定蓄步≥2时，使下一次玩家直接攻击追加2段3点伤害。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "穿书"
+  },
+  {
+   "designId": "X42",
+   "name": "流影",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Memory"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "本次锁定蓄步每累计2次施血",
+   "payoffCondition": "伤害",
+   "synergies": "蓄步/流血",
+   "prerequisites": "锁定蓄步累计2",
+   "basis": "A0 current: 造成7点伤害。[翻开] 本次锁定蓄步每累计2次，施加1层流血。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "流影"
+  },
+  {
+   "designId": "X47",
+   "name": "刃甲",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "护甲×2附伤",
+   "synergies": "防御/附伤",
+   "prerequisites": "自身护甲",
+   "basis": "A0 current: 造成7点伤害；自身护甲≥2时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "刃甲"
+  },
+  {
+   "designId": "X49",
+   "name": "反制",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "被消耗格挡附伤",
+   "synergies": "防御/附伤",
+   "prerequisites": "格挡被消耗",
+   "basis": "A0 current: 获得7点格挡；下一次敌人直接攻击实际消耗己方格挡时，造成1包等于该次被消耗格挡数的附加伤害（最多8点）。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "反制"
+  },
+  {
+   "designId": "X50",
+   "name": "虎魄盾",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "护甲≥2附伤",
+   "synergies": "防御/附伤",
+   "prerequisites": "自身护甲≥2",
+   "basis": "A0 current: 获得7点格挡；自身护甲≥2时，造成8点附加伤害。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "虎魄盾"
+  },
+  {
+   "designId": "X54",
+   "name": "追注",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "易伤追加段",
+   "synergies": "力量/多段",
+   "prerequisites": "敌人易伤",
+   "basis": "A0 current: 造成2段4点伤害；本实例曾有效移动时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "追注"
+  },
+  {
+   "designId": "X57",
+   "name": "号令",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "准备命中得格挡",
+   "payoffCondition": "—",
+   "synergies": "准备/防御",
+   "prerequisites": "有效直接段",
+   "basis": "A0 current: 获得7点格挡；下一次玩家直接攻击追加2段2点伤害（追加段不再触发本准备效果）。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "号令"
+  },
+  {
+   "designId": "X58",
+   "name": "燃志",
+   "version": "A0",
+   "axis": [
+    "Strength",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对获得力量",
+   "payoffCondition": "格挡",
+   "synergies": "力量/防御",
+   "prerequisites": "生命≤50%",
+   "basis": "A0 current: 获得1层力量和5点格挡；自身生命≤50%时，额外获得1层力量。;[{\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Strength\", \"target\": \"player\"}, {\"op\": \"gainBlock\", \"amount\": 5}]",
+   "productionId": "燃志"
+  },
+  {
+   "designId": "N15",
+   "name": "苦药",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "中毒≥2时附伤",
+   "synergies": "中毒/附伤",
+   "prerequisites": "敌人中毒≥2",
+   "basis": "A0 current: 获得7点格挡；敌人中毒≥2时，额外造成1包4点附加伤害。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "苦药"
+  },
+  {
+   "designId": "X22",
+   "name": "渗毒斩",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "命中中毒目标附伤",
+   "synergies": "中毒/多段",
+   "prerequisites": "敌人有中毒",
+   "basis": "A0 current: 造成2段4点伤害；每段有效命中中毒目标时，额外造成1包1点附加伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "渗毒斩"
+  },
+  {
+   "designId": "S05",
+   "name": "草稿",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡≥6追加段",
+   "synergies": "防御/多段",
+   "prerequisites": "配对前格挡≥6",
+   "basis": "A0 current: 造成2段5点伤害；自身格挡≥6时，追加2段3点伤害。;[{\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 5}]",
+   "productionId": "草稿"
+  },
+  {
+   "designId": "S06",
+   "name": "长夜编目",
+   "version": "A0",
+   "axis": [
+    "Strength",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对获得力量/护甲",
+   "payoffCondition": "—",
+   "synergies": "力量/防御",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得1层力量和1点护甲。;[{\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Strength\", \"target\": \"player\"}, {\"op\": \"applyStatus\", \"amount\": 1, \"status\": \"Armor\", \"target\": \"player\"}]",
+   "productionId": "长夜编目"
+  },
+  {
+   "designId": "S09",
+   "name": "订正",
+   "version": "A0",
+   "axis": [
+    "Poison"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "翻开/条件施毒",
+   "payoffCondition": "多段伤害",
+   "synergies": "中毒/多段",
+   "prerequisites": "首次真实翻开/敌人中毒≥4",
+   "basis": "A0 current: 造成2段4点伤害；敌人中毒≥4时，追加2段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "订正"
+  },
+  {
+   "designId": "S11",
+   "name": "校对",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "流血≥3附伤",
+   "synergies": "流血/附伤",
+   "prerequisites": "敌人流血≥3",
+   "basis": "A0 current: 施加2层流血；敌人流血≥3时，额外造成2包5点附加伤害。;[{\"op\": \"applyStatus\", \"amount\": 2, \"status\": \"Bleed\"}]",
+   "productionId": "校对"
+  },
+  {
+   "designId": "S12",
+   "name": "定稿",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "流血≥4每段+2",
+   "synergies": "流血/多段",
+   "prerequisites": "敌人流血≥4",
+   "basis": "A0 current: 造成3段5点伤害；敌人流血≥4时，每段伤害+2。;[{\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 5}]",
+   "productionId": "定稿"
+  },
+  {
+   "designId": "S18",
+   "name": "连环索引",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Strength"
+   ],
+   "roles": [
+    "Starter"
+   ],
+   "startCondition": "准备每段增伤",
+   "payoffCondition": "—",
+   "synergies": "准备/多段",
+   "prerequisites": "下一次攻击配对",
+   "basis": "A0 current: 获得6点格挡；下一次玩家直接攻击的每段基础伤害+3。;[{\"op\": \"gainBlock\", \"amount\": 6}]",
+   "productionId": "连环索引"
+  },
+  {
+   "designId": "S27",
+   "name": "续写",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "格挡≥12追加段",
+   "synergies": "防御/多段",
+   "prerequisites": "配对前格挡≥12",
+   "basis": "A0 current: 造成3段4点伤害；自身格挡≥8时，追加2段3点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "续写"
+  },
+  {
+   "designId": "S30",
+   "name": "论证成篇",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "力量≥2每段+2",
+   "synergies": "力量/多段",
+   "prerequisites": "自身力量≥2",
+   "basis": "A0 current: 造成4段4点伤害；自身力量≥2时，每段伤害+2。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "论证成篇"
+  },
+  {
+   "designId": "X07",
+   "name": "余震",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "力量≥3追加段",
+   "synergies": "力量/多段",
+   "prerequisites": "自身力量≥3",
+   "basis": "A0 current: 造成3段3点伤害；其中第2段基础伤害+2、第3段基础伤害+4；自身力量≥3时，追加1段4点伤害。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 7}]",
+   "productionId": "余震"
+  },
+  {
+   "designId": "X08",
+   "name": "千刃",
+   "version": "A0",
+   "axis": [
+    "Strength"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "力量≥3追加段",
+   "synergies": "力量/多段",
+   "prerequisites": "配对前力量≥3",
+   "basis": "A0 current: 造成5段3点伤害；敌人流血≥4时，追加2段3点伤害。;[{\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}, {\"op\": \"damage\", \"amount\": 3}]",
+   "productionId": "千刃"
+  },
+  {
+   "designId": "X13",
+   "name": "血祭",
+   "version": "A0",
+   "axis": [
+    "Bleed",
+    "Strength"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "条件回血/获得力量",
+   "payoffCondition": "—",
+   "synergies": "流血/力量",
+   "prerequisites": "敌人流血≥4",
+   "basis": "A0 current: 获得8点格挡；敌人流血≥4时，获得1层力量并恢复3点生命。;[{\"op\": \"gainBlock\", \"amount\": 8}]",
+   "productionId": "血祭"
+  },
+  {
+   "designId": "X16",
+   "name": "血潮",
+   "version": "A0",
+   "axis": [
+    "Bleed"
+   ],
+   "roles": [
+    "Starter",
+    "Payoff"
+   ],
+   "startCondition": "第三次流血结算补层",
+   "payoffCondition": "多段伤害",
+   "synergies": "流血/多段",
+   "prerequisites": "本对第三次流血",
+   "basis": "A0 current: 造成3段5点伤害；敌人流血≥4时，每段有效命中额外造成1包1点附加伤害。;[{\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 5}, {\"op\": \"damage\", \"amount\": 5}]",
+   "productionId": "血潮"
+  },
+  {
+   "designId": "X23",
+   "name": "腐蚀环",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "条件施毒",
+   "payoffCondition": "格挡",
+   "synergies": "中毒/防御",
+   "prerequisites": "敌人中毒≥4",
+   "basis": "A0 current: 获得7点格挡，施加2层中毒；敌人中毒≥4时，额外造成1包等于敌人中毒层数的附加伤害（最多12点）。;[{\"op\": \"gainBlock\", \"amount\": 7}, {\"op\": \"applyStatus\", \"amount\": 2, \"status\": \"Poison\"}]",
+   "productionId": "腐蚀环"
+  },
+  {
+   "designId": "X41",
+   "name": "追影",
+   "version": "A0",
+   "axis": [
+    "Memory",
+    "Defense"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "本对有曾翻回实例",
+   "payoffCondition": "整对格挡",
+   "synergies": "翻回/防御",
+   "prerequisites": "本对曾翻回",
+   "basis": "A0 current: 造成2段4点伤害。[翻开] 本次锁定蓄步每累计2次，临时追加1段3点伤害；重新翻开仅刷新蓄步带来的追加段，不重复累计。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "追影"
+  },
+  {
+   "designId": "X43",
+   "name": "迷踪",
+   "version": "A0",
+   "axis": [
+    "Defense",
+    "Memory"
+   ],
+   "roles": [
+    "Payoff",
+    "DefenseSupport"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "整对护甲",
+   "synergies": "防御/翻回",
+   "prerequisites": "曾翻回",
+   "basis": "A0 current: 获得7点格挡；本次翻开锁定蓄步≥3时，获得1层力量。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "迷踪"
+  },
+  {
+   "designId": "X44",
+   "name": "随风成阵",
+   "version": "A0",
+   "axis": [
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对护甲",
+   "payoffCondition": "—",
+   "synergies": "防御/消耗",
+   "prerequisites": "已消耗≥2对",
+   "basis": "A0 current: 获得7点格挡；本实例锁定蓄步每累计4次，获得1层力量（无上限）。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "随风成阵"
+  },
+  {
+   "designId": "X56",
+   "name": "构篇",
+   "version": "A0",
+   "axis": [
+    "Strength",
+    "Defense"
+   ],
+   "roles": [
+    "Starter",
+    "DefenseSupport"
+   ],
+   "startCondition": "整对获得力量",
+   "payoffCondition": "格挡/力量",
+   "synergies": "力量/消耗",
+   "prerequisites": "无",
+   "basis": "A0 current: 获得7点格挡；接下来2次玩家直接攻击的每段基础伤害+2。;[{\"op\": \"gainBlock\", \"amount\": 7}]",
+   "productionId": "构篇"
+  },
+  {
+   "designId": "X60",
+   "name": "绝唱",
+   "version": "A0",
+   "axis": [
+    "Poison",
+    "Bleed"
+   ],
+   "roles": [
+    "Payoff"
+   ],
+   "startCondition": "—",
+   "payoffCondition": "多负面状态追加段",
+   "synergies": "多状态/兑现",
+   "prerequisites": "敌人≥2种负面状态",
+   "basis": "A0 current: 造成4段4点伤害；敌人同时具有至少2种不同负面状态时，追加2段4点伤害。;[{\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}, {\"op\": \"damage\", \"amount\": 4}]",
+   "productionId": "绝唱"
+  }
+ ]
+}
