@@ -1,0 +1,127 @@
+{
+ "stage": "V7.3-Balance-Final",
+ "date": "2026-11-30",
+ "baseline": {
+  "repo": "MemoryRouge",
+  "commit": "a208b794b9a38dc1285f4acb3f395a8ba692cbd6",
+  "tree": "efcc717421b921a085526dd89c445dbfb6dbdd39",
+  "tag": "milestone/v73-balance-frozen",
+  "tag_object": "9e13319481a44563aad43ed2558e7f0c495bd074"
+ },
+ "docs": {
+  "repo": "Memory-Doc",
+  "master": "561e17f1a44e98ec7b271f40c98d75e884f2f4d9",
+  "tree": "ea7c126d4e7cc2b390d2b338d63bac3001cdd927"
+ },
+ "art": {
+  "repo": "Memory-Art",
+  "commit": "79e355cb27c883713b378239db5ab7d9bbe4b929"
+ },
+ "unity": "6000.3.27f1",
+ "contract": {
+  "commit": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+  "sha256": "31c195f41da6c830c2ec349e19a970a4c30bee1815289fd2c89276984b72fc66"
+ },
+ "natural": {
+  "source": "b05/formal/e2-score-m50-1-1000.jsonl + battles-score-m50-1-1000.jsonl",
+  "runs": 1000,
+  "ch3_boss_attempts": 89,
+  "wins": 14,
+  "losses": 75,
+  "technical_failures": 0
+ },
+ "controlled": {
+  "source": "b06/controlled",
+  "checkpoints": 89,
+  "scenarios": [
+   "actual",
+   "hp15",
+   "hp30",
+   "hp50"
+  ],
+  "boss_hp": [
+   320,
+   288,
+   256
+  ],
+  "battles_per_boss_hp": 7120,
+  "total_battles": 21360,
+  "technical_failures": 0,
+  "runner": "D7BuildPairRunner (experiment branch exp/v73-balance-05)",
+  "note": "no relics/upgrades/full board state; directional only"
+ },
+ "files": [
+  {
+   "path": "analysis/b06_final_audit.json",
+   "sha256": "09e3c16f472589b88dba8468363ae9375d2d42e8a16f292d83d4807a58fa081c",
+   "bytes": 23429
+  },
+  {
+   "path": "controlled/decks-all.json",
+   "sha256": "69e8bfeb07ffaa5b6c1bfafcde06cd42a244766214b5f3cc7d071fe057e9ffda",
+   "bytes": 69783
+  },
+  {
+   "path": "controlled/battles320-20.jsonl",
+   "sha256": "727fb7826ce7670dfb7de0de1e8932db6ad56b0d2e70b3ddcf2452fdd689459b",
+   "bytes": 2689799
+  },
+  {
+   "path": "controlled/battles288-20.jsonl",
+   "sha256": "0c1f55eadf25c3ba9ecd32c547920de2d6dc4c6f0e004f6c07883c7c887566aa",
+   "bytes": 2688565
+  },
+  {
+   "path": "controlled/battles256-20.jsonl",
+   "sha256": "37d8b2de34b8c6b2e5f5f9eecc139b93e2b3ffc34382800008089a1e47c0e2e2",
+   "bytes": 2687069
+  },
+  {
+   "path": "controlled/boss320-20.xml",
+   "sha256": "a2bfada61e8be13c12e7878f84c72c09869f489df375fa986dde5bc61ac84d77",
+   "bytes": 3904
+  },
+  {
+   "path": "controlled/boss288-20.xml",
+   "sha256": "125d94dba1dd6230393ab7321b757492e535cccf649b9d6150d7ea79e796e571",
+   "bytes": 3905
+  },
+  {
+   "path": "controlled/boss256-20.xml",
+   "sha256": "3ef0359af648a163c5dc4f524e71c727a7c9acc8a168fe023fbdedd6828987e2",
+   "bytes": 3906
+  },
+  {
+   "path": "controlled/boss320-20.log",
+   "sha256": "a2586f78c3e8a90b3edc20d8d22585b2e609954b8a4eb9ff3d22811231394413",
+   "bytes": 50408
+  },
+  {
+   "path": "controlled/boss288-20.log",
+   "sha256": "327043ed411b36b01e381b542a882ff8d74ac3c66f3335f00441d308636de759",
+   "bytes": 50609
+  },
+  {
+   "path": "controlled/boss256-20.log",
+   "sha256": "d055f038f4af03f9d4747cac34cdeb1bb0d9b5162144fec22900c3957a8839a3",
+   "bytes": 50418
+  }
+ ],
+ "tools": [
+  {
+   "path": "Assets/GameTests/D7/D7BuildPairRunner.cs",
+   "branch": "exp/v73-balance-05",
+   "sha256": "15711897559aa93463b999d6835306371ab872068468dcf240204fe219a86c5a"
+  },
+  {
+   "path": "Assets/GameTests/D7/D7E1Runner.cs",
+   "branch": "exp/v73-balance-05",
+   "sha256": "9202b8ef389a861d3e8ae1757be19a8c7b8e7a734158e8f00fef93b59a05d301"
+  },
+  {
+   "path": "tools/balance/b06_final_audit.py",
+   "branch": "exp/v73-balance-05",
+   "sha256": "74d7a4def971eb4d80f34fa893e423a7455f3d52c9e099b4db844024127477d3"
+  }
+ ]
+}
