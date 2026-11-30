@@ -1,0 +1,143 @@
+{
+  "stage": "V7.3-Balance-03",
+  "date": "2026-11-30",
+  "baseline": {
+    "MemoryRouge": {
+      "main": "88a635b2d70502c0e9bc3d16b5dfbd2bdb1d2fbc",
+      "tree": "921f7645ee44c0800f7c4d18cf4eb8a8d79b10a8",
+      "tag": "milestone/v73-balance-02"
+    },
+    "Memory-Doc": {
+      "master": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+      "tree": "1f3b5aa046a1d4d6829a544318af53a8c8c65e6c"
+    },
+    "Memory-Art": {
+      "main": "79e355cb27c883713b378239db5ab7d9bbe4b929"
+    },
+    "Unity": "6000.3.27f1"
+  },
+  "experiment_branch": {
+    "name": "exp/v73-balance-03",
+    "head": "3feffc2",
+    "worktree": "G:/project/memoryrouge-balance-03"
+  },
+  "contract_pin": {
+    "commit": "ce472e9",
+    "pr": 98,
+    "doc_commit": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+    "sha256": "31c195f41da6c830c2ec349e19a970a4c30bee1815289fd2c89276984b72fc66"
+  },
+  "toolchain": {
+    "system_git": "2.37.2",
+    "portable_git": "2.56.1",
+    "verify_local": "plan/run PASS"
+  },
+  "candidate_pools": {
+    "candidate-a": {
+      "sha256": "adb1d508560869e0aebccaab22801f140c394829cfc02db34e356eb2593fd471",
+      "chapters": "39/39/18"
+    },
+    "candidate-b": {
+      "sha256": "d5a1063a9ea6b5c134fdb5edfd24ef15481a1081b6e949973432467b9d7a5223",
+      "chapters": "41/37/18"
+    },
+    "candidate-c": {
+      "sha256": "af460b8f34ef9d7e83589a47bb79d5746c8615f53bfb5503f66739316996d26f",
+      "chapters": "39/39/18"
+    }
+  },
+  "test_filters": {
+    "e1": "MemoryRouge.Tests.D7.D7E1Tests",
+    "e2": "MemoryRouge.Tests.D7.D7E2Tests.Balance01_E2_Experiment",
+    "g": "MemoryRouge.Tests.D7.D7BuildPairTests"
+  },
+  "runs": [
+    {
+      "file": "f/e2-candidate-a-score-m50-100.jsonl",
+      "runs": 100,
+      "policy": "score",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-pooladb1d508",
+      "sha256": "874e6b95a4565d97661d1a5d0925759f818e140e05e3dee542c0aca714e30f45"
+    },
+    {
+      "file": "f/e2-candidate-a-synergy-m50-100.jsonl",
+      "runs": 100,
+      "policy": "synergy",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-synergy-pooladb1d508",
+      "sha256": "3f21bbde4fb7bc2b3f41d43e1c1c118f146e2244626eb3fc019308ce2c5dcbaf"
+    },
+    {
+      "file": "f/e2-candidate-b-score-m50-100.jsonl",
+      "runs": 100,
+      "policy": "score",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-poold5a1063a",
+      "sha256": "4a5733c81e6ce3322bfe5d9262edcd928ea939a5de12a6811ad12b542497f715"
+    },
+    {
+      "file": "f/e2-candidate-c-score-m50-100.jsonl",
+      "runs": 100,
+      "policy": "score",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-poolaf460b8f",
+      "sha256": "7e6293ba5b2f048a703da62eac0108aa00eb2cec7228332920258cf51fa21478"
+    },
+    {
+      "file": "f/e2-candidate-c-score-m50-seed1001.jsonl",
+      "runs": 100,
+      "policy": "score",
+      "memory": "50",
+      "seedStart": 1001,
+      "configFingerprint": "d7-e2-A1-m50-fix1-poolaf460b8f",
+      "sha256": "b2d3d0c4d2a2ba355d125ffa353809460cc58db07b115831d6d4a2395ba7304d"
+    },
+    {
+      "file": "f/e2-candidate-c-synergy-m50-100.jsonl",
+      "runs": 100,
+      "policy": "synergy",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-synergy-poolaf460b8f",
+      "sha256": "685020303743a7b6a956518bcb8b8e92257ef9a86359456873b6ccb8e7f608a7"
+    },
+    {
+      "file": "f/e2-control-score-m50-100.jsonl",
+      "runs": 100,
+      "policy": "score",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1",
+      "sha256": "f05d1a6b79c121772f21348d71ed58f8569c59633cf36ce7adff43c5a71c2a6b"
+    },
+    {
+      "file": "f/e2-control-synergy-m50-100.jsonl",
+      "runs": 100,
+      "policy": "synergy",
+      "memory": "50",
+      "seedStart": 1,
+      "configFingerprint": "d7-e2-A1-m50-fix1-synergy",
+      "sha256": "3e011593f92dd277b9af8c09937e67da5bbcd23d0920f78b4175daf10bba45a7"
+    }
+  ],
+  "controlled": {
+    "file": "g/buildpair.jsonl",
+    "battles": 120,
+    "decks": 6,
+    "enemies": 4,
+    "seeds": 5,
+    "memory": 100
+  },
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b03",
+  "pull_requests": {
+    "memory_doc": 20,
+    "memory_rouge_experiment": 99,
+    "memory_rouge_contract_pin": 98
+  },
+  "doc_commit": "b72b9bd"
+}

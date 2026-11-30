@@ -1,0 +1,34 @@
+﻿id,enum,name,rarity,axes,category,effectRule
+100,V2WoodenShield,木盾,Common,Defense,成型强化,从第 2 个玩家回合起，每个玩家回合开始时获得 2 格挡；第 1 个玩家回合不触发
+101,V2TravelKit,旅行药箱,Common,Sustain,成型强化,每场首次玩家生命降至最大生命 50% 及以下时，恢复 4 生命（一次/场）
+102,V2ResonanceStone,共鸣石,Common,AdditionalDamage;Memory,成型强化,每个玩家回合首次成功配对后造成1包基础1点独立附伤。
+103,V2TwinDice,双生骰,Common,Defense;Memory,成型强化,每场首次真实手动翻开两种不同身份的牌后，获得4格挡（一次/场）。
+104,V2Notebook,笔记本,Common,Defense;Memory,成型强化,每个玩家回合首次手动翻开一张本场曾真正翻回的玩家牌时，获得 3 格挡；入场预览与详情不算，翻回后被移动仍成立
+105,V2Whetstone,磨刃石,Common,Combo,成型强化,每场首次成功攻击牌配对时，使本对两张攻击牌各自第一段直接攻击基础伤害 +1
+107,V2BitterVial,苦液瓶,Common,AdditionalDamage;Poison,成型强化,每场首次由玩家卡牌向敌人施加中毒时，追加 1 层中毒；此追加不再次触发自身
+108,V2BloodClamp,血纹夹,Common,AdditionalDamage;Bleed,成型强化,每场首次由玩家卡牌向敌人施加流血时，追加 1 层流血；此追加不再次触发自身
+109,V2OldBuckle,旧扣环,Common,Defense;Memory,成型强化,每个玩家回合首次成功技能牌配对后，获得2格挡。
+110,V2SealingBandage,封口绷带,Common,Defense;Exhaust,成型强化,每次实际将同名两实例一并送入消耗堆后获得3格挡，整对一次。
+111,V2ThickStrap,厚皮背带,Common,Defense,条件协同,每场战斗开始时若当前生命不高于最大生命的一半，获得 1 护甲与 4 格挡
+112,V2ChainCore,连锁核心,Rare,AdditionalDamage;Combo,成型强化,每次成功攻击牌配对中达6段有效直接命中后，追加1段基础3点直接攻击；整对一次，追加段不再次触发自身。
+113,V2ChargeCrystal,蓄能水晶,Rare,Strength,成型强化,每场首次在同一玩家回合完成至少 2 种不同牌名的同名配对时，获得 1 力量
+114,V2VampireFang,吸血鬼之牙,Rare,Sustain,成型强化,本场每完成 3 次成功配对，恢复 1 生命；每场最多触发 3 次
+115,V2EnergyShield,能量护盾,Rare,Defense,通用支持,敌人回合结束旧盾清理前保留至多6点格挡。
+116,V2SlowMark,减速印记,Rare,Poison,条件协同,敌人有效行动条阈值 +1；既有进度保持不变；中毒仍在行动条真正满时按一次行动后状态伤害结算，不额外触发灼烧/冰冻机制
+117,V2MindMap,思维导图,Rare,Defense,成型强化,每个敌人回合首次敌方位置效果实际移动了至少 1 张玩家背面牌时，记录 4 格挡，在紧接的玩家回合开始时获得；死亡中断不补发，不揭示身份或记录牌名
+118,V2SawRing,锯刃戒,Rare,AdditionalDamage;Bleed;Combo,成型强化,每个玩家回合第 3 次有效玩家直接攻击段命中敌人后施加 1 流血；每玩家回合至多一次，附伤与状态包不计数
+120,V2AcidFunnel,酸蚀漏斗,Rare,Defense;Exhaust;Poison,成型强化,每个敌人回合首次敌方实际受到中毒定时伤害（结算前中毒至少 3 层、双方存活）时，记录 4 格挡，在紧接的玩家回合开始时获得；不消耗中毒层数
+121,V2TearingRing,撕裂指环,Rare,AdditionalDamage;Bleed;Combo,成型强化,每个玩家回合首次直接攻击段成功触发流血附伤时，该次流血不减少层数；其它结算正常
+122,V2ReturnGear,折返齿轮,Rare,Memory;Strength,成型强化,每场首次成功配对且本对任一实例本场曾真实翻回时，获得 1 层力量。
+123,V2OldPageBadge,旧页徽章,Rare,AdditionalDamage;Memory,成型强化,每场战斗首次真实有效回访时，造成 1 包基础 1 点独立附伤；重铺、洗回不重复触发。
+124,V2StableAnchor,稳定锚,Epic,Defense,成型强化,每场首次完整敌人回合结束且双方存活后，在下一玩家回合开始、护甲产盾前获得 2 护甲。
+125,V2TwinCharm,双生符,Epic,AdditionalDamage;Memory,成型强化,每个玩家回合首次成功配对且本对至少一实例有印刷翻开效果时，造成1包基础3点独立附伤。
+126,V2MirrorEcho,镜像回声,Epic,Exhaust;Memory,条件协同,每场首次完成带[消耗]牌的成功配对后，本对两张实例均进入弃牌堆而不进入消耗堆；每场仅一次，当次仍算一次消耗配对
+127,V2TrailCompass,沿迹罗盘,Epic,AdditionalDamage;Defense;Memory,成型强化,每个玩家回合首次成功配对且本对任一实例本场曾真实翻回时，获得 4 格挡并造成 1 包基础 2 点独立附伤。
+128,V2BloodTidePrism,血潮棱镜,Epic,Bleed,成型强化,每对第三次流血状态伤害结算后补1层流血，整对一次。
+129,V2VenomHeart,毒蚀心脏,Epic,Bleed;Poison,条件协同,每次敌人行动后，若本次中毒伤害实际发生且敌人仍存活，并且结算前中毒≥3，则额外施加1流血；每敌方行动最多一次
+131,V2MarchFlag,叠页行军旗,Epic,Exhaust;Strength,成型强化,每场实际消耗的前2个整对后，各获得1层力量。
+132,V2OmniscientEye,全知之眼,Boss,Memory,成型强化,正面牌上限+1；但每个玩家回合首次手动翻开后未成功配对的有效翻牌额外令敌人行动条+1
+133,V2ChaosCore,混沌核心,Boss,Strength,成型强化,每个敌人回合行动结束后，合法随机交换一对相邻背面牌并显示轨迹；本场前 2 次实际交换后，各获得 1 层力量。无合法对时跳过。
+134,V2MemoryCrown,记忆王冠,Boss,Defense;Exhaust;Strength,成型强化,每场实际将同名两实例一并送入消耗堆的前2对，各获得1力量和3格挡；整对一次。
+135,V2BloodPactSheath,血契剑鞘,Boss,AdditionalDamage;Bleed;Combo;Poison,条件协同,获取后最大生命永久降低12（当前生命上限同步裁切，至少保留1最大生命）；此后玩家直接攻击每段基础伤害+1、每包卡牌或遗物来源的独立附伤基础伤害+1；不放大流血、中毒、灼烧等状态来源伤害

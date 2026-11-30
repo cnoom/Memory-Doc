@@ -1,0 +1,261 @@
+{
+  "control-score": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 0,
+        "formed": 0
+      },
+      "Bleed": {
+        "started": 99,
+        "formed": 65
+      },
+      "Poison": {
+        "started": 10,
+        "formed": 0
+      },
+      "Combo": {
+        "started": 65,
+        "formed": 55
+      },
+      "AdditionalDamage": {
+        "started": 3,
+        "formed": 2
+      },
+      "Memory": {
+        "started": 9,
+        "formed": 4
+      },
+      "Exhaust": {
+        "started": 91,
+        "formed": 6
+      },
+      "Defense": {
+        "started": 16,
+        "formed": 12
+      }
+    }
+  },
+  "A-score": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 2,
+        "formed": 2
+      },
+      "Bleed": {
+        "started": 100,
+        "formed": 80
+      },
+      "Poison": {
+        "started": 3,
+        "formed": 0
+      },
+      "Combo": {
+        "started": 75,
+        "formed": 65
+      },
+      "AdditionalDamage": {
+        "started": 4,
+        "formed": 1
+      },
+      "Memory": {
+        "started": 5,
+        "formed": 2
+      },
+      "Exhaust": {
+        "started": 90,
+        "formed": 9
+      },
+      "Defense": {
+        "started": 19,
+        "formed": 15
+      }
+    }
+  },
+  "B-score": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 0,
+        "formed": 0
+      },
+      "Bleed": {
+        "started": 100,
+        "formed": 63
+      },
+      "Poison": {
+        "started": 6,
+        "formed": 1
+      },
+      "Combo": {
+        "started": 55,
+        "formed": 48
+      },
+      "AdditionalDamage": {
+        "started": 4,
+        "formed": 0
+      },
+      "Memory": {
+        "started": 4,
+        "formed": 1
+      },
+      "Exhaust": {
+        "started": 88,
+        "formed": 7
+      },
+      "Defense": {
+        "started": 14,
+        "formed": 10
+      }
+    }
+  },
+  "C-score": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 1,
+        "formed": 0
+      },
+      "Bleed": {
+        "started": 98,
+        "formed": 65
+      },
+      "Poison": {
+        "started": 6,
+        "formed": 0
+      },
+      "Combo": {
+        "started": 65,
+        "formed": 55
+      },
+      "AdditionalDamage": {
+        "started": 2,
+        "formed": 2
+      },
+      "Memory": {
+        "started": 6,
+        "formed": 4
+      },
+      "Exhaust": {
+        "started": 90,
+        "formed": 8
+      },
+      "Defense": {
+        "started": 15,
+        "formed": 11
+      }
+    }
+  },
+  "control-synergy": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 6,
+        "formed": 1
+      },
+      "Bleed": {
+        "started": 100,
+        "formed": 74
+      },
+      "Poison": {
+        "started": 48,
+        "formed": 5
+      },
+      "Combo": {
+        "started": 65,
+        "formed": 52
+      },
+      "AdditionalDamage": {
+        "started": 34,
+        "formed": 12
+      },
+      "Memory": {
+        "started": 68,
+        "formed": 35
+      },
+      "Exhaust": {
+        "started": 85,
+        "formed": 6
+      },
+      "Defense": {
+        "started": 63,
+        "formed": 49
+      }
+    }
+  },
+  "A-synergy": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 16,
+        "formed": 5
+      },
+      "Bleed": {
+        "started": 100,
+        "formed": 77
+      },
+      "Poison": {
+        "started": 58,
+        "formed": 14
+      },
+      "Combo": {
+        "started": 76,
+        "formed": 55
+      },
+      "AdditionalDamage": {
+        "started": 28,
+        "formed": 9
+      },
+      "Memory": {
+        "started": 77,
+        "formed": 41
+      },
+      "Exhaust": {
+        "started": 88,
+        "formed": 5
+      },
+      "Defense": {
+        "started": 65,
+        "formed": 38
+      }
+    }
+  },
+  "C-synergy": {
+    "n": 100,
+    "axes": {
+      "Strength": {
+        "started": 10,
+        "formed": 1
+      },
+      "Bleed": {
+        "started": 100,
+        "formed": 74
+      },
+      "Poison": {
+        "started": 55,
+        "formed": 11
+      },
+      "Combo": {
+        "started": 61,
+        "formed": 53
+      },
+      "AdditionalDamage": {
+        "started": 30,
+        "formed": 10
+      },
+      "Memory": {
+        "started": 73,
+        "formed": 41
+      },
+      "Exhaust": {
+        "started": 84,
+        "formed": 7
+      },
+      "Defense": {
+        "started": 54,
+        "formed": 46
+      }
+    }
+  }
+}
