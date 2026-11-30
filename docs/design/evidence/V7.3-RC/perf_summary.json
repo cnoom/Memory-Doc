@@ -1,0 +1,33 @@
+{
+ "source": "diagnostic Player RcPerfProbe; 1920x1080 windowed; VSync off default",
+ "all": {
+  "windows": 280,
+  "frames": 276021,
+  "meanMedianMs": 5.002,
+  "meanAvgMs": 5.173,
+  "p95MedianMs": 5.011,
+  "p99MedianMs": 5.025,
+  "maxMs": 2689.381,
+  "longFrames33ms": 69
+ },
+ "battle": {
+  "windows": 266,
+  "frames": 265534,
+  "meanMedianMs": 5.002,
+  "meanAvgMs": 5.012,
+  "p95MedianMs": 5.011,
+  "p99MedianMs": 5.025,
+  "maxMs": 65.003,
+  "longFrames33ms": 33
+ },
+ "boot": {
+  "windows": 14,
+  "frames": 10487,
+  "meanMedianMs": 5.326,
+  "meanAvgMs": 8.251,
+  "p95MedianMs": 5.005,
+  "p99MedianMs": 10.445,
+  "maxMs": 2689.381,
+  "longFrames33ms": 36
+ }
+}
