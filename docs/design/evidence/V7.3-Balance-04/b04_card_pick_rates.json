@@ -1,0 +1,462 @@
+[
+  {
+    "name": "挫锋",
+    "offers": 197,
+    "picks": 124,
+    "pickRate": 0.6294416243654822,
+    "axis": "Bleed",
+    "role": "Starter",
+    "synergy": 2,
+    "standalone": 3
+  },
+  {
+    "name": "毒刺",
+    "offers": 45,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Poison",
+    "role": "Payoff;Starter",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "毒雾",
+    "offers": 75,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Poison;Defense",
+    "role": "DefenseSupport;Payoff;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "破绽打击",
+    "offers": 196,
+    "picks": 193,
+    "pickRate": 0.9846938775510204,
+    "axis": "Bleed;Exhaust",
+    "role": "Bridge;Starter",
+    "synergy": 3,
+    "standalone": 3
+  },
+  {
+    "name": "倒书",
+    "offers": 52,
+    "picks": 11,
+    "pickRate": 0.21153846153846154,
+    "axis": "Poison;Memory",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 3,
+    "standalone": 2
+  },
+  {
+    "name": "速读",
+    "offers": 85,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense;Memory",
+    "role": "DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "铁壁击",
+    "offers": 49,
+    "picks": 3,
+    "pickRate": 0.061224489795918366,
+    "axis": "Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "页角",
+    "offers": 72,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Memory;Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "三拍",
+    "offers": 55,
+    "picks": 46,
+    "pickRate": 0.8363636363636363,
+    "axis": "Bleed;Combo",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "封卷",
+    "offers": 202,
+    "picks": 17,
+    "pickRate": 0.08415841584158416,
+    "axis": "Bleed;Memory;Defense;AdditionalDamage",
+    "role": "Bridge;DefenseSupport;Payoff;Starter",
+    "synergy": 5,
+    "standalone": 1
+  },
+  {
+    "name": "考据",
+    "offers": 191,
+    "picks": 64,
+    "pickRate": 0.33507853403141363,
+    "axis": "Memory;Combo",
+    "role": "Bridge;Payoff",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "旁注",
+    "offers": 81,
+    "picks": 13,
+    "pickRate": 0.16049382716049382,
+    "axis": "Defense;AdditionalDamage",
+    "role": "DefenseSupport",
+    "synergy": 3,
+    "standalone": 2
+  },
+  {
+    "name": "皮甲",
+    "offers": 80,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense",
+    "role": "DefenseSupport;Starter",
+    "synergy": 2,
+    "standalone": 1
+  },
+  {
+    "name": "脚印",
+    "offers": 78,
+    "picks": 11,
+    "pickRate": 0.14102564102564102,
+    "axis": "Memory;AdditionalDamage",
+    "role": "Bridge;Payoff",
+    "synergy": 3,
+    "standalone": 2
+  },
+  {
+    "name": "挪页",
+    "offers": 79,
+    "picks": 4,
+    "pickRate": 0.05063291139240506,
+    "axis": "Defense",
+    "role": "DefenseSupport",
+    "synergy": 1,
+    "standalone": 1
+  },
+  {
+    "name": "急救包",
+    "offers": 29,
+    "picks": 10,
+    "pickRate": 0.3448275862068966,
+    "axis": "Defense;Exhaust",
+    "role": "DefenseSupport;Sustain",
+    "synergy": 3,
+    "standalone": 2
+  },
+  {
+    "name": "息笔",
+    "offers": 51,
+    "picks": 18,
+    "pickRate": 0.35294117647058826,
+    "axis": "Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "书脊",
+    "offers": 61,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Bleed;Defense",
+    "role": "Bridge;DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "初勘",
+    "offers": 78,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense;Memory",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "重击",
+    "offers": 53,
+    "picks": 38,
+    "pickRate": 0.7169811320754716,
+    "axis": "Strength",
+    "role": "Payoff",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "飞墨",
+    "offers": 62,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Poison;Memory;Defense",
+    "role": "Bridge;DefenseSupport;Starter",
+    "synergy": 4,
+    "standalone": 1
+  },
+  {
+    "name": "盾击",
+    "offers": 55,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense;AdditionalDamage",
+    "role": "DefenseSupport;Finisher;Payoff",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "破盾锤",
+    "offers": 35,
+    "picks": 3,
+    "pickRate": 0.08571428571428572,
+    "axis": "Defense;AdditionalDamage",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "续甲",
+    "offers": 69,
+    "picks": 4,
+    "pickRate": 0.057971014492753624,
+    "axis": "Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 2,
+    "standalone": 1
+  },
+  {
+    "name": "稳步",
+    "offers": 56,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense;Exhaust",
+    "role": "DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "影袭",
+    "offers": 203,
+    "picks": 89,
+    "pickRate": 0.43842364532019706,
+    "axis": "Bleed;Combo",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "错位刃",
+    "offers": 70,
+    "picks": 16,
+    "pickRate": 0.22857142857142856,
+    "axis": "AdditionalDamage",
+    "role": "Generic;Payoff",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "划痕",
+    "offers": 68,
+    "picks": 13,
+    "pickRate": 0.19117647058823528,
+    "axis": "Bleed;AdditionalDamage",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 3,
+    "standalone": 2
+  },
+  {
+    "name": "开篇",
+    "offers": 75,
+    "picks": 17,
+    "pickRate": 0.22666666666666666,
+    "axis": "Bleed",
+    "role": "Starter",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "锯齿",
+    "offers": 77,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Bleed;Combo",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 4,
+    "standalone": 1
+  },
+  {
+    "name": "移页签",
+    "offers": 63,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Memory;Defense",
+    "role": "DefenseSupport",
+    "synergy": 2,
+    "standalone": 1
+  },
+  {
+    "name": "余盾",
+    "offers": 53,
+    "picks": 5,
+    "pickRate": 0.09433962264150944,
+    "axis": "Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 2,
+    "standalone": 1
+  },
+  {
+    "name": "旧识",
+    "offers": 67,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Memory;Defense;AdditionalDamage",
+    "role": "Bridge;DefenseSupport;Payoff",
+    "synergy": 4,
+    "standalone": 1
+  },
+  {
+    "name": "脉络",
+    "offers": 47,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Bleed;Defense",
+    "role": "DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "轻刃",
+    "offers": 63,
+    "picks": 42,
+    "pickRate": 0.6666666666666666,
+    "axis": "Strength;Combo",
+    "role": "Bridge;Payoff",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "墨锋",
+    "offers": 33,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Strength;Combo",
+    "role": "Bridge;Payoff",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "熏烟",
+    "offers": 64,
+    "picks": 4,
+    "pickRate": 0.0625,
+    "axis": "Defense",
+    "role": "DefenseSupport;Starter",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "孤注",
+    "offers": 39,
+    "picks": 39,
+    "pickRate": 1.0,
+    "axis": "Defense;Combo",
+    "role": "DefenseSupport;Finisher;Payoff",
+    "synergy": 4,
+    "standalone": 3
+  },
+  {
+    "name": "铁卫",
+    "offers": 86,
+    "picks": 41,
+    "pickRate": 0.47674418604651164,
+    "axis": "Defense",
+    "role": "DefenseSupport",
+    "synergy": 2,
+    "standalone": 2
+  },
+  {
+    "name": "磨锋纹",
+    "offers": 22,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Strength;Defense",
+    "role": "DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "试锋",
+    "offers": 32,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Strength;Combo",
+    "role": "Bridge;Starter",
+    "synergy": 4,
+    "standalone": 1
+  },
+  {
+    "name": "探卷",
+    "offers": 25,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Memory;Combo",
+    "role": "Bridge;Payoff",
+    "synergy": 4,
+    "standalone": 1
+  },
+  {
+    "name": "毒针",
+    "offers": 21,
+    "picks": 3,
+    "pickRate": 0.14285714285714285,
+    "axis": "Poison;Combo",
+    "role": "Bridge;Payoff;Starter",
+    "synergy": 4,
+    "standalone": 2
+  },
+  {
+    "name": "伤痕反制",
+    "offers": 20,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Bleed;Defense",
+    "role": "DefenseSupport;Starter",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "复习",
+    "offers": 87,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Defense;Memory",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 3,
+    "standalone": 1
+  },
+  {
+    "name": "藏锋",
+    "offers": 68,
+    "picks": 0,
+    "pickRate": 0.0,
+    "axis": "Memory;Defense",
+    "role": "DefenseSupport;Payoff",
+    "synergy": 3,
+    "standalone": 1
+  }
+]

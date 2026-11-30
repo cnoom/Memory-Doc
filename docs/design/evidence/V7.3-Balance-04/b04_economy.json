@@ -1,0 +1,41 @@
+{
+  "S": {
+    "n": 100,
+    "avgGold": 189.45,
+    "avgCardPurchases": 2.08,
+    "avgShopVisits": 2.79,
+    "avgAvailableSlots": 8.37,
+    "avgAffordableSlots": 3.86,
+    "avgCampfires": 1.48,
+    "avgUpgrades": 0.72,
+    "avgExpansions": 0.0,
+    "runsWithExpansion": 0,
+    "avgEventNodes": 4.42
+  },
+  "Y": {
+    "n": 100,
+    "avgGold": 169.75,
+    "avgCardPurchases": 2.13,
+    "avgShopVisits": 2.64,
+    "avgAvailableSlots": 7.92,
+    "avgAffordableSlots": 3.57,
+    "avgCampfires": 1.34,
+    "avgUpgrades": 0.74,
+    "avgExpansions": 0.0,
+    "runsWithExpansion": 0,
+    "avgEventNodes": 4.28
+  },
+  "H": {
+    "n": 100,
+    "avgGold": 121.0,
+    "avgCardPurchases": 1.61,
+    "avgShopVisits": 2.22,
+    "avgAvailableSlots": 6.66,
+    "avgAffordableSlots": 2.96,
+    "avgCampfires": 0.96,
+    "avgUpgrades": 0.54,
+    "avgExpansions": 0.01,
+    "runsWithExpansion": 1,
+    "avgEventNodes": 3.44
+  }
+}

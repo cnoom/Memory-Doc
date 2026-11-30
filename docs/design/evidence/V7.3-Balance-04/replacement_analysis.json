@@ -1,0 +1,83 @@
+{
+  "score": {
+    "1": {
+      "offers": 843,
+      "fullOffers": 804,
+      "picks": 738,
+      "coreOffers": 320,
+      "dupOffers": 312,
+      "dupPicks": 224,
+      "skips": 105,
+      "fullSkips": 105,
+      "coreSkipped": 38,
+      "corePicks": 75,
+      "coreConversion": 0.234375
+    },
+    "2": {
+      "offers": 340,
+      "coreOffers": 207,
+      "fullOffers": 330,
+      "skips": 225,
+      "fullSkips": 225,
+      "coreSkipped": 147,
+      "dupOffers": 53,
+      "picks": 115,
+      "dupPicks": 40,
+      "corePicks": 14,
+      "coreConversion": 0.06763285024154589
+    },
+    "3": {
+      "offers": 136,
+      "coreOffers": 106,
+      "fullOffers": 133,
+      "skips": 107,
+      "fullSkips": 107,
+      "coreSkipped": 88,
+      "dupOffers": 15,
+      "picks": 29,
+      "dupPicks": 7,
+      "corePicks": 5,
+      "coreConversion": 0.04716981132075472
+    }
+  },
+  "synergy": {
+    "1": {
+      "offers": 806,
+      "fullOffers": 770,
+      "picks": 789,
+      "coreOffers": 214,
+      "corePicks": 146,
+      "dupOffers": 325,
+      "dupPicks": 172,
+      "skips": 17,
+      "fullSkips": 17,
+      "coreConversion": 0.6822429906542056
+    },
+    "2": {
+      "offers": 302,
+      "dupOffers": 60,
+      "fullOffers": 293,
+      "picks": 239,
+      "coreOffers": 162,
+      "corePicks": 99,
+      "skips": 63,
+      "fullSkips": 63,
+      "coreSkipped": 28,
+      "dupPicks": 36,
+      "coreConversion": 0.6111111111111112
+    },
+    "3": {
+      "offers": 113,
+      "coreOffers": 75,
+      "fullOffers": 108,
+      "picks": 102,
+      "corePicks": 57,
+      "skips": 11,
+      "fullSkips": 11,
+      "coreSkipped": 9,
+      "dupOffers": 12,
+      "dupPicks": 8,
+      "coreConversion": 0.76
+    }
+  }
+}
