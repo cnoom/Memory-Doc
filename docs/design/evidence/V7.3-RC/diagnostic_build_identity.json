@@ -1,0 +1,56 @@
+{
+ "label": "diagnostic",
+ "root": "G:\\project\\memoryrouge-v73-rc-evidence\\rc-d\\diagnostic\\Player",
+ "key": {
+  "MemoryRouge.exe": {
+   "bytes": 667136,
+   "sha256": "f083b0e879a9298cdcf9933a8f3b4f2b013e13f7d3e51221fc0d756b79e28807"
+  },
+  "UnityPlayer.dll": {
+   "bytes": 36798384,
+   "sha256": "baad0ccef88aabf544e14b6a576d718f46d24abe6ed550469436862a7d56f3f0"
+  },
+  "MemoryRouge_Data/Managed/MemoryRouge.Game.dll": {
+   "bytes": 583680,
+   "sha256": "5217d7f3e9419a52721cb51c001f4336801a3c8db8105b4786f60e4da1b818b6"
+  },
+  "MemoryRouge_Data/Managed/MemoryRouge.Game.Battle.dll": {
+   "bytes": 162304,
+   "sha256": "f143a73a76a2e079d28c84de6e9ca0ee5a36960809d577bc44c6d4c06b6a788a"
+  },
+  "MemoryRouge_Data/Managed/Assembly-CSharp-firstpass.dll": {
+   "bytes": 43520,
+   "sha256": "38f2bdedc69611ec92e6ee93e0cb260fcd8b440bc3fc77f20d368b53e83a31f4"
+  },
+  "MemoryRouge_Data/Managed/Assembly-CSharp.dll": {
+   "bytes": 37888,
+   "sha256": "7a8075ecbe4504372fb7c88e22f414e01400d9d0acbfd66fb52369a722190c3b"
+  }
+ },
+ "forbiddenStringCounts": {
+  "MemoryRouge.Game.dll:GuiAcceptanceRuntime": 0,
+  "MemoryRouge.Game.dll:RcPerfProbe": 0,
+  "MemoryRouge.Game.dll:D7E1Runner": 0,
+  "MemoryRouge.Game.dll:ResourceAware": 0,
+  "MemoryRouge.Game.dll:MR_BALANCE_POOL": 0,
+  "MemoryRouge.Game.dll:HybridScore": 0,
+  "MemoryRouge.Game.Battle.dll:GuiAcceptanceRuntime": 0,
+  "MemoryRouge.Game.Battle.dll:RcPerfProbe": 0,
+  "MemoryRouge.Game.Battle.dll:D7E1Runner": 0,
+  "MemoryRouge.Game.Battle.dll:ResourceAware": 0,
+  "MemoryRouge.Game.Battle.dll:MR_BALANCE_POOL": 0,
+  "MemoryRouge.Game.Battle.dll:HybridScore": 0,
+  "Assembly-CSharp-firstpass.dll:GuiAcceptanceRuntime": 0,
+  "Assembly-CSharp-firstpass.dll:RcPerfProbe": 0,
+  "Assembly-CSharp-firstpass.dll:D7E1Runner": 0,
+  "Assembly-CSharp-firstpass.dll:ResourceAware": 0,
+  "Assembly-CSharp-firstpass.dll:MR_BALANCE_POOL": 0,
+  "Assembly-CSharp-firstpass.dll:HybridScore": 0,
+  "Assembly-CSharp.dll:GuiAcceptanceRuntime": 4,
+  "Assembly-CSharp.dll:RcPerfProbe": 1,
+  "Assembly-CSharp.dll:D7E1Runner": 0,
+  "Assembly-CSharp.dll:ResourceAware": 0,
+  "Assembly-CSharp.dll:MR_BALANCE_POOL": 0,
+  "Assembly-CSharp.dll:HybridScore": 0
+ }
+}

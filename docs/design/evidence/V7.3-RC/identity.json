@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-30",
+ "memoryrouge": {
+  "commit": "a208b794b9a38dc1285f4acb3f395a8ba692cbd6",
+  "tree": "efcc717421b921a085526dd89c445dbfb6dbdd39",
+  "tag": "milestone/v73-balance-frozen",
+  "tag_object": "9e13319481a44563aad43ed2558e7f0c495bd074"
+ },
+ "memory_doc": {
+  "master": "21a751172868104806afcd0e19f445929ed81ef6",
+  "pr": "24"
+ },
+ "memory_art": {
+  "main": "79e355cb27c883713b378239db5ab7d9bbe4b929"
+ },
+ "unity": "6000.3.27f1",
+ "contract": {
+  "commit": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+  "sha256": "31c195f41da6c830c2ec349e19a970a4c30bee1815289fd2c89276984b72fc66"
+ },
+ "files": {
+  "Packages/manifest.json": "3ab4ab79dc3e2e1d99e8e2abc19514eb502fe79adc6e6fa4e4d9a641b97c24f7",
+  "Packages/packages-lock.json": "3a47a541fe3b338419d4a5eec3582b80f3a3d9ffc2a5ced3c1747ba8ef17c706",
+  "Assets/StreamingAssets/Tables/cards.json": "ba0ddad7807cacfe57e77b3eba0788d9ed460d2ac1ad3d42b7239d16c1e5d086",
+  "Assets/StreamingAssets/Tables/enemies.json": "45a8c0c65ee1cf57cef298c710eded8055216f503d7d7e431642e5696f8c4d2c",
+  "Assets/StreamingAssets/Tables/upgrade-matrix.json": "1438b4103a95652c3ca254ae15724eb07ec2d4e865c6e08f45066786794a1c69",
+  "ProjectSettings/ProjectSettings.asset": "47ea735256641d3e35f8102dedfa5e0f99d4773454d41c9eb5f639a535badfbe"
+ },
+ "settings": {
+  "productName": "MemoryRouge",
+  "companyName": "DefaultCompany",
+  "scriptingBackend_standalone": "Mono (default; only Android overridden)",
+  "colorSpace": "Linear"
+ },
+ "issues": {
+  "77": "closed 2026-11-28",
+  "92": "open NOT_VERIFIED; no touch device"
+ }
+}
