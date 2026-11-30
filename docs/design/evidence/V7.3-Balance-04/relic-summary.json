@@ -1,0 +1,299 @@
+[
+  {
+    "relic": "锯刃戒",
+    "triggers": 1.6666666666666667,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 5.666666666666657,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "撕裂指环",
+    "triggers": 2.6666666666666665,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 3.333333333333343,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "蓄能水晶",
+    "triggers": 1.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 2.9999999999999716,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "血潮棱镜",
+    "triggers": 1.3333333333333333,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 2.9999999999999716,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "血纹夹",
+    "triggers": 1.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 1.9999999999999716,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "减速印记",
+    "triggers": 0.0,
+    "dTurns": 0.33333333333333304,
+    "dHpLoss": 6.666666666666666,
+    "dDamage": 1.3333333333333428,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "旧页徽章",
+    "triggers": 1.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 1.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "混沌核心",
+    "triggers": 2.3333333333333335,
+    "dTurns": 0.0,
+    "dHpLoss": 0.33333333333333215,
+    "dDamage": 0.9999999999999716,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "沿迹罗盘",
+    "triggers": 2.6666666666666665,
+    "dTurns": 0.0,
+    "dHpLoss": -2.666666666666667,
+    "dDamage": 0.6666666666666572,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "木盾",
+    "triggers": 2.3333333333333335,
+    "dTurns": 0.0,
+    "dHpLoss": -0.6666666666666679,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "旅行药箱",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "双生骰",
+    "triggers": 1.0,
+    "dTurns": 0.0,
+    "dHpLoss": -1.333333333333334,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "笔记本",
+    "triggers": 3.0,
+    "dTurns": 0.0,
+    "dHpLoss": -2.000000000000001,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "苦液瓶",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "旧扣环",
+    "triggers": 1.6666666666666667,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "封口绷带",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "厚皮背带",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "吸血鬼之牙",
+    "triggers": 1.3333333333333333,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "能量护盾",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": -1.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "思维导图",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "酸蚀漏斗",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "稳定锚",
+    "triggers": 2.0,
+    "dTurns": 0.0,
+    "dHpLoss": -0.6666666666666679,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "双生符",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "镜像回声",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "毒蚀心脏",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "叠页行军旗",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "记忆王冠",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": 0.0,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "连锁核心",
+    "triggers": 0.3333333333333333,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": -0.3333333333333428,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "血契剑鞘",
+    "triggers": 0.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": -0.3333333333333428,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "磨刃石",
+    "triggers": 2.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": -0.6666666666666572,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "折返齿轮",
+    "triggers": 1.0,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": -0.6666666666666572,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "全知之眼",
+    "triggers": 3.6666666666666665,
+    "dTurns": 0.6666666666666665,
+    "dHpLoss": -0.3333333333333339,
+    "dDamage": -0.6666666666666572,
+    "wins": 3,
+    "battles": 3
+  },
+  {
+    "relic": "共鸣石",
+    "triggers": 3.3333333333333335,
+    "dTurns": 0.0,
+    "dHpLoss": 0.0,
+    "dDamage": -1.3333333333333428,
+    "wins": 3,
+    "battles": 3
+  }
+]

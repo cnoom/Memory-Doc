@@ -1,0 +1,66 @@
+{
+  "stage": "V7.3-Balance-04",
+  "date": "2026-11-30",
+  "baseline": {
+    "MemoryRouge": {
+      "main": "88a635b2d70502c0e9bc3d16b5dfbd2bdb1d2fbc",
+      "tree": "921f7645ee44c0800f7c4d18cf4eb8a8d79b10a8"
+    },
+    "Memory-Doc": {
+      "master": "0daa5390cba190955dd15c0332209e0b3cbafbfd"
+    },
+    "Memory-Art": {
+      "main": "79e355cb27c883713b378239db5ab7d9bbe4b929"
+    },
+    "Unity": "6000.3.27f1"
+  },
+  "experiment": {
+    "branch": "exp/v73-balance-04",
+    "head": "50930b1460c35d8d3ffcdc03a5b67646c01cd3e0",
+    "worktree": "G:/project/memoryrouge-balance-04",
+    "hybrid_freeze_commit": "34c9b7c"
+  },
+  "seeds": {
+    "development": "1-40",
+    "formal": "41-140",
+    "independent_reserved": "1001-1100"
+  },
+  "pull_requests": {
+    "contract_pin": 98,
+    "balance03_doc": 20,
+    "balance03_exp": 99,
+    "balance04_exp": 100,
+    "pr93": "open b96d25a tree 35fd33be"
+  },
+  "runs": [
+    {
+      "file": "formal/e2-control-score-m50-41-140.jsonl",
+      "runs": 100,
+      "policy": "d7-e2-A1-m50-fix1",
+      "memory": "50",
+      "seedStart": 41,
+      "sha256": "74951be3969228dacefc02d848685f4bcdba060ea197d993dce41ad80bb3b8f1"
+    },
+    {
+      "file": "formal/e2-control-synergy-m50-41-140.jsonl",
+      "runs": 100,
+      "policy": "d7-e2-A1-m50-fix1-synergy",
+      "memory": "50",
+      "seedStart": 41,
+      "sha256": "ac908bad899a0beee4ffc6a0e5c6d8355aeb836a8758a041a32786ad7788fa0f"
+    },
+    {
+      "file": "formal/e2-hybrid-m50-41-140.jsonl",
+      "runs": 100,
+      "policy": "d7-e2-A1-m50-fix1-hybrid",
+      "memory": "50",
+      "seedStart": 41,
+      "sha256": "281bf936f134febb0ae98fbbb6841f36dece2c1a18c52c6b1542bb87baa7fcd0"
+    }
+  ],
+  "controlled": {
+    "relic_battles": 102,
+    "pressure_battles": 120
+  },
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b04"
+}
