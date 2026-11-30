@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Passed" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 09:03:10Z" end-time="2026-11-29 09:03:11Z" duration="0.2006084">
+  <test-suite type="TestSuite" id="2821" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1623" result="Passed" start-time="2026-11-29 09:03:10Z" end-time="2026-11-29 09:03:11Z" duration="0.200608" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2810" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1623" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.181480" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2811" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1623" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.171058" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2812" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1623" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.163520" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2817" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1172" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.150681" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2483" name="V73D1FinalContractTests" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.136189" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2491" name="D1Final_BattleStateView暴露准备态只读快照" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_BattleStateView暴露准备态只读快照" methodname="D1Final_BattleStateView暴露准备态只读快照" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1516381237" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.078801" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2487" name="D1Final_准备态遥测注册刷新触发消费过期" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_准备态遥测注册刷新触发消费过期" methodname="D1Final_准备态遥测注册刷新触发消费过期" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1440385359" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.028172" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2492" name="D1Final_外部退出Abandon清理准备与牌区" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_外部退出Abandon清理准备与牌区" methodname="D1Final_外部退出Abandon清理准备与牌区" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1339910831" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.001500" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2490" name="D1Final_敌人直接命中与破盾窗口严格分离" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_敌人直接命中与破盾窗口严格分离" methodname="D1Final_敌人直接命中与破盾窗口严格分离" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1658718869" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.008685" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2489" name="D1Final_玩家直接命中完全格挡仍消费" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_玩家直接命中完全格挡仍消费" methodname="D1Final_玩家直接命中完全格挡仍消费" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1469151913" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.003320" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2488" name="D1Final_玩家直接命中窗口消费_附伤包不消费" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_玩家直接命中窗口消费_附伤包不消费" methodname="D1Final_玩家直接命中窗口消费_附伤包不消费" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1121437280" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.000589" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2485" name="D1Final_第五窗口与攻击配对窗口相互独立" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_第五窗口与攻击配对窗口相互独立" methodname="D1Final_第五窗口与攻击配对窗口相互独立" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1322038086" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.000503" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2486" name="D1Final_第五窗口事件内新增准备延迟到下一次配对" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_第五窗口事件内新增准备延迟到下一次配对" methodname="D1Final_第五窗口事件内新增准备延迟到下一次配对" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1935087177" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.000707" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2484" name="D1Final_第五窗口在PairCompleted边界消费_不在PairMatched" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_第五窗口在PairCompleted边界消费_不在PairMatched" methodname="D1Final_第五窗口在PairCompleted边界消费_不在PairMatched" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1750902141" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.000552" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2493" name="D1Final_终局清除准备并派发Expired遥测" fullname="MemoryRouge.Tests.Battle.V73D1FinalContractTests.D1Final_终局清除准备并派发Expired遥测" methodname="D1Final_终局清除准备并派发Expired遥测" classname="MemoryRouge.Tests.Battle.V73D1FinalContractTests" runstate="Runnable" seed="1273982319" result="Passed" start-time="2026-11-29 09:03:11Z" end-time="2026-11-29 09:03:11Z" duration="0.000739" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

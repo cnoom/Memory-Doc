@@ -1,0 +1,22 @@
+# D4 commits
+
+67271d8 feat(v73-d4): add DamageResolved and migrate hit hooks
+ Assets/Game/Battle/Core/BattleSession.V5Cards.cs   |   4 +-
+ Assets/Game/Battle/Core/BattleSession.V6CCards.cs  |   2 +-
+ Assets/Game/Battle/Core/BattleSession.V6Cards.cs   |   2 +-
+ Assets/Game/Battle/Core/BattleSession.cs           |  70 ++++--
+ Assets/Game/Battle/Events/BattleEventKind.cs       |   4 +
+ Assets/Game/Battle/Events/BattlePayloads.cs        |  43 ++++
+ .../GameTests/Battle/V73D4DamageResolvedTests.cs   | 276 +++++++++++++++++++++
+ .../Battle/V73D4DamageResolvedTests.cs.meta        |   2 +
+ Assets/GameTests/Battle/V73P2DCardTests.cs         |  21 +-
+ 9 files changed, 399 insertions(+), 25 deletions(-)
+
+90b5998 fix(v73-d4): assign enemy attack action ids
+ Assets/Game/Battle/Core/BattleSession.cs           | 22 ++++++++++++++++++----
+ .../GameTests/Battle/V73D4DamageResolvedTests.cs   |  7 +++++++
+ 2 files changed, 25 insertions(+), 4 deletions(-)
+
+D4_BASE=8217b3f46a055daae59f177ac0b497b3a599d549
+HEAD=90b599864760a1aa6404ae44436814788633ad79
+TREE=5bbb55949c94362423be33bbbe220bfc8e89fffb

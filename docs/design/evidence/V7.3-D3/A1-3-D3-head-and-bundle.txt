@@ -1,0 +1,5 @@
+A1-3 commit: bef29a92680a9ce358a426b407093cbbdc4f2bad
+D3 final head: 9d5475210a40b1c1da874d6d2eaec836842c6ccd
+D3 final tree: 76deb9779bc5c6293bbf5c3fa2738654ca56095e
+bundle: G:\project\memoryrouge-backups\memoryrouge-v73-a1-3-d3-9d54752.bundle
+bundle sha256: 36d2c8f624543e4a965f0329399a1b5bc2468fee10518f96b943b0b4bd255041

@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="38" result="Passed" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.5948105">
+  <test-suite type="TestSuite" id="2845" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.594811" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2834" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.575530" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25816" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2835" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.565609" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2836" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.559167" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2841" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1192" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.547478" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2179" name="RunSaveTests" fullname="MemoryRouge.Tests.Battle.RunSaveTests" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.479522" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2195" name="DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" methodname="DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1219651643" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.232989" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="2193" name="LegacyEnvelopeType_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.LegacyEnvelopeType_Rejected_FileKeptOnDisk" methodname="LegacyEnvelopeType_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1345650848" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.017625" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] 存档类型不符：存档类型不符：main 版本 v1 期望 MemoryRouge.SaveDataV2，实际 MemoryRouge.SaveDataV1——用正确类型读取，或以迁移步处理类型演进（恒等改名迁移）
+]]></output>
+              </test-case>
+              <test-case id="2191" name="LegacySchemaPayload_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.LegacySchemaPayload_Rejected_FileKeptOnDisk" methodname="LegacySchemaPayload_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="455798821" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.041478" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 424242｜角色 Scholar）
+[run] 存档校验失败（按读档失败处理）：存档版本不兼容（schema-incompatible）：存档结构版本 1（当前 3）
+]]></output>
+              </test-case>
+              <test-case id="2192" name="MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" methodname="MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1677745217" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.030895" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 424243｜角色 Scholar）
+[run] 存档校验失败（按读档失败处理）：存档版本不兼容（schema-incompatible）：存档结构版本 0（当前 3）
+]]></output>
+              </test-case>
+              <test-case id="2186" name="NewRun_ToSaveData_WritesSchema3AndAllVersionFields" fullname="MemoryRouge.Tests.Battle.RunSaveTests.NewRun_ToSaveData_WritesSchema3AndAllVersionFields" methodname="NewRun_ToSaveData_WritesSchema3AndAllVersionFields" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1225816123" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.003834" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2194" name="RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" methodname="RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1872082246" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.037956" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 31415｜角色 Scholar）
+[run] run-resume ok（种子 31415｜血量 47｜已访问 1）
+]]></output>
+              </test-case>
+              <test-case id="2202" name="RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" methodname="RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="310038044" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.023044" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="2205" name="RoundTrip026_Chapter2State_StaticEquivalent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip026_Chapter2State_StaticEquivalent" methodname="RoundTrip026_Chapter2State_StaticEquivalent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="364846086" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.002071" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2210" name="RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" methodname="RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="433597704" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001366" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2189" name="Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" methodname="Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1757785176" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.008868" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2182" name="Validation_DuplicateVisited_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_DuplicateVisited_Rejected" methodname="Validation_DuplicateVisited_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="2020189693" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000659" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2180" name="Validation_EmptySave_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_EmptySave_Rejected" methodname="Validation_EmptySave_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="833906647" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000604" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2181" name="Validation_InvalidValues_RejectedWithReasons" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_InvalidValues_RejectedWithReasons" methodname="Validation_InvalidValues_RejectedWithReasons" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1392023473" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001195" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2187" name="Validation_MissingParallelArrays_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_MissingParallelArrays_Rejected" methodname="Validation_MissingParallelArrays_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="272451927" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000827" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2190" name="Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" methodname="Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1840767551" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001311" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2185" name="Validation_PoolAndRewardVersionsRejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_PoolAndRewardVersionsRejected" methodname="Validation_PoolAndRewardVersionsRejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1938743293" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001411" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2184" name="Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" methodname="Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1146726513" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000648" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2183" name="Validation_SchemaVersionMustBeCurrent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_SchemaVersionMustBeCurrent" methodname="Validation_SchemaVersionMustBeCurrent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="839180429" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001270" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2201" name="Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" methodname="Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1116109358" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000777" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2188" name="Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" methodname="Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1638311234" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2198" name="Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" methodname="Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="439846811" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000662" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2197" name="Validation011_InvalidEventIds_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_InvalidEventIds_Rejected" methodname="Validation011_InvalidEventIds_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="302522070" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000669" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2199" name="Validation011_RewardCardAndCurseInLibrary_Accepted" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_RewardCardAndCurseInLibrary_Accepted" methodname="Validation011_RewardCardAndCurseInLibrary_Accepted" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1426783632" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000677" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2196" name="Validation011_UpgradeArrayMismatch_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_UpgradeArrayMismatch_Rejected" methodname="Validation011_UpgradeArrayMismatch_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1263862127" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000520" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2200" name="Validation011_VirusCardInLibrary_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_VirusCardInLibrary_Rejected" methodname="Validation011_VirusCardInLibrary_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1590472805" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000533" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2203" name="Validation012_HeroOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation012_HeroOutOfRange_Rejected" methodname="Validation012_HeroOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1581850989" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000442" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2204" name="Validation026_ChapterOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation026_ChapterOutOfRange_Rejected" methodname="Validation026_ChapterOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1774325658" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000737" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2206" name="Validation028_LegacyEighteenNodeMap_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_LegacyEighteenNodeMap_Rejected" methodname="Validation028_LegacyEighteenNodeMap_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="663553872" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000743" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2207" name="Validation028_NodeIdOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_NodeIdOutOfRange_Rejected" methodname="Validation028_NodeIdOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="575160599" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000519" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2208" name="Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" methodname="Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1411354687" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000919" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2209" name="Validation034_NewEventIds_Accepted_BeyondTwentyRejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation034_NewEventIds_Accepted_BeyondTwentyRejected" methodname="Validation034_NewEventIds_Accepted_BeyondTwentyRejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="2129593458" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001721" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2211" name="主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" fullname="MemoryRouge.Tests.Battle.RunSaveTests.主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" methodname="主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1055499886" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.045463" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 31415｜角色 Scholar）
+[run] 损坏主存档已保留供诊断：main.save.corrupt-20261129-201621
+[run] 读档已从备份恢复（主档损坏/缺失）——向玩家显示非阻塞提示
+[run] run-resume ok（种子 31415｜血量 60｜已访问 0）
+[run] run-resume ok（种子 31415｜血量 60｜已访问 0）
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2580" name="V73D9FormalTests" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.051475" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2584" name="D9_LegacySaves复制主备并哈希一致" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_LegacySaves复制主备并哈希一致" methodname="D9_LegacySaves复制主备并哈希一致" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="714886930" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.024615" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2582" name="D9_Schema2与四类版本未知均拒绝" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_Schema2与四类版本未知均拒绝" methodname="D9_Schema2与四类版本未知均拒绝" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1991895935" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.001732" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2586" name="D9_取消归档不触碰原文件" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_取消归档不触碰原文件" methodname="D9_取消归档不触碰原文件" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="27898723" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.006905" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2585" name="D9_归档目录重名不覆盖历史" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_归档目录重名不覆盖历史" methodname="D9_归档目录重名不覆盖历史" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="498807265" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.015306" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2581" name="D9_新档写四版本字段" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_新档写四版本字段" methodname="D9_新档写四版本字段" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="308281095" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000605" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2583" name="D9_版本闸门先于卡牌与遗物解析" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_版本闸门先于卡牌与遗物解析" methodname="D9_版本闸门先于卡牌与遗物解析" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1197700887" result="Passed" start-time="2026-11-29 12:16:21Z" end-time="2026-11-29 12:16:21Z" duration="0.000761" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 00:59:00Z" end-time="2026-11-30 00:59:01Z" duration="0.2171137">
+  <test-suite type="TestSuite" id="2865" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1661" result="Passed" start-time="2026-11-30 00:59:00Z" end-time="2026-11-30 00:59:01Z" duration="0.217114" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2854" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1661" result="Passed" start-time="2026-11-30 00:59:00Z" end-time="2026-11-30 00:59:01Z" duration="0.196646" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29324" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2855" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1661" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.185335" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2856" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1661" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.177313" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2861" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1209" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.164950" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2486" name="V73A1D7Fix1PreparedMutationTests" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.150352" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2491" name="追加段_不消耗原生逐段加成" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段_不消耗原生逐段加成" methodname="追加段_不消耗原生逐段加成" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="691225655" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.120721" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2492" name="追加段_事件内新登记留到下一事件" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段_事件内新登记留到下一事件" methodname="追加段_事件内新登记留到下一事件" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="1667627408" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.007597" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[after first pair: hp=85 equipped=后续/ExtraAttackSegments
+]]></output>
+              </test-case>
+              <test-case id="2489" name="追加段_多来源按优先级执行且各一次_遥测顺序稳定" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段_多来源按优先级执行且各一次_遥测顺序稳定" methodname="追加段_多来源按优先级执行且各一次_遥测顺序稳定" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="924253343" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.003806" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2490" name="追加段_完全格挡仍执行并消费_不产生HP伤害" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段_完全格挡仍执行并消费_不产生HP伤害" methodname="追加段_完全格挡仍执行并消费_不产生HP伤害" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="1422221341" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.001118" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2488" name="追加段致死_后续条目不再执行" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段致死_后续条目不再执行" methodname="追加段致死_后续条目不再执行" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="1051506925" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.002571" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2487" name="追加段致死_终局清理不中断准备枚举" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段致死_终局清理不中断准备枚举" methodname="追加段致死_终局清理不中断准备枚举" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="272773676" result="Passed" start-time="2026-11-30 00:59:01Z" end-time="2026-11-30 00:59:01Z" duration="0.001202" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

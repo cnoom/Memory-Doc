@@ -1,0 +1,58 @@
+{
+  "a1": {
+    "arm": "a1",
+    "runs": 1000,
+    "rewardOffers": 31314,
+    "rewardPicks": 15048,
+    "pickRate": 0.48055182985246214,
+    "shopVisits": 5288,
+    "availableSlots": 15864,
+    "affordableSlots": 11808,
+    "purchases": 3528,
+    "eventCardOffers": 3707,
+    "eventCardGains": 64,
+    "upgrades": 3350,
+    "campfires": 3350,
+    "formed1": 521,
+    "formed1Rate": 0.521,
+    "formed2": 393,
+    "formed2Rate": 0.393,
+    "formed3": 314,
+    "formed3Rate": 0.314,
+    "avgReplace": 0.3279166666666667,
+    "replaceCI": [
+      0.9961731014136095,
+      1
+    ],
+    "avgLibrary": 11.988,
+    "avgGold": 635.65
+  },
+  "a0": {
+    "arm": "a0",
+    "runs": 1000,
+    "rewardOffers": 31314,
+    "rewardPicks": 15781,
+    "pickRate": 0.5039598901449831,
+    "shopVisits": 5288,
+    "availableSlots": 15864,
+    "affordableSlots": 11354,
+    "purchases": 4171,
+    "eventCardOffers": 3707,
+    "eventCardGains": 64,
+    "upgrades": 3350,
+    "campfires": 3350,
+    "formed1": 692,
+    "formed1Rate": 0.692,
+    "formed2": 152,
+    "formed2Rate": 0.152,
+    "formed3": 158,
+    "formed3Rate": 0.158,
+    "avgReplace": 0.3256666666666667,
+    "replaceCI": [
+      0.9961731014136095,
+      1
+    ],
+    "avgLibrary": 11.988,
+    "avgGold": 583.065
+  }
+}
