@@ -19,7 +19,8 @@
     "balance03_exp": 99,
     "balance04_exp": 100,
     "balance05pre_exp": 101,
-    "pr93": "open b96d25a tree 35fd33be"
+    "pr93": "open b96d25a tree 35fd33be",
+    "balance05pre_doc": 22
   },
   "seeds": {
     "dev_smoke": "201-220",
@@ -50,5 +51,6 @@
       "sha256": "d6af631649556e9ca21f2e43030092c6d0502e2fa96e94ef7a536adfa9e47944"
     }
   ],
-  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b05pre"
+  "raw_evidence_root": "G:/project/memoryrouge-balance-01-evidence/b05pre",
+  "doc_commit": "d552196"
 }
