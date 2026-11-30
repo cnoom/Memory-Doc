@@ -1,0 +1,11 @@
+﻿candidate,cardId,name,fromChapter,toChapter,rarity,buildAxis,buildRole,reason,expectedMetric,risk,dilution,ch2Impact,ch3Impact
+candidate-a,N17,试锋,2,1,Common,Strength;Combo,Bridge;Starter,一章缺少力量启动；试锋同时提供多段攻击与力量启动，补一章力量入口。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：单卡 Common；不改变稀有度总量结构,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
+candidate-a,N16,磨砺,2,1,Rare,Strength;Exhaust;Defense,Bridge;DefenseSupport;Starter,一章缺少 Rare 级力量启动；磨砺提供格挡+力量，兼顾一章生存。,一章力量启动机会；一章成型率；一章 Boss 前生存,中低：Rare 前移；消耗型，单次收益有限,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
+candidate-a,X46,余盾,1,2,Common,Defense,DefenseSupport;Payoff,一章防御收益牌过多；余盾依赖已有护甲，后移降低一章防御堆叠密度。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：一章仍保留铁卫/皮甲/续甲等防御组件,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
+candidate-a,X48,铁壁击,1,2,Common,Defense,DefenseSupport;Payoff,一章虚弱来源有限；铁壁击依赖敌人虚弱，后移避免一章低效防御收益。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：一章防御收益仍有续甲/余盾外的组件,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
+candidate-b,N17,试锋,2,1,Common,Strength;Combo,Bridge;Starter,一章力量启动缺口；Common 多段伤害+力量启动，最直接的力量入口。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：Common 前移，池稀释 +2 张,一章池 41 张（+2）,二章池 37 张（-2）,三章池 18 张（+0）
+candidate-b,N16,磨砺,2,1,Rare,Strength;Exhaust;Defense,Bridge;DefenseSupport;Starter,Rare 力量启动；格挡+力量，支撑一章生存与力量双线。,一章力量启动机会；一章成型率；一章 Boss 前生存,中低：Rare 前移；消耗型,一章池 41 张（+2）,二章池 37 张（-2）,三章池 18 张（+0）
+candidate-b,X03,磨锋纹,2,1,Common,Strength;Defense,DefenseSupport;Starter,Common 格挡+力量启动；与试锋形成两张 Common 启动，降低力量构筑波动。,一章力量启动机会；一章成型率；一章 Boss 前生存,中：一章防御密度上升；池 41 张稀释关键牌,一章池 41 张（+2）,二章池 37 张（-2）,三章池 18 张（+0）
+candidate-b,X46,余盾,1,2,Common,Defense,DefenseSupport;Payoff,一章防御收益牌过多；余盾依赖已有护甲，后移降低防御堆叠。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：一章仍保留铁卫/皮甲/续甲/稳步等防御组件,一章池 41 张（+2）,二章池 37 张（-2）,三章池 18 张（+0）
+candidate-c,N17,试锋,2,1,Common,Strength;Combo,Bridge;Starter,Candidate-A 的定向结果显示力量轴启动仍不足；保留最直接的单张 Common 力量启动入口。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：单卡 Common；池大小不变,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
+candidate-c,X46,余盾,1,2,Common,Defense,DefenseSupport;Payoff,一章防御收益冗余；只移出一张防御收益牌，保留铁壁击与其余防御组件。,一章力量启动机会；一章成型率；一章 Boss 前生存,低：一章防御密度小幅下降,一章池 39 张（+0）,二章池 39 张（+0）,三章池 18 张（+0）
