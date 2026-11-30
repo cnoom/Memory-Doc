@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="49" result="Passed" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:47:09Z" duration="56.7038197">
+  <test-suite type="TestSuite" id="2845" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:47:09Z" duration="56.703820" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2834" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:47:09Z" duration="56.684145" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28236" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2835" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:47:09Z" duration="56.673268" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2836" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1644" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:47:09Z" duration="56.665904" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2841" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1192" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:46:13Z" duration="0.521167" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2179" name="RunSaveTests" fullname="MemoryRouge.Tests.Battle.RunSaveTests" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:46:13Z" duration="0.476022" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2195" name="DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" methodname="DeleteOnFinish_ClearsSlot_SettingsSlotIndependent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="877815584" result="Passed" start-time="2026-11-29 12:46:12Z" end-time="2026-11-29 12:46:13Z" duration="0.235531" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="2193" name="LegacyEnvelopeType_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.LegacyEnvelopeType_Rejected_FileKeptOnDisk" methodname="LegacyEnvelopeType_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1651438651" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.016454" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] 存档类型不符：存档类型不符：main 版本 v1 期望 MemoryRouge.SaveDataV2，实际 MemoryRouge.SaveDataV1——用正确类型读取，或以迁移步处理类型演进（恒等改名迁移）
+]]></output>
+              </test-case>
+              <test-case id="2191" name="LegacySchemaPayload_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.LegacySchemaPayload_Rejected_FileKeptOnDisk" methodname="LegacySchemaPayload_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1342902769" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.042459" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 424242｜角色 Scholar）
+[run] 存档校验失败（按读档失败处理）：存档版本不兼容（schema-incompatible）：存档结构版本 1（当前 3）
+]]></output>
+              </test-case>
+              <test-case id="2192" name="MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" fullname="MemoryRouge.Tests.Battle.RunSaveTests.MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" methodname="MissingSchemaVersionPayload_Rejected_FileKeptOnDisk" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1943059463" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.028268" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 424243｜角色 Scholar）
+[run] 存档校验失败（按读档失败处理）：存档版本不兼容（schema-incompatible）：存档结构版本 0（当前 3）
+]]></output>
+              </test-case>
+              <test-case id="2186" name="NewRun_ToSaveData_WritesSchema3AndAllVersionFields" fullname="MemoryRouge.Tests.Battle.RunSaveTests.NewRun_ToSaveData_WritesSchema3AndAllVersionFields" methodname="NewRun_ToSaveData_WritesSchema3AndAllVersionFields" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1076668449" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.003972" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2194" name="RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" methodname="RoundTrip_AnyNodeCompleted_AllFieldsEquivalent_AndResumable" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1797928517" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.039050" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 31415｜角色 Scholar）
+[run] run-resume ok（种子 31415｜血量 47｜已访问 1）
+]]></output>
+              </test-case>
+              <test-case id="2202" name="RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" methodname="RoundTrip011_WithUpgradesAndEvents_LibraryEquivalent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1445921656" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.023648" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="2205" name="RoundTrip026_Chapter2State_StaticEquivalent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip026_Chapter2State_StaticEquivalent" methodname="RoundTrip026_Chapter2State_StaticEquivalent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1056859878" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.002114" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2210" name="RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" fullname="MemoryRouge.Tests.Battle.RunSaveTests.RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" methodname="RoundTrip034_TriggeredNewEventIds_EquivalentAndExcludedFromPick" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1792380123" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001286" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2189" name="Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" methodname="Validation_CurrentIdentityMatrix_AcceptsOnlyCurrentContent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1256859886" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.009204" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2182" name="Validation_DuplicateVisited_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_DuplicateVisited_Rejected" methodname="Validation_DuplicateVisited_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1729618646" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000570" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2180" name="Validation_EmptySave_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_EmptySave_Rejected" methodname="Validation_EmptySave_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1411838568" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000630" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2181" name="Validation_InvalidValues_RejectedWithReasons" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_InvalidValues_RejectedWithReasons" methodname="Validation_InvalidValues_RejectedWithReasons" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1902440699" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001259" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2187" name="Validation_MissingParallelArrays_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_MissingParallelArrays_Rejected" methodname="Validation_MissingParallelArrays_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1450277198" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000875" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2190" name="Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" methodname="Validation_MissingRequiredScalarsAndLists_AreNotReplacedByDefaults" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="2032076925" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001322" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2185" name="Validation_PoolAndRewardVersionsRejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_PoolAndRewardVersionsRejected" methodname="Validation_PoolAndRewardVersionsRejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="982621441" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001454" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2184" name="Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" methodname="Validation_SchemaVersionCheckedBeforeCardAndRelicResolution" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="409137876" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000681" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2183" name="Validation_SchemaVersionMustBeCurrent" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_SchemaVersionMustBeCurrent" methodname="Validation_SchemaVersionMustBeCurrent" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="832227241" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001324" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2201" name="Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" methodname="Validation_UpNeighborsNullOrOutOfRangeOrDuplicate_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1469113687" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000818" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2188" name="Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" methodname="Validation_ZeroCapacityOrChapterOrHeroNone_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1707914455" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2198" name="Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" methodname="Validation011_IllegalUpgradeFlagOnAbilityCard_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="894540611" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000570" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2197" name="Validation011_InvalidEventIds_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_InvalidEventIds_Rejected" methodname="Validation011_InvalidEventIds_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="464134373" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000708" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2199" name="Validation011_RewardCardAndCurseInLibrary_Accepted" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_RewardCardAndCurseInLibrary_Accepted" methodname="Validation011_RewardCardAndCurseInLibrary_Accepted" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="134849849" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000766" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2196" name="Validation011_UpgradeArrayMismatch_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_UpgradeArrayMismatch_Rejected" methodname="Validation011_UpgradeArrayMismatch_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="824770858" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000546" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2200" name="Validation011_VirusCardInLibrary_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation011_VirusCardInLibrary_Rejected" methodname="Validation011_VirusCardInLibrary_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="370834628" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000530" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2203" name="Validation012_HeroOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation012_HeroOutOfRange_Rejected" methodname="Validation012_HeroOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="2112304718" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000448" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2204" name="Validation026_ChapterOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation026_ChapterOutOfRange_Rejected" methodname="Validation026_ChapterOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="915958021" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000697" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2206" name="Validation028_LegacyEighteenNodeMap_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_LegacyEighteenNodeMap_Rejected" methodname="Validation028_LegacyEighteenNodeMap_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="2139503597" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000716" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2207" name="Validation028_NodeIdOutOfRange_Rejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_NodeIdOutOfRange_Rejected" methodname="Validation028_NodeIdOutOfRange_Rejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1416339330" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000529" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2208" name="Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" methodname="Validation028_SixtyTwoNodeStructure_AcceptedWithBossAtLayer16" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1127516581" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000913" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2209" name="Validation034_NewEventIds_Accepted_BeyondTwentyRejected" fullname="MemoryRouge.Tests.Battle.RunSaveTests.Validation034_NewEventIds_Accepted_BeyondTwentyRejected" methodname="Validation034_NewEventIds_Accepted_BeyondTwentyRejected" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="1928356558" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001718" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2211" name="主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" fullname="MemoryRouge.Tests.Battle.RunSaveTests.主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" methodname="主档损坏备份有效_Resume标记回退_且保留损坏主档诊断副本" classname="MemoryRouge.Tests.Battle.RunSaveTests" runstate="Runnable" seed="549864227" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.040239" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+[run] run-ready（种子 31415｜角色 Scholar）
+[run] 损坏主存档已保留供诊断：main.save.corrupt-20261129-204613
+[run] 读档已从备份恢复（主档损坏/缺失）——向玩家显示非阻塞提示
+[run] run-resume ok（种子 31415｜血量 60｜已访问 0）
+[run] run-resume ok（种子 31415｜血量 60｜已访问 0）
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2580" name="V73D9FormalTests" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.026752" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2584" name="D9_LegacySaves复制主备并哈希一致" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_LegacySaves复制主备并哈希一致" methodname="D9_LegacySaves复制主备并哈希一致" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1039812575" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.011318" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2582" name="D9_Schema2与四类版本未知均拒绝" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_Schema2与四类版本未知均拒绝" methodname="D9_Schema2与四类版本未知均拒绝" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="950494781" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.001730" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2586" name="D9_取消归档不触碰原文件" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_取消归档不触碰原文件" methodname="D9_取消归档不触碰原文件" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1375802038" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.002937" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2585" name="D9_归档目录重名不覆盖历史" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_归档目录重名不覆盖历史" methodname="D9_归档目录重名不覆盖历史" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="989776832" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.007705" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2581" name="D9_新档写四版本字段" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_新档写四版本字段" methodname="D9_新档写四版本字段" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1037857711" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000616" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2583" name="D9_版本闸门先于卡牌与遗物解析" fullname="MemoryRouge.Tests.Battle.V73D9FormalTests.D9_版本闸门先于卡牌与遗物解析" methodname="D9_版本闸门先于卡牌与遗物解析" classname="MemoryRouge.Tests.Battle.V73D9FormalTests" runstate="Runnable" seed="1130813600" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:13Z" duration="0.000730" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1055" name="StartupFlowTests" fullname="MemoryRouge.Tests.StartupFlowTests" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:47:09Z" duration="56.131397" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1056" name="测试01_启动至主菜单就绪" fullname="MemoryRouge.Tests.StartupFlowTests.测试01_启动至主菜单就绪" methodname="测试01_启动至主菜单就绪" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="646789155" result="Passed" start-time="2026-11-29 12:46:13Z" end-time="2026-11-29 12:46:14Z" duration="0.718734" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（195ms）
+[startup] menu ok（403ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[WFUnity.Framework] [Asset] 应用关停安全网：释放了 16 个未释放句柄（一次性告警；日常管理不应依赖安全网，请检查句柄生命周期）
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1057" name="测试02_无档态_继续游戏不可用" fullname="MemoryRouge.Tests.StartupFlowTests.测试02_无档态_继续游戏不可用" methodname="测试02_无档态_继续游戏不可用" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1871488862" result="Passed" start-time="2026-11-29 12:46:14Z" end-time="2026-11-29 12:46:14Z" duration="0.317236" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1058" name="测试03_新游戏_进入Run地图" fullname="MemoryRouge.Tests.StartupFlowTests.测试03_新游戏_进入Run地图" methodname="测试03_新游戏_进入Run地图" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="61844468" result="Passed" start-time="2026-11-29 12:46:14Z" end-time="2026-11-29 12:46:28Z" duration="13.502587" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] run-ready（种子 918655825｜角色 Scholar）
+[startup] run-ready ok（2677ms）
+[PauseDiag] AttachPause | 热键装配完成（host 常驻+已启用）——ESC/☰ 双入口同径
+[PauseDiag] ESC轮询 | Keyboard.current 缺失（设备未连/背景禁用）——ESC 永不可检出
+The character used for Ellipsis is not available in font asset [MapleMono-NF-CN-Bold SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[WFUnity.Framework] [Asset] 应用关停安全网：释放了 362 个未释放句柄（一次性告警；日常管理不应依赖安全网，请检查句柄生命周期）
+[startup] run 外出因应用关停中止（正常退出竞态）：存档服务已随应用关停失效，不可再发起存档操作（US4 场景 4）
+]]></output>
+            </test-case>
+            <test-case id="1059" name="测试04a_有效档_继续游戏恢复至Run地图" fullname="MemoryRouge.Tests.StartupFlowTests.测试04a_有效档_继续游戏恢复至Run地图" methodname="测试04a_有效档_继续游戏恢复至Run地图" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="4939879" result="Passed" start-time="2026-11-29 12:46:28Z" end-time="2026-11-29 12:46:39Z" duration="11.741436" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] run-resume ok（种子 20260926｜血量 60｜已访问 0）
+[startup] load-save ok（500ms）
+[PauseDiag] AttachPause | 热键装配完成（host 常驻+已启用）——ESC/☰ 双入口同径
+The character used for Ellipsis is not available in font asset [MapleMono-NF-CN-Bold SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] run 外出因应用关停中止（正常退出竞态）：存档服务已随应用关停失效，不可再发起存档操作（US4 场景 4）
+]]></output>
+            </test-case>
+            <test-case id="1060" name="测试04b_损坏档_降级提示并安全回主菜单" fullname="MemoryRouge.Tests.StartupFlowTests.测试04b_损坏档_降级提示并安全回主菜单" methodname="测试04b_损坏档_降级提示并安全回主菜单" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="2059919361" result="Passed" start-time="2026-11-29 12:46:39Z" end-time="2026-11-29 12:46:41Z" duration="1.983036" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] 存档损坏：存档槽位损坏（主备份均无法解析）：main（C:\Users\MLTZ\AppData\Local\Temp\MemoryRouge002-d7a1177163d34d458e214d192e3d188b\main.save）——fail-closed，勿直接覆盖；先备份原文件再诊断（手改/迁移步可修复则另存修复）
+[startup] load-failed ok（500ms）
+[startup] menu ok（103ms）
+[startup] run 外出异常终止，回到主菜单（存档保留在最近节点完成态）：存档读取失败，禁止创建新档（原文件未修改）
+[startup] menu ok（103ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 2 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1061" name="测试04c_类型不符档_读档失败降级提示" fullname="MemoryRouge.Tests.StartupFlowTests.测试04c_类型不符档_读档失败降级提示" methodname="测试04c_类型不符档_读档失败降级提示" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1926303312" result="Passed" start-time="2026-11-29 12:46:41Z" end-time="2026-11-29 12:46:42Z" duration="1.136673" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（203ms）
+[run] 存档类型不符：存档类型不符：main 版本 v1 期望 MemoryRouge.SaveDataV2，实际 MemoryRouge.SettingsData——用正确类型读取，或以迁移步处理类型演进（恒等改名迁移）
+[startup] load-failed ok（500ms）
+[startup] menu ok（103ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 2 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1062" name="测试04d_IO占用档_读档失败降级提示" fullname="MemoryRouge.Tests.StartupFlowTests.测试04d_IO占用档_读档失败降级提示" methodname="测试04d_IO占用档_读档失败降级提示" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1905313010" result="Passed" start-time="2026-11-29 12:46:42Z" end-time="2026-11-29 12:46:44Z" duration="1.140001" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] 存档读取 IO 失败：Sharing violation on path C:\Users\MLTZ\AppData\Local\Temp\MemoryRouge002-aa68efdc43664e9eaa8049edb75ff973\main.save
+[startup] load-failed ok（500ms）
+[startup] menu ok（102ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 2 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1063" name="测试04e_主档损坏备份有效_回退恢复_显示非阻塞提示_保留损坏主档_不覆盖备份" fullname="MemoryRouge.Tests.StartupFlowTests.测试04e_主档损坏备份有效_回退恢复_显示非阻塞提示_保留损坏主档_不覆盖备份" methodname="测试04e_主档损坏备份有效_回退恢复_显示非阻塞提示_保留损坏主档_不覆盖备份" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1275389400" result="Passed" start-time="2026-11-29 12:46:44Z" end-time="2026-11-29 12:46:56Z" duration="12.259415" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] 损坏主存档已保留供诊断：main.save.corrupt-20261129-204644
+[run] 读档已从备份恢复（主档损坏/缺失）——向玩家显示非阻塞提示
+[run] run-resume ok（种子 20260926｜血量 60｜已访问 0）
+[startup] load-save ok（1002ms）
+[PauseDiag] AttachPause | 热键装配完成（host 常驻+已启用）——ESC/☰ 双入口同径
+The character used for Ellipsis is not available in font asset [MapleMono-NF-CN-Bold SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] run 外出因应用关停中止（正常退出竞态）：存档服务已随应用关停失效，不可再发起存档操作（US4 场景 4）
+]]></output>
+            </test-case>
+            <test-case id="1064" name="测试04f_主档正常_无回退提示且不产生诊断副本" fullname="MemoryRouge.Tests.StartupFlowTests.测试04f_主档正常_无回退提示且不产生诊断副本" methodname="测试04f_主档正常_无回退提示且不产生诊断副本" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1310940421" result="Passed" start-time="2026-11-29 12:46:56Z" end-time="2026-11-29 12:47:08Z" duration="11.728809" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] run-resume ok（种子 20260926｜血量 60｜已访问 0）
+[startup] load-save ok（500ms）
+[PauseDiag] AttachPause | 热键装配完成（host 常驻+已启用）——ESC/☰ 双入口同径
+The character used for Ellipsis is not available in font asset [MapleMono-NF-CN-Bold SDF] or any potential fallbacks. Switching Text Overflow mode to Truncate.
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] run 外出因应用关停中止（正常退出竞态）：存档服务已随应用关停失效，不可再发起存档操作（US4 场景 4）
+]]></output>
+            </test-case>
+            <test-case id="1065" name="测试04g_主备均损坏_沿用读档失败提示且不产生回退提示" fullname="MemoryRouge.Tests.StartupFlowTests.测试04g_主备均损坏_沿用读档失败提示且不产生回退提示" methodname="测试04g_主备均损坏_沿用读档失败提示且不产生回退提示" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="1194024874" result="Passed" start-time="2026-11-29 12:47:08Z" end-time="2026-11-29 12:47:09Z" duration="1.145587" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[run] 存档损坏：存档槽位损坏（主备份均无法解析）：main（C:\Users\MLTZ\AppData\Local\Temp\MemoryRouge002-ebb2db99493b4498b68cc8c698c74948\main.save）——fail-closed，勿直接覆盖；先备份原文件再诊断（手改/迁移步可修复则另存修复）
+[startup] load-failed ok（500ms）
+[startup] menu ok（103ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 2 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+]]></output>
+            </test-case>
+            <test-case id="1066" name="测试05_设置往返_面板写入四组含界面音组_启动回放恒等" fullname="MemoryRouge.Tests.StartupFlowTests.测试05_设置往返_面板写入四组含界面音组_启动回放恒等" methodname="测试05_设置往返_面板写入四组含界面音组_启动回放恒等" classname="MemoryRouge.Tests.StartupFlowTests" runstate="Runnable" seed="392820537" result="Passed" start-time="2026-11-29 12:47:09Z" end-time="2026-11-29 12:47:09Z" duration="0.455205" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+[startup] boot-ready
+[startup] splash ok（100ms）
+[startup] menu ok（204ms）
+[WFUnity.Framework] UI safety net: 1 open panel session(s) force-closed on shutdown
+[WFUnity.Framework] 音频模块关停时存在 1 个在播发声未被调用方停止（播放令牌未 Dispose？）——已兜底停止并归还句柄。
+[startup] 主菜单会话未交卷即关闭（Dismissed），重新打开菜单
+Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

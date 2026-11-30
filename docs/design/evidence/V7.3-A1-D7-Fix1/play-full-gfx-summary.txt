@@ -1,0 +1,13 @@
+V7.3 A1-D7-Fix1 PlayMode full (graphics)
+platform=PlayMode
+filter=<none>
+testcasecount=1661
+passed=1660
+failed=0
+inconclusive=0
+skipped=1 (Explicit: V73D8MapOpportunityTests.D8_第一章1000种子全合法路径机会统计)
+result=Passed
+duration_seconds=666.85
+source=/g/project/a1-audit-work/out/fix1-play-full-gfx.xml
+sha256=307FE84383BCBA319C019D2F849E2BD2E2A54F8E47656D6E15E96FEDC8B5C755
+bytes=6850625

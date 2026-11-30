@@ -1,0 +1,7 @@
+D6 final head: 37c8aeb3a006deda44d16e209d1a76029303bd2c
+D6 final tree: d8d80927b8d40448c6f8e0582c12716ae4624c79
+D5-Fix: 49c715621e2e1bc6d1e34dc178e018f268a9c83a
+D5-Fix tree: a2c7ae667180ebfc1ef8923db5a7b7a18127931b
+bundle: G:\project\memoryrouge-backups\memoryrouge-feat-v73-d6-37c8aeb.bundle
+bundle sha256: e675e506d0074567786216af0b2e43ec907d58edacb705678f8239192d3d09ec
+bundle verify: complete history / is okay

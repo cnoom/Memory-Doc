@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.4761957">
+  <test-suite type="TestSuite" id="2858" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1655" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.476196" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2847" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1655" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.453672" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34960" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2848" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1655" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.440701" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2849" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1655" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.431485" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2854" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1203" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.417480" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2589" name="V73D8MapOpportunityTests" fullname="MemoryRouge.Tests.Battle.V73D8MapOpportunityTests" classname="MemoryRouge.Tests.Battle.V73D8MapOpportunityTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.400949" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2592" name="D8_第一章1000种子全合法路径机会统计" fullname="MemoryRouge.Tests.Battle.V73D8MapOpportunityTests.D8_第一章1000种子全合法路径机会统计" methodname="D8_第一章1000种子全合法路径机会统计" classname="MemoryRouge.Tests.Battle.V73D8MapOpportunityTests" runstate="Explicit" seed="1537799849" result="Passed" start-time="2026-11-29 13:53:06Z" end-time="2026-11-29 13:54:36Z" duration="89.387777" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D8 1000 种子只读诊断；按需显式运行并产出报告" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[{
+  "chapter": 1,
+  "seedFirst": 1,
+  "seedCount": 1000,
+  "totalPaths": 2794500,
+  "zeroOpportunityPaths": 0,
+  "below8Paths": 340,
+  "raw": {"p10": 12, "p50": 15, "p90": 19, "min": 5, "max": 30, "ge8Ratio": 0.999878},
+  "seedEqualWeight": {"p10": 12, "p50": 15, "p90": 19, "ge8Ratio": 0.999848},
+  "perSeed": {"p50Min": 11, "p50Median": 15, "p50Max": 21, "pathMin": 5, "pathMax": 30},
+  "channels": {"battleReward": 29557875, "fullLibraryExchangeOffers": 29557875, "shopPurchase": 11876802, "eventCardGain": 2340644, "campfire": 5550265, "shopVisits": 4205602, "availableCardSlots": 12616806, "affordableCardSlots": 11876802},
+  "worst": {"seed": 938, "path": "0-3-8-11-15-18-22-27-30-33-37-42-45-49-53-58-61", "count": 5, "nodeTypes": "None-Campfire-Campfire-Shop-Campfire-Event-Battle-Campfire-Campfire-Event-Event-Campfire-Battle-Campfire-Campfire-Event-Boss", "breakdown": {"battleReward": 3, "shopPurchase": 1, "eventCardGain": 1, "campfire": 8, "shopVisits": 1, "availableCardSlots": 3, "affordableCardSlots": 1}},
+  "basis": "no-purchase/no-pick static map baseline; Library=12/12; start gold=50; chapter 1 only"
+}
+
+Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

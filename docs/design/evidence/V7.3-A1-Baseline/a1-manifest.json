@@ -1,0 +1,33 @@
+﻿{
+    "stage":  "A1-Baseline",
+    "commit":  "e2dd2df6ab2d4c4076b1a33ee7ad063a677755ed",
+    "tree":  "abc65fab84124e73754b86514973113e6c99583e",
+    "branch":  "feat/v73-d1-preparation-registry",
+    "unity":  "6000.3.27f1 (672d562a42a7)",
+    "wfunity":  {
+                    "com.cnoom.wfunity.diagnostics":  "https://github.com/cnoom/WFUnity.git?path=/Packages/com.cnoom.wfunity.diagnostics#d61d9158a80a1c47c4453a12735fba4995c05e4a",
+                    "com.cnoom.wfunity.framework":  "https://github.com/cnoom/WFUnity.git?path=/Packages/com.cnoom.wfunity.framework#d61d9158a80a1c47c4453a12735fba4995c05e4a",
+                    "com.cnoom.wfunity.tools":  "https://github.com/cnoom/WFUnity.git?path=/Packages/com.cnoom.wfunity.tools#c902f3e8ced8cf27a0bd35426050d3118be1b64b"
+                },
+    "versions":  {
+                     "schema":  3,
+                     "cardPool":  2,
+                     "relicPool":  1,
+                     "rewardPolicy":  1
+                 },
+    "rewardPolicyIdentity":  "chapter-pools-39/39/18;rarity-34/5/0+11/26/2+0/8/10;card-price-45/60/75;relic-price-95/130/180;three-choice-1of3",
+    "hashes":  {
+                   "cardTable":  "C0D7ED355F9D0B33ADF8FFDC1C7CE1C3BCBD2749E6D01BA5C6BB951DD78883DA",
+                   "curseTable":  "F7EE5246CAB61F649D6F94570807EF345A4B9E5725294B1D67DE70D3416DA7B3",
+                   "upgradeMatrix":  "148BEEAE2D7AB33E226B764B8D8E544147526782D9932744E7C9ECF58C15FB74",
+                   "enemyConfig":  "BDA521AC699C863D168B064344164A4E53EED7D2B8967958D718A0B4B0E213C4",
+                   "relicDefinitions":  "CA8B9C5DBE4C210E86FF46972307768E279B5B2D031AB98E1265A4DA1E0858B9",
+                   "relicCatalog":  "8ECDA65A98BDBE4830DF933EE9C1D577D8697299E14DE98CFDCC2829932B82FC",
+                   "mapConfig":  "3B35054419985C7E350EE53C28D1E3FA41CA738072BB944499E56F9990DE86EA",
+                   "mapGenerator":  "10640241678AFFB2E3B2D17BA1CEAB21FB74289D61BF198B505B1B839BD97EF8",
+                   "rewardOfferings":  "9F3A1F81714D19FDB462CC1E0DDB78998BC524B693AF4FF3D2F1663A041D90F3",
+                   "shopShelf":  "9FAD9EEBC95EC5CC435791B898F91CF5180F4F4E599335F96B9FA4D572A1CF9F"
+               },
+    "configFingerprint":  "4720C42E66273164F437C50E8009317BC59C04EC298747C0878A848FC6767DE0",
+    "generatedAtUtc":  "2026-11-29T14:12:41Z"
+}

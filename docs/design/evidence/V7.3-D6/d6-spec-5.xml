@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="19" result="Passed" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.2035532">
+  <test-suite type="TestSuite" id="2809" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1612" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.203553" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2798" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1612" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.183662" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29308" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2799" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1612" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.173380" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2800" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1612" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.165955" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2805" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1161" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.154642" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2531" name="V73D6RelicEventContractTests" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.142386" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2532" name="D6_01_九相位顺序不变" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_01_九相位顺序不变" methodname="D6_01_九相位顺序不变" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1687002615" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.082677" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2533" name="D6_02_PlayerTurnStart重置玩家回合限次_BattleStart重置全场限次" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_02_PlayerTurnStart重置玩家回合限次_BattleStart重置全场限次" methodname="D6_02_PlayerTurnStart重置玩家回合限次_BattleStart重置全场限次" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1475173464" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.010387" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2534" name="D6_03_RoundWindow跨敌人回合保留" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_03_RoundWindow跨敌人回合保留" methodname="D6_03_RoundWindow跨敌人回合保留" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1324409798" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000538" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2535" name="D6_04_延迟奖励保留原始窗口身份" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_04_延迟奖励保留原始窗口身份" methodname="D6_04_延迟奖励保留原始窗口身份" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1866564319" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.002495" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2536" name="D6_05_死亡短路不补发PairCompleted与后续奖励" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_05_死亡短路不补发PairCompleted与后续奖励" methodname="D6_05_死亡短路不补发PairCompleted与后续奖励" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="474326606" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.002339" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2537" name="D6_06_PairMatched与PairCompleted明确区分" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_06_PairMatched与PairCompleted明确区分" methodname="D6_06_PairMatched与PairCompleted明确区分" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1458622102" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.003192" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2538" name="D6_07_同PairId的PairCompleted与ConsumePairResolved各一次" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_07_同PairId的PairCompleted与ConsumePairResolved各一次" methodname="D6_07_同PairId的PairCompleted与ConsumePairResolved各一次" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="2023294567" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.001124" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2539" name="D6_08_11步顺序_R13在R26前_PairCompleted先于遗物结算" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_08_11步顺序_R13在R26前_PairCompleted先于遗物结算" methodname="D6_08_11步顺序_R13在R26前_PairCompleted先于遗物结算" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="837950641" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.001300" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2540" name="D6_08b_行动条满等待当前配对结算链完成" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_08b_行动条满等待当前配对结算链完成" methodname="D6_08b_行动条满等待当前配对结算链完成" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="2113063809" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000555" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2541" name="D6_09_DamageResolved覆盖直接卡牌附伤遗物附伤与状态伤害" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_09_DamageResolved覆盖直接卡牌附伤遗物附伤与状态伤害" methodname="D6_09_DamageResolved覆盖直接卡牌附伤遗物附伤与状态伤害" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1512916788" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.005821" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2542" name="D6_10_StatusApplied载荷完整且不伪造伤害事件" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_10_StatusApplied载荷完整且不伪造伤害事件" methodname="D6_10_StatusApplied载荷完整且不伪造伤害事件" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1687004410" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.002780" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2543" name="D6_11_遗物附伤不触发锯刃戒与直接命中" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_11_遗物附伤不触发锯刃戒与直接命中" methodname="D6_11_遗物附伤不触发锯刃戒与直接命中" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="726202535" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000645" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2544" name="D6_12_吸血鬼之牙按PairCompleted每3次回血" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_12_吸血鬼之牙按PairCompleted每3次回血" methodname="D6_12_吸血鬼之牙按PairCompleted每3次回血" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="614962523" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000530" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2545" name="D6_13_锯刃戒按直接攻击段计数_完全格挡仍计数" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_13_锯刃戒按直接攻击段计数_完全格挡仍计数" methodname="D6_13_锯刃戒按直接攻击段计数_完全格挡仍计数" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="890557722" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.001904" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2546" name="D6_14_血潮棱镜按BleedPackageSettled每3包触发一次" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_14_血潮棱镜按BleedPackageSettled每3包触发一次" methodname="D6_14_血潮棱镜按BleedPackageSettled每3包触发一次" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="1999667648" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.003360" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2547" name="D6_15_旧页徽章仅真实有效回访触发" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_15_旧页徽章仅真实有效回访触发" methodname="D6_15_旧页徽章仅真实有效回访触发" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="232764126" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.003993" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2548" name="D6_16_旧页徽章重铺洗回不重复触发" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_16_旧页徽章重铺洗回不重复触发" methodname="D6_16_旧页徽章重铺洗回不重复触发" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="952967775" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000750" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2549" name="D6_17_新战斗重置BattleId计数与旧页徽章资格" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_17_新战斗重置BattleId计数与旧页徽章资格" methodname="D6_17_新战斗重置BattleId计数与旧页徽章资格" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="30348852" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.000988" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2550" name="D6_18_当前33件遗物身份无遗漏_历史冻结ID不复用" fullname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests.D6_18_当前33件遗物身份无遗漏_历史冻结ID不复用" methodname="D6_18_当前33件遗物身份无遗漏_历史冻结ID不复用" classname="MemoryRouge.Tests.Battle.V73D6RelicEventContractTests" runstate="Runnable" seed="755245079" result="Passed" start-time="2026-11-29 08:24:48Z" end-time="2026-11-29 08:24:48Z" duration="0.005011" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

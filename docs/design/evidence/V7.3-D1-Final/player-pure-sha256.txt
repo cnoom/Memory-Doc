@@ -1,0 +1,3 @@
+3958927fafb8f5129717448aa0338c6c536386a7ddd6707bc6df8ff1a9240f53 *Builds/PlayerPure/MemoryRouge_Data/Managed/MemoryRouge.Game.dll
+ac3afc8396cca4d4ed3d871fae4b16f5e976c2d7dd133f695c13cbf267cf6f20 *Builds/PlayerPure/MemoryRouge_Data/Managed/MemoryRouge.Game.Battle.dll
+f083b0e879a9298cdcf9933a8f3b4f2b013e13f7d3e51221fc0d756b79e28807 *Builds/PlayerPure/MemoryRouge.exe

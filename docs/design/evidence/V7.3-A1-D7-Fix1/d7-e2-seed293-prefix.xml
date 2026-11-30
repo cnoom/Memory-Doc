@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.3199418">
+  <test-suite type="TestSuite" id="2866" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1660" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.319942" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="2854" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1660" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.293214" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="9344" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="2855" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1660" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.276278" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="2856" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1660" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.262079" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="2859" name="D7" fullname="MemoryRouge.Tests.D7" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.246082" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1123" name="D7E2Tests" fullname="MemoryRouge.Tests.D7.D7E2Tests" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.244650" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1124" name="D7_Diag_FixedSequence" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_Diag_FixedSequence" methodname="D7_Diag_FixedSequence" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="1459260493" result="Passed" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.110502" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 diagnostic: fixed flip sequence vs Player" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[fixed pairs=1 flips= php=60 pblock=0 ehp=38 over=False kinds=Step4MatchJudge:candidates=0,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,PairMatched:格挡+格挡,DamageResolved:Player DirectAttack direct=True pre=8 block=8 hp=0,Step4MatchJudge:candidates=0
+]]></output>
+              </test-case>
+              <test-case id="1125" name="D7_Diag_GreedyBoss" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_Diag_GreedyBoss" methodname="D7_Diag_GreedyBoss" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="986003077" result="Passed" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.012565" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 diagnostic: greedy policy baseline" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[greedy victory=True hp=60 flips=46 turns=6
+]]></output>
+              </test-case>
+              <test-case id="1126" name="D7_E2_A1_真实战斗模拟" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_E2_A1_真实战斗模拟" methodname="D7_E2_A1_真实战斗模拟" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="1234896537" result="Failed" start-time="2026-11-30 01:19:29Z" end-time="2026-11-30 01:19:29Z" duration="0.106686" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 E2 real-battle headless experiment" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  seed 293 memory 50: InvalidOperationException:E2 battle context seed=293 memory=50 chapter=2 node=26:Battle enemy=乱序墨灵 battleSeed=296 hp=28/60 block=32 enemyHp=0 flips=18 library=[破绽打击,破绽打击,破绽打击,破绽打击,格挡,格挡,格挡,格挡,破绽打击,破绽打击,孤注,夹页] relics=[V2SlowMark,V2ChaosCore] prepared=[] events=[Step10RecycleCheck:draw=8 discard=6 | SwapCards:被动局部三牌循环 | EnemyPassiveTriggered:乱序之手 | Step1Flip:#20:破绽打击@(1,3)/FaceDown | CardFlipped:#20:破绽打击@(1,3)/FaceUp | StatusTriggered:Scholar 融会贯通 破绽打击 +1 | Step2Entries:破绽打击 entries=1 | Step3Ability:破绽打击 type=Attack | Step4MatchJudge:candidates=0 | Step7GaugePlus: | GaugeChanged:7→8 | Step8StatusHook:flip | Step9RefillCheck:flip: 无牌离场，跳过 | Step10RecycleCheck:draw=8 discard=6 | RevisitResolved:revisit #1:破绽打击 flipback=1 | Step1Flip:#1:破绽打击@(3,1)/FaceDown | CardFlipped:#1:破绽打击@(3,1)/FaceUp | StatusTriggered:Scholar 融会贯通 破绽打击 +2 | Step2Entries:破绽打击 entries=1 | Step3Ability:破绽打击 type=Attack | Step4MatchJudge:candidates=1 | PairMatched:破绽打击+破绽打击 | MemoryRecorded:破绽打击(PairBaseEffect) | DamageModified:Enemy 11→16(×3/2) | DamageResolved:Enemy DirectAttack direct=True pre=16 block=0 hp=16 | StatusApplied:Enemy Vulnerable +2 → 6 | DamageModified:Enemy 7→10(×3/2) | DamageResolved:Enemy DirectAttack direct=True pre=10 block=0 hp=9 | TurnPhaseChanged:BattleEnded | BattleEnded:胜利] | inner=System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNext () [0x0004a] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at MemoryRouge.Battle.BattleSession.V5RunPreparedAttackExtras (MemoryRouge.Battle.CardInstance card, System.Int32 maxPriority) [0x00075] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.PreparedQueue.cs:534 
+  at MemoryRouge.Battle.BattleSession.V5PostCard (MemoryRouge.Battle.CardInstance card) [0x0051c] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V5Cards.cs:242 
+  at MemoryRouge.Battle.BattleSession.V2RewardPostCard (MemoryRouge.Battle.CardInstance card) [0x0000d] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.RewardV2.cs:100 
+  at MemoryRouge.Battle.BattleSession+<PairSettleSteps>d__354.MoveNext () [0x0014f] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:612 
+  at MemoryRouge.Battle.BattleSession+<FlipChainSteps>d__353.MoveNext () [0x00358] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:534 
+  at MemoryRouge.Battle.BattleSession.DriveChainSteps (System.Collections.Generic.IEnumerator`1[T] steps) [0x00087] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:140 
+  at MemoryRouge.Battle.BattleSession.DriveChain (System.Collections.Generic.IEnumerable`1[T] steps) [0x00007] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:134 
+  at MemoryRouge.Battle.BattleSession.FlipCard (MemoryRouge.Battle.GridPos position) [0x00078] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:395 
+  at MemoryRouge.Tests.D7.D7E2Runner.RunBattleNode (MemoryRouge.Run.RunSession run, MemoryRouge.Run.MapNode node, System.Collections.Generic.IReadOnlyDictionary`2[TKey,TValue] tags, MemoryRouge.Tests.D7.D7E1Runner+Result result, System.Int32 seed, System.Int32 memory) [0x0016e] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:185  |   at MemoryRouge.Tests.D7.D7E2Runner.RunBattleNode (MemoryRouge.Run.RunSession run, MemoryRouge.Run.MapNode node, System.Collections.Generic.IReadOnlyDictionary`2[TKey,TValue] tags, MemoryRouge.Tests.D7.D7E1Runner+Result result, System.Int32 seed, System.Int32 memory) [0x001bc] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:192 
+  at MemoryRouge.Tests.D7.D7E2Runner.RunOne (System.Int32 seed, System.Int32 memory) [0x0016b] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:59 
+  Expected: <empty>
+  But was:  "InvalidOperationException:E2 battle context seed=293 memory=50 chapter=2 node=26:Battle enemy=乱序墨灵 battleSeed=296 hp=28/60 block=32 enemyHp=0 flips=18 library=[破绽打击,破绽打击,破绽打击,破绽打击,格挡,格挡,格挡,格挡,破绽打击,破绽打击,孤注,夹页] relics=[V2SlowMark,V2ChaosCore] prepared=[] events=[Step10RecycleCheck:draw=8 discard=6 | SwapCards:被动局部三牌循环 | EnemyPassiveTriggered:乱序之手 | Step1Flip:#20:破绽打击@(1,3)/FaceDown | CardFlipped:#20:破绽打击@(1,3)/FaceUp | StatusTriggered:Scholar 融会贯通 破绽打击 +1 | Step2Entries:破绽打击 entries=1 | Step3Ability:破绽打击 type=Attack | Step4MatchJudge:candidates=0 | Step7GaugePlus: | GaugeChanged:7→8 | Step8StatusHook:flip | Step9RefillCheck:flip: 无牌离场，跳过 | Step10RecycleCheck:draw=8 discard=6 | RevisitResolved:revisit #1:破绽打击 flipback=1 | Step1Flip:#1:破绽打击@(3,1)/FaceDown | CardFlipped:#1:破绽打击@(3,1)/FaceUp | StatusTriggered:Scholar 融会贯通 破绽打击 +2 | Step2Entries:破绽打击 entries=1 | Step3Ability:破绽打击 type=Attack | Step4MatchJudge:candidates=1 | PairMatched:破绽打击+破绽打击 | MemoryRecorded:破绽打击(PairBaseEffect) | DamageModified:Enemy 11→16(×3/2) | DamageResolved:Enemy DirectAttack direct=True pre=16 block=0 hp=16 | StatusApplied:Enemy Vulnerable +2 → 6 | DamageModified:Enemy 7→10(×3/2) | DamageResolved:Enemy DirectAttack direct=True pre=10 block=0 hp=9 | TurnPhaseChanged:BattleEnded | BattleEnded:胜利] | inner=System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNext () [0x0004a] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at MemoryRouge.Battle.BattleSession.V5RunPreparedAttackExtras (MemoryRouge.Battle.CardInstance card, System.Int32 maxPriority) [0x00075] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.PreparedQueue.cs:534 
+  at MemoryRouge.Battle.BattleSession.V5PostCard (MemoryRouge.Battle.CardInstance card) [0x0051c] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V5Cards.cs:242 
+  at MemoryRouge.Battle.BattleSession.V2RewardPostCard (MemoryRouge.Battle.CardInstance card) [0x0000d] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.RewardV2.cs:100 
+  at MemoryRouge.Battle.BattleSession+<PairSettleSteps>d__354.MoveNext () [0x0014f] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:612 
+  at MemoryRouge.Battle.BattleSession+<FlipChainSteps>d__353.MoveNext () [0x00358] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:534 
+  at MemoryRouge.Battle.BattleSession.DriveChainSteps (System.Collections.Generic.IEnumerator`1[T] steps) [0x00087] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:140 
+  at MemoryRouge.Battle.BattleSession.DriveChain (System.Collections.Generic.IEnumerable`1[T] steps) [0x00007] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:134 
+  at MemoryRouge.Battle.BattleSession.FlipCard (MemoryRouge.Battle.GridPos position) [0x00078] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:395 
+  at MemoryRouge.Tests.D7.D7E2Runner.RunBattleNode (MemoryRouge.Run.RunSession run, MemoryRouge.Run.MapNode node, System.Collections.Generic.IReadOnlyDictionary`2[TKey,TValue] tags, MemoryRouge.Tests.D7.D7E1Runner+Result result, System.Int32 seed, System.Int32 memory) [0x0016e] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:185  |   at MemoryRouge.Tests.D7.D7E2Runner.RunBattleNode (MemoryRouge.Run.RunSession run, MemoryRouge.Run.MapNode node, System.Collections.Generic.IReadOnlyDictionary`2[TKey,TValue] tags, MemoryRouge.Tests.D7.D7E1Runner+Result result, System.Int32 seed, System.Int32 memory) [0x001bc] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:192 
+  at MemoryRouge.Tests.D7.D7E2Runner.RunOne (System.Int32 seed, System.Int32 memory) [0x0016b] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:59 "
+]]></message>
+                  <stack-trace><![CDATA[at MemoryRouge.Tests.D7.D7E2Tests.D7_E2_A1_真实战斗模拟 () [0x0019e] in G:\project\memoryrouge-a1verify\Assets\GameTests\D7\D7E2Runner.cs:327
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
