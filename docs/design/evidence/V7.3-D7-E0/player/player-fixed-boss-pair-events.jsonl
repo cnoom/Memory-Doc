@@ -1,0 +1,213 @@
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":0,"tseq":1,"seq":-1,"kind":"TelemetryReady","payload":"probe=pair-events/3"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":2,"seq":-1,"kind":"TelemetryAttached","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":3,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":4,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":5,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":6,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":7,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":8,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":9,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":10,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":11,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":12,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":13,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":14,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":15,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":16,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":17,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":18,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":19,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":20,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":21,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":22,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":23,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":24,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":25,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":26,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":27,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":28,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":29,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":30,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":31,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":32,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":33,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":34,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":35,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":36,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":37,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":38,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":39,"seq":5,"kind":"Step1Flip","payload":"#16:格挡@(0,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":40,"seq":9,"kind":"Step3Ability","payload":"格挡 type=Skill"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":41,"seq":10,"kind":"Step4MatchJudge","payload":"candidates=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":42,"seq":11,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":43,"seq":15,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":44,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":45,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":46,"seq":16,"kind":"Step1Flip","payload":"#8:打击@(0,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":47,"seq":20,"kind":"Step3Ability","payload":"打击 type=Attack"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":48,"seq":21,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":49,"seq":22,"kind":"Step6OverLimit","payload":"格挡#16 翻回（2>1）"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":50,"seq":23,"kind":"CardFlipBack","payload":"#16:格挡@(0,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":51,"seq":24,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":52,"seq":28,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":53,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":54,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":55,"seq":29,"kind":"Step1Flip","payload":"#23:读书笔记@(1,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":56,"seq":33,"kind":"Step3Ability","payload":"读书笔记 type=Skill"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":57,"seq":34,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":58,"seq":35,"kind":"Step6OverLimit","payload":"打击#8 翻回（2>1）"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":59,"seq":36,"kind":"CardFlipBack","payload":"#8:打击@(0,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":60,"seq":37,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":61,"seq":41,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":62,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":63,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":64,"seq":42,"kind":"Step1Flip","payload":"#22:笔记@(1,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":65,"seq":46,"kind":"Step3Ability","payload":"笔记 type=Attack"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":66,"seq":47,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":67,"seq":48,"kind":"ResonanceResolved","payload":"resonance:- (1,1)~(1,0)"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":68,"seq":49,"kind":"Step6OverLimit","payload":"读书笔记#23 翻回（2>1）"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":69,"seq":50,"kind":"CardFlipBack","payload":"#23:读书笔记@(1,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":70,"seq":51,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":71,"seq":55,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":72,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":73,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":74,"seq":56,"kind":"Step1Flip","payload":"#1:打击@(2,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":75,"seq":60,"kind":"Step3Ability","payload":"打击 type=Attack"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":76,"seq":61,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":77,"seq":62,"kind":"Step6OverLimit","payload":"笔记#22 翻回（2>1）"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":78,"seq":63,"kind":"CardFlipBack","payload":"#22:笔记@(1,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":79,"seq":64,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":80,"seq":68,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":81,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":82,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":83,"seq":71,"kind":"Step1Flip","payload":"#14:格挡@(2,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":84,"seq":75,"kind":"Step3Ability","payload":"格挡 type=Skill"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":85,"seq":76,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":86,"seq":77,"kind":"Step6OverLimit","payload":"打击#1 翻回（2>1）"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":87,"seq":78,"kind":"CardFlipBack","payload":"#1:打击@(2,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":88,"seq":79,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":89,"seq":83,"kind":"Step10RecycleCheck","payload":"draw=8 discard=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":90,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":91,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":92,"seq":84,"kind":"Step1Flip","payload":"#15:格挡@(3,0)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":93,"seq":88,"kind":"Step3Ability","payload":"格挡 type=Skill"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":94,"seq":89,"kind":"Step4MatchJudge","payload":"candidates=1"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":95,"seq":90,"kind":"PairMatched","payload":"格挡+格挡"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":96,"seq":97,"kind":"Step5CardLeft","payload":"14+15 离场"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":97,"seq":98,"kind":"PairCompleted","payload":"pair=90 #14+#15 same=True ordinal=1 consume=False returned=False"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":98,"seq":99,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":99,"seq":103,"kind":"Step10RecycleCheck","payload":"draw=8 discard=2"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":100,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":101,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":102,"seq":104,"kind":"Step1Flip","payload":"#12:格挡@(3,1)/FaceDown"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":103,"seq":108,"kind":"Step3Ability","payload":"格挡 type=Skill"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":104,"seq":109,"kind":"Step4MatchJudge","payload":"candidates=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":105,"seq":110,"kind":"Step7GaugePlus","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":106,"seq":114,"kind":"Step10RecycleCheck","payload":"draw=8 discard=2"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":107,"seq":123,"kind":"DamageResolved","payload":"Player DirectAttack direct=True pre=12 block=12 hp=0"}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":108,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":109,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":110,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":111,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":112,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":113,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":114,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":115,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":116,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":117,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":118,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":119,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":120,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":121,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":122,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":123,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":124,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":125,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":126,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":127,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":128,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":129,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":130,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":131,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":132,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":133,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":134,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":135,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":136,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":137,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":138,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":139,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":140,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":141,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":142,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":143,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":144,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":145,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":146,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":147,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":148,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":149,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":150,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":151,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":152,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":153,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":154,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":155,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":156,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":157,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":158,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":159,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":160,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":161,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":162,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":163,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":164,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":165,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":166,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":167,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":168,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":169,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":170,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":171,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":172,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":173,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":174,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":175,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":176,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":177,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":178,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":179,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":180,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":181,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":182,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":183,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":184,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":185,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":186,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":187,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":188,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":189,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":190,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":191,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":192,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":193,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":194,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":195,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":196,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":197,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":198,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":199,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":200,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":201,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":202,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":203,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":204,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":205,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":206,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":207,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":208,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":209,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":210,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":211,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":212,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}
+{"protocol_version":3,"session_id":"8df4e7b1feb1243-37708","battle_id":1,"tseq":213,"seq":-1,"kind":"TelemetryHeartbeat","payload":""}

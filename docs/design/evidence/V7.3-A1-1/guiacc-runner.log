@@ -1,0 +1,43 @@
+13:49:31  new game entered map=True
+13:49:31  map chapter=1 hp=60/60 gold=50 lib=12/12 choices=1:Battle:barbarian|2:Event:-|3:Shop:-|4:Battle:goblin|
+13:49:31  map: choose Node3 type=Shop enemy=-
+13:51:06  new game entered map=True
+13:51:06  map chapter=1 hp=60/60 gold=50 lib=12/12 choices=1:Battle:barbarian|2:Event:-|3:Battle:goblin|4:Battle:chaos-slime|
+13:51:06  map: choose Node1 type=Battle enemy=barbarian
+13:51:08  battle start tag=node0 php=60 ehp=45/45 seg=5
+13:51:11  preview_seen=0
+13:51:19   enemy action #1 php=51 pblock=0
+13:51:37   enemy action #2 php=51 pblock=0
+13:51:44   enemy action #3 php=42 pblock=0
+13:51:51   enemy action #4 php=33 pblock=0
+13:51:58   enemy action #5 php=33 pblock=0
+13:52:05   enemy action #6 php=23 pblock=0
+13:52:12   enemy action #7 php=13 pblock=0
+13:52:18   enemy action #8 php=3 pblock=0
+13:52:25  battle end stats={"flips": 46, "pairs": 1, "guard_pairs": 1, "strike_pairs": 0, "rebuilds": 0, "enemy_actions": 8, "start_hp": 60, "end_hp": 0, "ehp_start": "45/45", "preview_seen": 0, "dropped_clicks": 3}
+13:52:26  defeat popup -> 再来一局 (run 终结)
+13:52:30  map chapter=1 hp=60/60 gold=50 lib=12/12 choices=1:Battle:chaos-slime|2:Battle:barbarian|3:Event:-|4:Battle:corrupted-bud|
+13:52:30  map: choose Node1 type=Battle enemy=chaos-slime
+13:52:31  battle start tag=node1 php=60 ehp=35/35 seg=8
+13:52:34  preview_seen=0
+13:52:46   enemy action #1 php=60 pblock=0
+13:53:07 [A1-1-MOVE] face-down count=16
+13:53:08 [A1-1-MOVE] first flip=挪页
+13:53:09 [A1-1-MOVE] second flip=挪页
+13:53:09 [A1-1-MOVE] move_state=1 moved_ui=True buttons=['Pile0', 'SkipButton', 'Pile2', 'Menu', 'Rebuild', 'Pile3', 'Pile1']
+13:53:09 [A1-1-MOVE] move targets=14
+13:53:11 [A1-1-MOVE] clicked move target (0, 2)
+13:53:16 [A1-1-MOVE] after target buttons=['Pile0', 'SkipButton', 'Pile2', 'Menu', 'Rebuild', 'Pile3', 'Pile1'] move=1
+13:53:18 [A1-1-MOVE] clicked button SkipButton
+13:53:18 [A1-1-MOVE] RESULT {"first_flip": "挪页", "second_flip": "挪页", "move_state_seen": "0", "buttons_after_pair": ["Pile0", "Pile2", "Menu", "Rebuild", "Pile3", "Pile1"], "occupied_before": ["0,0", "0,1", "0,2", "0,3", "1,0", "1,1", "1,2", "1,3", "2,0", "2,1", "2,2", "2,3", "3,0", "3,1", "3,2", "3,3"], "occupied_after": ["0,2", "0,3", "1,0", "1,1", "1,2", "1,3", "2,0", "2,1", "2,2", "2,3", "3,0", "3,1", "3,2", "3,3"], "occupied_changed": true, "before": {"0,0": {"name": "挪页", "has": true, "x": 376.0, "y": 852.0}, "0,1": {"name": "挪页", "has": true, "x": 540.0, "y": 852.0}, "0,2": {"name": "", "has": true, "x": 704.0, "y": 852.0}, "0,3": {"name": "", "has": true, "x": 868.0, "y": 852.0}, "1,0": {"name": "", "has": true, "x": 376.0, "y": 640.0}, "1,1": {"name": "", "has": true, "x": 540.0, "y": 640.0}, "1,2": {"name": "", "has": true, "x": 704.0, "y": 640.0}, "1,3": {"name": "", "has": true, "x": 868.0, "y": 640.0}, "2,0": {"name": "", "has": true, "x": 376.0, "y": 428.0}, "2,1": {"name": "", "has": true, "x": 540.0, "y": 428.0}, "2,2": {"name": "", "has": true, "x": 704.0, "y": 428.0}, "2,3": {"name": "", "has": true, "x": 868.0, "y": 428.0}, "3,0": {"name": "", "has": true, "x": 376.0, "y": 216.0}, "3,1": {"name": "", "has": true, "x": 540.0, "y": 216.0}, "3,2": {"name": "", "has": true, "x": 704.0, "y": 216.0}, "3,3": {"name": "", "has": true, "x": 868.0, "y": 216.0}}, "after": {"0,0": {"name": "", "has": false, "x": 376.0, "y": 852.0}, "0,1": {"name": "", "has": false, "x": 540.0, "y": 852.0}, "0,2": {"name": "", "has": true, "x": 704.0, "y": 852.0}, "0,3": {"name": "", "has": true, "x": 868.0, "y": 852.0}, "1,0": {"name": "", "has": true, "x": 376.0, "y": 640.0}, "1,1": {"name": "", "has": true, "x": 540.0, "y": 640.0}, "1,2": {"name": "", "has": true, "x": 704.0, "y": 640.0}, "1,3": {"name": "", "has": true, "x": 868.0, "y": 640.0}, "2,0": {"name": "", "has": true, "x": 376.0, "y": 428.0}, "2,1": {"name": "", "has": true, "x": 540.0, "y": 428.0}, "2,2": {"name": "", "has": true, "x": 704.0, "y": 428.0}, "2,3": {"name": "", "has": true, "x": 868.0, "y": 428.0}, "3,0": {"name": "", "has": true, "x": 376.0, "y": 216.0}, "3,1": {"name": "", "has": true, "x": 540.0, "y": 216.0}, "3,2": {"name": "", "has": true, "x": 704.0, "y": 216.0}, "3,3": {"name": "", "has": true, "x": 868.0, "y": 216.0}}}
+13:54:41 [A1-1-MOVE2] paired=/挪页
+13:54:49 [A1-1-MOVE2] move=0 buttons=['Pile0', 'Pile3', 'Rebuild', 'Pile1', 'Pile2', 'Menu']
+13:54:50 [A1-1-MOVE2] NO_MOVE_STATE
+13:55:32 [A1-1-MOVE3] FIRST_FLIP_FAIL
+13:56:23 [A1-1-MOVE3] flips=挪页/挪页 cells=(0, 0)/(0, 1)
+13:56:23 [A1-1-MOVE3] move=1 got=True buttons=['Rebuild', 'Pile1', 'Pile2', 'Menu', 'SkipButton', 'Pile3', 'Pile0']
+13:56:23 [A1-1-MOVE3] sources=14
+13:56:24 [A1-1-MOVE3] source=(0, 2) move=1 buttons=['Rebuild', 'Pile1', 'Pile2', 'Menu', 'SkipButton', 'Pile3', 'Pile0']
+13:56:26 [A1-1-MOVE3] dest=(0, 1) move=1 changed=False buttons=['Rebuild', 'Pile1', 'Pile2', 'Menu', 'SkipButton', 'Pile3', 'Pile0']
+13:56:28 [A1-1-MOVE3] dest=(0, 3) move=0 changed=True buttons=['Rebuild', 'Pile1', 'Pile2', 'Menu', 'Pile3', 'Pile0']
+13:56:28 [A1-1-MOVE3] RESULT {"flips": ["挪页", "挪页"], "cells": [[0, 0], [0, 1]], "source": [0, 2], "dest_tried": [[0, 1], [0, 3], [1, 2]], "moved_to": [0, 3], "before": {"0,0": true, "0,1": true, "0,2": true, "0,3": true, "1,0": true, "1,1": true, "1,2": true, "1,3": true, "2,0": true, "2,1": true, "2,2": true, "2,3": true, "3,0": true, "3,1": true, "3,2": true, "3,3": true}, "after": {"0,0": false, "0,1": false, "0,2": true, "0,3": true, "1,0": true, "1,1": true, "1,2": true, "1,3": true, "2,0": true, "2,1": true, "2,2": true, "2,3": true, "3,0": true, "3,1": true, "3,2": true, "3,3": true}, "changed": true, "final_move": "0", "final_buttons": ["Rebuild", "Pile1", "Pile2", "Menu", "Pile3", "Pile0"]}

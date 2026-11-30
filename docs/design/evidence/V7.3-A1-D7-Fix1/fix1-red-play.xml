@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.1852919">
+  <test-suite type="TestSuite" id="2860" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1656" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.185292" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="2849" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1656" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.163950" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34708" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="2850" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1656" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.152470" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="2851" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1656" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.144433" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="2856" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1204" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.132094" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="2486" name="V73A1D7Fix1PreparedMutationTests" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" testcasecount="1" result="Failed" site="Child" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.117293" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="2487" name="追加段致死_终局清理不中断准备枚举" fullname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段致死_终局清理不中断准备枚举" methodname="追加段致死_终局清理不中断准备枚举" classname="MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests" runstate="Runnable" seed="1506244914" result="Failed" start-time="2026-11-30 00:54:42Z" end-time="2026-11-30 00:54:42Z" duration="0.105203" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  追加段击杀敌人后 PreparedClear 会清空 _pairPrepared，枚举不得因此失效
+  Expected: No Exception to be thrown
+  But was:  <System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNext () [0x0004a] in <16ec009baa7541e7b79bc4548f1d744c>:0 
+  at MemoryRouge.Battle.BattleSession.V5RunPreparedAttackExtras (MemoryRouge.Battle.CardInstance card, System.Int32 maxPriority) [0x00075] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.PreparedQueue.cs:534 
+  at MemoryRouge.Battle.BattleSession.V2RewardPostCard (MemoryRouge.Battle.CardInstance card) [0x00044] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.RewardV2.cs:105 
+  at MemoryRouge.Battle.BattleSession+<PairSettleSteps>d__354.MoveNext () [0x0014f] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:612 
+  at MemoryRouge.Battle.BattleSession+<FlipChainSteps>d__353.MoveNext () [0x00358] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:534 
+  at MemoryRouge.Battle.BattleSession.DriveChainSteps (System.Collections.Generic.IEnumerator`1[T] steps) [0x00087] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:140 
+  at MemoryRouge.Battle.BattleSession.DriveChain (System.Collections.Generic.IEnumerable`1[T] steps) [0x00007] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.V6Cards.cs:134 
+  at MemoryRouge.Battle.BattleSession.FlipCard (MemoryRouge.Battle.GridPos position) [0x00078] in G:\project\memoryrouge-a1verify\Assets\Game\Battle\Core\BattleSession.cs:395 
+  at MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.FlipAttackPair (MemoryRouge.Battle.BattleSession s) [0x0000d] in G:\project\memoryrouge-a1verify\Assets\GameTests\Battle\V73A1D7Fix1PreparedMutationTests.cs:45 
+  at MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests+<>c__DisplayClass6_0.<追加段致死_终局清理不中断准备枚举>b__0 () [0x00000] in G:\project\memoryrouge-a1verify\Assets\GameTests\Battle\V73A1D7Fix1PreparedMutationTests.cs:56 
+  at NUnit.Framework.Constraints.ThrowsConstraint+VoidInvocationDescriptor.Invoke () [0x00000] in <f577cd9686154d6ab10efd7e65e64366>:0 
+  at NUnit.Framework.Constraints.ThrowsConstraint+ExceptionInterceptor.Intercept (System.Object invocation) [0x00041] in <f577cd9686154d6ab10efd7e65e64366>:0 >
+]]></message>
+                  <stack-trace><![CDATA[at MemoryRouge.Tests.Battle.V73A1D7Fix1PreparedMutationTests.追加段致死_终局清理不中断准备枚举 () [0x00036] in G:\project\memoryrouge-a1verify\Assets\GameTests\Battle\V73A1D7Fix1PreparedMutationTests.cs:56
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,13 @@
+# D5 commit
+
+8ec4687 feat(v73-d5): unify consume-pair facts and add K.5 tests
+ Assets/Game/Battle/Core/BattleSession.RelicV2.cs   |  13 +
+ Assets/Game/Battle/Core/BattleSession.cs           |  12 +
+ Assets/Game/Battle/Events/BattleEvent.cs           |   5 +
+ .../Battle/V73D5ConsumePairResolvedTests.cs        | 358 +++++++++++++++++++++
+ .../Battle/V73D5ConsumePairResolvedTests.cs.meta   |   2 +
+ 5 files changed, 390 insertions(+)
+
+D5_BASE=90b599864760a1aa6404ae44436814788633ad79
+HEAD=8ec4687ba09a81db2440a032431e6448ca6d9165
+TREE=f676d17dff32152bc62af0b18a39a54ec6c14f93
