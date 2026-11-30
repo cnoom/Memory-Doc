@@ -1,0 +1,713 @@
+{
+  "production": {
+    "commit": "5aa3c7f6ac0e3a763a236fcabd0063ad5ff1869f",
+    "tree": "23487c3e9cc58ca4d000c257e5d6f90c68c25115",
+    "parent": "e2dd2df6ab2d4c4076b1a33ee7ad063a677755ed",
+    "tag": "milestone/v73-a1-d7-fix1",
+    "tagObject": "dfa16fa28f1977bfca2e33b98387542693724f97",
+    "bundle": "G:\\project\\memoryrouge-backups\\memoryrouge-v73-a1-d7-fix1-5aa3c7f.bundle",
+    "bundleSha256": "A22E6FD1F0B7B146BE8CEF2531F37221D5AD6412010B8418E3452B94BB8AF168"
+  },
+  "regression": {
+    "seed293Pre": "InvalidOperationException Collection was modified at PreparedQueue.cs:534",
+    "seed293Post": "no error; chapter 3; 24/25 battle wins",
+    "targeted": "78/78",
+    "editMode": "73/73",
+    "playModeGraphics": "1660 passed / 0 failed / 1 explicit skipped / 1661"
+  },
+  "e2": {
+    "A1-m0": {
+      "arm": "A1",
+      "memory": 0,
+      "file": "d7-e2-a1-m0-fix1-200.jsonl",
+      "sha256": "4B70EFDC92DDC93B21A1F9C73B3F2D504226706C0C1BC2B245E0DE34932ECBAC",
+      "n": 200,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.018846005918320894
+      },
+      "battles": 1080,
+      "battleWins": 880,
+      "defeats": 200,
+      "flips": 30060,
+      "pairAttempts": 25338,
+      "pairHits": 4427,
+      "pairMisses": 20911,
+      "knownPairFlips": 1,
+      "unknownFlips": 30059,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 195,
+        "2": 5,
+        "3": 0
+      },
+      "formed": {
+        "formedChapter1": 2,
+        "formedChapter2": 0,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    },
+    "A1-m50": {
+      "arm": "A1",
+      "memory": 50,
+      "file": "d7-e2-a1-m50-fix1-400.jsonl",
+      "sha256": "F325259C5D058674F0754BF2DD6509A63E85CFFB2843EDA5DEBBAB31EE9B6CB7",
+      "n": 400,
+      "wins": 2,
+      "winRate": {
+        "rate": 0.005,
+        "lo": 0.0013722242215711469,
+        "hi": 0.018045289972112716
+      },
+      "battles": 4572,
+      "battleWins": 4174,
+      "defeats": 398,
+      "flips": 79873,
+      "pairAttempts": 61928,
+      "pairHits": 18363,
+      "pairMisses": 43565,
+      "knownPairFlips": 15210,
+      "unknownFlips": 64663,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 259,
+        "2": 109,
+        "3": 32
+      },
+      "formed": {
+        "formedChapter1": 69,
+        "formedChapter2": 10,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    },
+    "A1-m100": {
+      "arm": "A1",
+      "memory": 100,
+      "file": "d7-e2-a1-m100-fix1-200.jsonl",
+      "sha256": "85A407969C8D7E0C6FA0C4803BAC6EB5D04234C9F7CEFB221009F17A0B0BA88E",
+      "n": 200,
+      "wins": 1,
+      "winRate": {
+        "rate": 0.005,
+        "lo": 0.0008831459893662054,
+        "hi": 0.02777439986977148
+      },
+      "battles": 2235,
+      "battleWins": 2036,
+      "defeats": 199,
+      "flips": 35090,
+      "pairAttempts": 26298,
+      "pairHits": 9054,
+      "pairMisses": 17244,
+      "knownPairFlips": 11824,
+      "unknownFlips": 23267,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 123,
+        "2": 57,
+        "3": 20
+      },
+      "formed": {
+        "formedChapter1": 39,
+        "formedChapter2": 8,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    },
+    "A0-m0": {
+      "arm": "A0",
+      "memory": 0,
+      "file": "d7-e2-a0-m0-fix0-200.jsonl",
+      "sha256": "B2D68BBC10CD8C239543F63F81CD688C90E736A7BA133B4FB34B6023A7BC818C",
+      "n": 200,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.018846005918320894
+      },
+      "battles": 1038,
+      "battleWins": 838,
+      "defeats": 200,
+      "flips": 29510,
+      "pairAttempts": 24951,
+      "pairHits": 4267,
+      "pairMisses": 20684,
+      "knownPairFlips": 0,
+      "unknownFlips": 29510,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 196,
+        "2": 4,
+        "3": 0
+      },
+      "formed": {
+        "formedChapter1": 2,
+        "formedChapter2": 0,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    },
+    "A0-m50": {
+      "arm": "A0",
+      "memory": 50,
+      "file": "d7-e2-a0-m50-fix0-400.jsonl",
+      "sha256": "1D0B4B5E9CF407D1C5EB74F3889F3F64DF4F98D6D211E01056AE570A97973D49",
+      "n": 400,
+      "wins": 2,
+      "winRate": {
+        "rate": 0.005,
+        "lo": 0.0013722242215711469,
+        "hi": 0.018045289972112716
+      },
+      "battles": 4581,
+      "battleWins": 4183,
+      "defeats": 398,
+      "flips": 79316,
+      "pairAttempts": 61473,
+      "pairHits": 18286,
+      "pairMisses": 43187,
+      "knownPairFlips": 15156,
+      "unknownFlips": 64160,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 256,
+        "2": 118,
+        "3": 26
+      },
+      "formed": {
+        "formedChapter1": 94,
+        "formedChapter2": 4,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    },
+    "A0-m100": {
+      "arm": "A0",
+      "memory": 100,
+      "file": "d7-e2-a0-m100-fix0-200.jsonl",
+      "sha256": "D7CEF30D0A559FC4CDF29443692F6DE8D0A84862B114851B7EED7FC5F169A41B",
+      "n": 200,
+      "wins": 1,
+      "winRate": {
+        "rate": 0.005,
+        "lo": 0.0008831459893662054,
+        "hi": 0.02777439986977148
+      },
+      "battles": 2255,
+      "battleWins": 2056,
+      "defeats": 199,
+      "flips": 35212,
+      "pairAttempts": 26421,
+      "pairHits": 9097,
+      "pairMisses": 17324,
+      "knownPairFlips": 12024,
+      "unknownFlips": 23188,
+      "rebuilds": 0,
+      "chapterReached": {
+        "1": 127,
+        "2": 49,
+        "3": 24
+      },
+      "formed": {
+        "formedChapter1": 49,
+        "formedChapter2": 5,
+        "formedChapter3": 0
+      },
+      "errors": 0
+    }
+  },
+  "pairedA1MinusA0": {
+    "0": {
+      "victory": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 200
+      },
+      "battles": {
+        "mean": 0.21,
+        "lo": 0.047024257438977785,
+        "hi": 0.37297574256102217,
+        "n": 200
+      },
+      "victories": {
+        "mean": 0.21,
+        "lo": 0.047024257438977785,
+        "hi": 0.37297574256102217,
+        "n": 200
+      },
+      "flips": {
+        "mean": 2.75,
+        "lo": -0.12723881804767823,
+        "hi": 5.627238818047678,
+        "n": 200
+      },
+      "pairAttempts": {
+        "mean": 1.935,
+        "lo": -0.45211624055672006,
+        "hi": 4.322116240556721,
+        "n": 200
+      },
+      "pairHits": {
+        "mean": 0.8,
+        "lo": 0.17770688287745762,
+        "hi": 1.4222931171225426,
+        "n": 200
+      },
+      "knownPairFlips": {
+        "mean": 0.005,
+        "lo": -0.0048,
+        "hi": 0.0148,
+        "n": 200
+      },
+      "unknownFlips": {
+        "mean": 2.745,
+        "lo": -0.1289912330832177,
+        "hi": 5.618991233083218,
+        "n": 200
+      }
+    },
+    "50": {
+      "victory": {
+        "mean": 0,
+        "lo": -0.009812273016706475,
+        "hi": 0.009812273016706475,
+        "n": 400
+      },
+      "battles": {
+        "mean": -0.0225,
+        "lo": -0.4812905949341159,
+        "hi": 0.43629059493411587,
+        "n": 400
+      },
+      "victories": {
+        "mean": -0.0225,
+        "lo": -0.48322768853462256,
+        "hi": 0.4382276885346225,
+        "n": 400
+      },
+      "flips": {
+        "mean": 1.3925,
+        "lo": -4.770668622750487,
+        "hi": 7.5556686227504875,
+        "n": 400
+      },
+      "pairAttempts": {
+        "mean": 1.1375,
+        "lo": -3.7856153242244925,
+        "hi": 6.060615324224493,
+        "n": 400
+      },
+      "pairHits": {
+        "mean": 0.1925,
+        "lo": -1.6632663359132187,
+        "hi": 2.0482663359132185,
+        "n": 400
+      },
+      "knownPairFlips": {
+        "mean": 0.135,
+        "lo": -0.8147995182733463,
+        "hi": 1.0847995182733463,
+        "n": 400
+      },
+      "unknownFlips": {
+        "mean": 1.2575,
+        "lo": -4.086813021235504,
+        "hi": 6.601813021235505,
+        "n": 400
+      }
+    },
+    "100": {
+      "victory": {
+        "mean": 0,
+        "lo": -0.013894071618163382,
+        "hi": 0.013894071618163382,
+        "n": 200
+      },
+      "battles": {
+        "mean": -0.1,
+        "lo": -0.7321420869475881,
+        "hi": 0.5321420869475881,
+        "n": 200
+      },
+      "victories": {
+        "mean": -0.1,
+        "lo": -0.7341239673992386,
+        "hi": 0.5341239673992386,
+        "n": 200
+      },
+      "flips": {
+        "mean": -0.61,
+        "lo": -8.18369386873317,
+        "hi": 6.963693868733171,
+        "n": 200
+      },
+      "pairAttempts": {
+        "mean": -0.615,
+        "lo": -6.292724901267439,
+        "hi": 5.062724901267439,
+        "n": 200
+      },
+      "pairHits": {
+        "mean": -0.215,
+        "lo": -2.6243248642946724,
+        "hi": 2.1943248642946727,
+        "n": 200
+      },
+      "knownPairFlips": {
+        "mean": -1,
+        "lo": -2.9012045692324513,
+        "hi": 0.9012045692324515,
+        "n": 200
+      },
+      "unknownFlips": {
+        "mean": 0.395,
+        "lo": -5.67723224969791,
+        "hi": 6.4672322496979096,
+        "n": 200
+      }
+    }
+  },
+  "e3": {
+    "S0-m0": {
+      "n": 100,
+      "wins": 0,
+      "battles": 537,
+      "battleWins": 437,
+      "flips": 15633,
+      "chapter2Plus": 3,
+      "chapter3": 0,
+      "formed2": 0,
+      "formed3": 0,
+      "source": "reuse E2 A1"
+    },
+    "S1-m0": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 530,
+      "battleWins": 430,
+      "flips": 15913,
+      "chapter2Plus": 3,
+      "chapter3": 0,
+      "formed2": 0,
+      "formed3": 0,
+      "file": "d7-e3-a1-m0-S1-fix1-final-100.jsonl",
+      "sha256": "67045B5CC45A2D6D8CC7650FEFCADECC5299E50D81A3950BD04BEAE7BC25774A",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.07,
+        "lo": -0.12026075039534359,
+        "hi": -0.019739249604656416
+      },
+      "diff_victories": {
+        "mean": -0.07,
+        "lo": -0.12026075039534359,
+        "hi": -0.019739249604656416
+      },
+      "diff_flips": {
+        "mean": 2.8,
+        "lo": 0.9877158115245885,
+        "hi": 4.612284188475411
+      },
+      "diff_pairHits": {
+        "mean": 0.65,
+        "lo": 0.33190954847160953,
+        "hi": 0.9680904515283906
+      },
+      "diff_knownPairFlips": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "diff_unknownFlips": {
+        "mean": 2.8,
+        "lo": 0.9877158115245885,
+        "hi": 4.612284188475411
+      }
+    },
+    "S2-m0": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 528,
+      "battleWins": 428,
+      "flips": 15859,
+      "chapter2Plus": 3,
+      "chapter3": 0,
+      "formed2": 0,
+      "formed3": 0,
+      "file": "d7-e3-a1-m0-S2-fix1-final-100.jsonl",
+      "sha256": "0A6457F67129EB9FE01D06333E1488021F779805F9D1B4DC99477F0308AC1FC3",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.09,
+        "lo": -0.15288188703570937,
+        "hi": -0.027118112964290605
+      },
+      "diff_victories": {
+        "mean": -0.09,
+        "lo": -0.15288188703570937,
+        "hi": -0.027118112964290605
+      },
+      "diff_flips": {
+        "mean": 2.26,
+        "lo": 0.3111940671168909,
+        "hi": 4.2088059328831084
+      },
+      "diff_pairHits": {
+        "mean": 0.57,
+        "lo": 0.2307982013579229,
+        "hi": 0.9092017986420771
+      },
+      "diff_knownPairFlips": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "diff_unknownFlips": {
+        "mean": 2.26,
+        "lo": 0.3111940671168909,
+        "hi": 4.2088059328831084
+      }
+    },
+    "S0-m50": {
+      "n": 100,
+      "wins": 0,
+      "battles": 1136,
+      "battleWins": 1036,
+      "flips": 19563,
+      "chapter2Plus": 34,
+      "chapter3": 8,
+      "formed2": 3,
+      "formed3": 0,
+      "source": "reuse E2 A1"
+    },
+    "S1-m50": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 1131,
+      "battleWins": 1031,
+      "flips": 19779,
+      "chapter2Plus": 35,
+      "chapter3": 8,
+      "formed2": 3,
+      "formed3": 0,
+      "file": "d7-e3-a1-m50-S1-fix1-final-100.jsonl",
+      "sha256": "DDFCB2FD0B498C62DC8C5D7BBC3946EE03D05C16A0F2F99D9F990A792B067746",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.05,
+        "lo": -0.23557636126022585,
+        "hi": 0.13557636126022587
+      },
+      "diff_victories": {
+        "mean": -0.05,
+        "lo": -0.23557636126022585,
+        "hi": 0.13557636126022587
+      },
+      "diff_flips": {
+        "mean": 2.16,
+        "lo": -0.47429255839823536,
+        "hi": 4.794292558398236
+      },
+      "diff_pairHits": {
+        "mean": 0.66,
+        "lo": -0.03154646666406691,
+        "hi": 1.3515464666640669
+      },
+      "diff_knownPairFlips": {
+        "mean": 0.39,
+        "lo": -0.0058368789633864715,
+        "hi": 0.7858368789633865
+      },
+      "diff_unknownFlips": {
+        "mean": 1.77,
+        "lo": -0.536495481824486,
+        "hi": 4.076495481824486
+      }
+    },
+    "S2-m50": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 1103,
+      "battleWins": 1003,
+      "flips": 19373,
+      "chapter2Plus": 35,
+      "chapter3": 7,
+      "formed2": 2,
+      "formed3": 0,
+      "file": "d7-e3-a1-m50-S2-fix1-final-100.jsonl",
+      "sha256": "F0A2891E78BE06BA6DCE87523C39D86E4DA987DDE75330D5E6C1FB86D9D08B53",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.33,
+        "lo": -0.6195848955266343,
+        "hi": -0.040415104473365715
+      },
+      "diff_victories": {
+        "mean": -0.33,
+        "lo": -0.6195848955266343,
+        "hi": -0.040415104473365715
+      },
+      "diff_flips": {
+        "mean": -1.9,
+        "lo": -5.963244402039713,
+        "hi": 2.163244402039713
+      },
+      "diff_pairHits": {
+        "mean": -0.49,
+        "lo": -1.6618665066870668,
+        "hi": 0.6818665066870668
+      },
+      "diff_knownPairFlips": {
+        "mean": -0.41,
+        "lo": -1.0969722403342794,
+        "hi": 0.2769722403342794
+      },
+      "diff_unknownFlips": {
+        "mean": -1.49,
+        "lo": -4.939304704991832,
+        "hi": 1.9593047049918317
+      }
+    },
+    "S0-m100": {
+      "n": 100,
+      "wins": 0,
+      "battles": 1134,
+      "battleWins": 1034,
+      "flips": 17809,
+      "chapter2Plus": 43,
+      "chapter3": 10,
+      "formed2": 6,
+      "formed3": 0,
+      "source": "reuse E2 A1"
+    },
+    "S1-m100": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 1106,
+      "battleWins": 1006,
+      "flips": 17834,
+      "chapter2Plus": 41,
+      "chapter3": 10,
+      "formed2": 6,
+      "formed3": 0,
+      "file": "d7-e3-a1-m100-S1-fix1-final-100.jsonl",
+      "sha256": "956B9632B443A129B832F1562EAC389A75A1E870118BF14040B1165C43D2AEBB",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.28,
+        "lo": -0.5915640985010107,
+        "hi": 0.03156409850101061
+      },
+      "diff_victories": {
+        "mean": -0.28,
+        "lo": -0.5915640985010107,
+        "hi": 0.03156409850101061
+      },
+      "diff_flips": {
+        "mean": 0.25,
+        "lo": -3.1769440932384376,
+        "hi": 3.6769440932384376
+      },
+      "diff_pairHits": {
+        "mean": 0.15,
+        "lo": -0.9366047760772723,
+        "hi": 1.2366047760772723
+      },
+      "diff_knownPairFlips": {
+        "mean": 0.55,
+        "lo": -0.18725680462074812,
+        "hi": 1.2872568046207482
+      },
+      "diff_unknownFlips": {
+        "mean": -0.3,
+        "lo": -3.1327173376727004,
+        "hi": 2.532717337672701
+      }
+    },
+    "S2-m100": {
+      "n": 100,
+      "wins": 0,
+      "winRate": {
+        "rate": 0.0,
+        "lo": 0,
+        "hi": 0.03699480747600191
+      },
+      "battles": 1064,
+      "battleWins": 964,
+      "flips": 17334,
+      "chapter2Plus": 37,
+      "chapter3": 9,
+      "formed2": 5,
+      "formed3": 0,
+      "file": "d7-e3-a1-m100-S2-fix1-final-100.jsonl",
+      "sha256": "E9E9183828DFB6BAC192377E426B81669E70F8E5CDC8D9C617206B5851BB6D03",
+      "errors": 0,
+      "diff_battles": {
+        "mean": -0.7,
+        "lo": -1.1940419153689432,
+        "hi": -0.20595808463105664
+      },
+      "diff_victories": {
+        "mean": -0.7,
+        "lo": -1.1940419153689432,
+        "hi": -0.20595808463105664
+      },
+      "diff_flips": {
+        "mean": -4.75,
+        "lo": -10.687683890187989,
+        "hi": 1.187683890187989
+      },
+      "diff_pairHits": {
+        "mean": -1.4,
+        "lo": -3.2434906722264314,
+        "hi": 0.44349067222643135
+      },
+      "diff_knownPairFlips": {
+        "mean": -0.47,
+        "lo": -1.813695306371067,
+        "hi": 0.8736953063710671
+      },
+      "diff_unknownFlips": {
+        "mean": -4.28,
+        "lo": -9.02016388345595,
+        "hi": 0.4601638834559507
+      }
+    }
+  },
+  "runner": {
+    "a1E2BlobSha256": "D9FD0346BABD686A0FCD1FDB64B8F19DBB2C52D7D0E230886DE81FE403339722",
+    "a1E3BlobSha256": "7842ACCC961A1CDB73EC01E10CBD69B2B3D87D41D0B57B20D0D8FCBF40850696",
+    "a0E2BlobSha256": "5B4E81C3E59896D9B296EE71F8B37880B51876172D3B9CB0CE040400370B4303"
+  }
+}

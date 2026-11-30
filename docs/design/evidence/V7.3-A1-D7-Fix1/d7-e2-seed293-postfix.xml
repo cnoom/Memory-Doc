@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.3244404">
+  <test-suite type="TestSuite" id="2873" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1666" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.324440" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2861" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1666" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.296613" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3012" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2862" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1666" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.279116" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2863" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1666" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.264591" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2866" name="D7" fullname="MemoryRouge.Tests.D7" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.248903" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1123" name="D7E2Tests" fullname="MemoryRouge.Tests.D7.D7E2Tests" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.247502" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1124" name="D7_Diag_FixedSequence" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_Diag_FixedSequence" methodname="D7_Diag_FixedSequence" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="1302162361" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.108376" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 diagnostic: fixed flip sequence vs Player" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[fixed pairs=1 flips= php=60 pblock=0 ehp=38 over=False kinds=Step4MatchJudge:candidates=0,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,Step4MatchJudge:candidates=1,PairMatched:格挡+格挡,DamageResolved:Player DirectAttack direct=True pre=8 block=8 hp=0,Step4MatchJudge:candidates=0
+]]></output>
+              </test-case>
+              <test-case id="1125" name="D7_Diag_GreedyBoss" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_Diag_GreedyBoss" methodname="D7_Diag_GreedyBoss" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="1657703960" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.011772" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 diagnostic: greedy policy baseline" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[greedy victory=True hp=60 flips=46 turns=6
+]]></output>
+              </test-case>
+              <test-case id="1126" name="D7_E2_A1_真实战斗模拟" fullname="MemoryRouge.Tests.D7.D7E2Tests.D7_E2_A1_真实战斗模拟" methodname="D7_E2_A1_真实战斗模拟" classname="MemoryRouge.Tests.D7.D7E2Tests" runstate="Explicit" seed="2139971434" result="Passed" start-time="2026-11-30 01:20:11Z" end-time="2026-11-30 01:20:11Z" duration="0.113647" asserts="0">
+                <properties>
+                  <property name="_SKIPREASON" value="D7 E2 real-battle headless experiment" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[E2 A1 memory=50 seeds=5 -> G:\project\a1-audit-work\out\a1b\d7-e2-a1-m50-seed293-postfix.jsonl
+Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
