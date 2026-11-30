@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="57" result="Passed" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.4178367">
+  <test-suite type="TestSuite" id="2835" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1635" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.417837" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2824" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1635" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.402724" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28956" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2825" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1635" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.397599" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2826" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1635" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.395866" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2831" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1183" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.386302" total="57" passed="57" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1607" name="CardTableTests" fullname="MemoryRouge.Tests.Battle.CardTableTests" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.236964" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1612" name="五池名称序_与旧目录声明序一致" fullname="MemoryRouge.Tests.Battle.CardTableTests.五池名称序_与旧目录声明序一致" methodname="五池名称序_与旧目录声明序一致" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1473984831" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.071492" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1613" name="奖励V2_正式投放清单_九十六张且文本齐备" fullname="MemoryRouge.Tests.Battle.CardTableTests.奖励V2_正式投放清单_九十六张且文本齐备" methodname="奖励V2_正式投放清单_九十六张且文本齐备" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="153797338" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.002884" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1615" name="映射_学者初始_共鸣词条与数值正本" fullname="MemoryRouge.Tests.Battle.CardTableTests.映射_学者初始_共鸣词条与数值正本" methodname="映射_学者初始_共鸣词条与数值正本" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1728447880" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.009779" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1614" name="映射_病毒三卡_移除口径与溯源不变量" fullname="MemoryRouge.Tests.Battle.CardTableTests.映射_病毒三卡_移除口径与溯源不变量" methodname="映射_病毒三卡_移除口径与溯源不变量" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1717967698" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.003806" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1620" name="正式Run起始配方_逐张对表可解析且张数等于初始容量" fullname="MemoryRouge.Tests.Battle.CardTableTests.正式Run起始配方_逐张对表可解析且张数等于初始容量" methodname="正式Run起始配方_逐张对表可解析且张数等于初始容量" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1819729792" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.002080" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1618" name="目录_应用表路径_装配与装载齐备" fullname="MemoryRouge.Tests.Battle.CardTableTests.目录_应用表路径_装配与装载齐备" methodname="目录_应用表路径_装配与装载齐备" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1328660880" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.108415" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[WFUnity.Framework] 配置文件缺失，使用声明默认值：C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\game.json
+]]></output>
+              </test-case>
+              <test-case id="1619" name="目录_未注册来源_查询即抛可读" fullname="MemoryRouge.Tests.Battle.CardTableTests.目录_未注册来源_查询即抛可读" methodname="目录_未注册来源_查询即抛可读" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1864624043" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.005735" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1617" name="目录_直读源注入_全量基数与聚合序" fullname="MemoryRouge.Tests.Battle.CardTableTests.目录_直读源注入_全量基数与聚合序" methodname="目录_直读源注入_全量基数与聚合序" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="574481980" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.003845" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1610" name="行校验_拒绝面_效果原语闭集与数值约束" fullname="MemoryRouge.Tests.Battle.CardTableTests.行校验_拒绝面_效果原语闭集与数值约束" methodname="行校验_拒绝面_效果原语闭集与数值约束" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1242540912" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000931" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1608" name="行校验_拒绝面_标识与池闭集" fullname="MemoryRouge.Tests.Battle.CardTableTests.行校验_拒绝面_标识与池闭集" methodname="行校验_拒绝面_标识与池闭集" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="67238365" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000385" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1609" name="行校验_拒绝面_能力牌退役" fullname="MemoryRouge.Tests.Battle.CardTableTests.行校验_拒绝面_能力牌退役" methodname="行校验_拒绝面_能力牌退役" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="2029771672" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1611" name="行校验_拒绝面_词条判别式与触发面" fullname="MemoryRouge.Tests.Battle.CardTableTests.行校验_拒绝面_词条判别式与触发面" methodname="行校验_拒绝面_词条判别式与触发面" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="166439483" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000690" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1616" name="装载失败_缺文件与坏行聚合呈现" fullname="MemoryRouge.Tests.Battle.CardTableTests.装载失败_缺文件与坏行聚合呈现" methodname="装载失败_缺文件与坏行聚合呈现" classname="MemoryRouge.Tests.Battle.CardTableTests" runstate="Runnable" seed="1357552549" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.012103" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1623" name="CardUpgraderTests" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.024379" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1644" name="CanUpgrade_CurseAndVirusPools_Excluded" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.CanUpgrade_CurseAndVirusPools_Excluded" methodname="CanUpgrade_CurseAndVirusPools_Excluded" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1100706109" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.002622" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1643" name="CanUpgrade_StructuralOnlyCardsWithoutNumericSlots_AreFalse" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.CanUpgrade_StructuralOnlyCardsWithoutNumericSlots_AreFalse" methodname="CanUpgrade_StructuralOnlyCardsWithoutNumericSlots_AreFalse" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="2026686271" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001546" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1645" name="Catalog_UpgradableCount_AfterRewardV2" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Catalog_UpgradableCount_AfterRewardV2" methodname="Catalog_UpgradableCount_AfterRewardV2" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="350842672" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.002548" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1646" name="Promote_AllUpgradable_PassesDefinitionValidation" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_AllUpgradable_PassesDefinitionValidation" methodname="Promote_AllUpgradable_PassesDefinitionValidation" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="38127513" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.003171" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1639" name="Promote_Baseline_Block_5To8" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_Baseline_Block_5To8" methodname="Promote_Baseline_Block_5To8" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1358126115" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000477" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1638" name="Promote_Baseline_Strike_5To8" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_Baseline_Strike_5To8" methodname="Promote_Baseline_Strike_5To8" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1986683392" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000341" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1641" name="Promote_PlaytestTrio_FirstFlipAndConditionSlots" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_PlaytestTrio_FirstFlipAndConditionSlots" methodname="Promote_PlaytestTrio_FirstFlipAndConditionSlots" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="347539013" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000883" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1640" name="Promote_ReadingNotes_Block7To11_NoLegacyTrigger" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_ReadingNotes_Block7To11_NoLegacyTrigger" methodname="Promote_ReadingNotes_Block7To11_NoLegacyTrigger" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="370245531" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000418" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1642" name="Promote_V5Pool_NewPrimitivesAndExhaust" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.Promote_V5Pool_NewPrimitivesAndExhaust" methodname="Promote_V5Pool_NewPrimitivesAndExhaust" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1267468876" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001960" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1649" name="RebuildLibrary_BattleDeckDoublesUpgradedCopies" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.RebuildLibrary_BattleDeckDoublesUpgradedCopies" methodname="RebuildLibrary_BattleDeckDoublesUpgradedCopies" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="810007361" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000329" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1648" name="RebuildLibrary_FullCatalogSource_RewardAndCurseResolvable" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.RebuildLibrary_FullCatalogSource_RewardAndCurseResolvable" methodname="RebuildLibrary_FullCatalogSource_RewardAndCurseResolvable" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="920871264" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.003288" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1647" name="RebuildLibrary_UpgradedEntry_PromotesDefinition_OthersStayBase" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.RebuildLibrary_UpgradedEntry_PromotesDefinition_OthersStayBase" methodname="RebuildLibrary_UpgradedEntry_PromotesDefinition_OthersStayBase" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="885935724" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000964" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1637" name="UpgradeValue_Negative_KeepsSignAbsCeil" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_Negative_KeepsSignAbsCeil" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001598" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1633" name="UpgradeValue_Negative_KeepsSignAbsCeil(-3,-5)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_Negative_KeepsSignAbsCeil(-3,-5)" methodname="UpgradeValue_Negative_KeepsSignAbsCeil" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="556550494" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000350" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1634" name="UpgradeValue_Negative_KeepsSignAbsCeil(-2,-3)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_Negative_KeepsSignAbsCeil(-2,-3)" methodname="UpgradeValue_Negative_KeepsSignAbsCeil" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="519455153" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000094" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1635" name="UpgradeValue_Negative_KeepsSignAbsCeil(-4,-6)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_Negative_KeepsSignAbsCeil(-4,-6)" methodname="UpgradeValue_Negative_KeepsSignAbsCeil" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="178844567" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000061" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1636" name="UpgradeValue_Negative_KeepsSignAbsCeil(-1,-2)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_Negative_KeepsSignAbsCeil(-1,-2)" methodname="UpgradeValue_Negative_KeepsSignAbsCeil" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="211770105" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000060" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1632" name="UpgradeValue_PositiveOrZero_CeilHalfMore" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001756" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1624" name="UpgradeValue_PositiveOrZero_CeilHalfMore(6,9)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(6,9)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="363618557" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000224" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1625" name="UpgradeValue_PositiveOrZero_CeilHalfMore(8,12)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(8,12)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="832931296" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000086" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1626" name="UpgradeValue_PositiveOrZero_CeilHalfMore(3,5)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(3,5)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="307401067" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000066" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1627" name="UpgradeValue_PositiveOrZero_CeilHalfMore(2,3)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(2,3)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="446395507" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000056" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1628" name="UpgradeValue_PositiveOrZero_CeilHalfMore(1,2)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(1,2)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1341129220" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000053" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1629" name="UpgradeValue_PositiveOrZero_CeilHalfMore(4,6)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(4,6)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1821373608" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000058" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1630" name="UpgradeValue_PositiveOrZero_CeilHalfMore(10,15)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(10,15)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1762209590" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000054" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1631" name="UpgradeValue_PositiveOrZero_CeilHalfMore(0,0)" fullname="MemoryRouge.Tests.Battle.CardUpgraderTests.UpgradeValue_PositiveOrZero_CeilHalfMore(0,0)" methodname="UpgradeValue_PositiveOrZero_CeilHalfMore" classname="MemoryRouge.Tests.Battle.CardUpgraderTests" runstate="Runnable" seed="1138834248" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000054" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1689" name="ChapterPoolTests" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.044410" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1694" name="AllPoolEnemies_HomeChapterConsistent" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.AllPoolEnemies_HomeChapterConsistent" methodname="AllPoolEnemies_HomeChapterConsistent" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="146068677" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000812" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1690" name="Chapter1_PoolMatches026Baseline_IdForIdInOrder" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.Chapter1_PoolMatches026Baseline_IdForIdInOrder" methodname="Chapter1_PoolMatches026Baseline_IdForIdInOrder" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="768825570" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000242" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1692" name="Chapter2_PoolComposition_MixedWithNewEnemies" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.Chapter2_PoolComposition_MixedWithNewEnemies" methodname="Chapter2_PoolComposition_MixedWithNewEnemies" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="1009749311" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1693" name="Chapter3_PoolComposition_MixedWithNewEnemies" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.Chapter3_PoolComposition_MixedWithNewEnemies" methodname="Chapter3_PoolComposition_MixedWithNewEnemies" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="265419434" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000197" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1691" name="ChapterPools_OutOfRange_Throws" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.ChapterPools_OutOfRange_Throws" methodname="ChapterPools_OutOfRange_Throws" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="140607186" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000852" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1700" name="MapGenerator_Chapter2And3_NewEnemyCoverageAcrossSeeds" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.MapGenerator_Chapter2And3_NewEnemyCoverageAcrossSeeds" methodname="MapGenerator_Chapter2And3_NewEnemyCoverageAcrossSeeds" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="607928523" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.032532" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1699" name="MapGenerator_ChapterBossNode_UsesChapterBoss" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.MapGenerator_ChapterBossNode_UsesChapterBoss" methodname="MapGenerator_ChapterBossNode_UsesChapterBoss" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="215658012" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000935" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1698" name="MapGenerator_SameSeedSameChapter_EnemyIdsReproduce" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.MapGenerator_SameSeedSameChapter_EnemyIdsReproduce" methodname="MapGenerator_SameSeedSameChapter_EnemyIdsReproduce" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="2126011022" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.004377" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1695" name="ResolveEnemy_Chapter1_SameInstanceForAll" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.ResolveEnemy_Chapter1_SameInstanceForAll" methodname="ResolveEnemy_Chapter1_SameInstanceForAll" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="2049804905" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000580" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1697" name="ResolveEnemy_NewEnemy_HomeChapterAbsolute_NoScaling" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.ResolveEnemy_NewEnemy_HomeChapterAbsolute_NoScaling" methodname="ResolveEnemy_NewEnemy_HomeChapterAbsolute_NoScaling" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="998904895" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001458" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1696" name="ResolveEnemy_OldEnemy_Chapter2And3_ScaledClone" fullname="MemoryRouge.Tests.Battle.ChapterPoolTests.ResolveEnemy_OldEnemy_Chapter2And3_ScaledClone" methodname="ResolveEnemy_OldEnemy_Chapter2And3_ScaledClone" classname="MemoryRouge.Tests.Battle.ChapterPoolTests" runstate="Runnable" seed="1528509463" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000462" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2519" name="V73D3MatrixTests" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.036784" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2524" name="D3_升级基础值与运行时强化相加_不再乘算" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests.D3_升级基础值与运行时强化相加_不再乘算" methodname="D3_升级基础值与运行时强化相加_不再乘算" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" seed="7743624" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.029468" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2523" name="D3_固定值经升级定义映射_未配置卡显式失败" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests.D3_固定值经升级定义映射_未配置卡显式失败" methodname="D3_固定值经升级定义映射_未配置卡显式失败" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" seed="1350814914" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001385" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2520" name="D3_矩阵96行_95可升级_长夜编目不可升级" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests.D3_矩阵96行_95可升级_长夜编目不可升级" methodname="D3_矩阵96行_95可升级_长夜编目不可升级" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" seed="25923701" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000998" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2522" name="D3_矩阵固定值全部可经CardInstance读取" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests.D3_矩阵固定值全部可经CardInstance读取" methodname="D3_矩阵固定值全部可经CardInstance读取" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" seed="1132443971" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001224" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2521" name="D3_逐卡生产升级结果与矩阵一致" fullname="MemoryRouge.Tests.Battle.V73D3MatrixTests.D3_逐卡生产升级结果与矩阵一致" methodname="D3_逐卡生产升级结果与矩阵一致" classname="MemoryRouge.Tests.Battle.V73D3MatrixTests" runstate="Runnable" seed="1013907469" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.002166" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2794" name="V73P2GUpgradeMatrixTests" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.019873" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2795" name="升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" methodname="升级矩阵_九十六卡逐张Promote_只有白名单槽位变化_不可升级恰为无授权槽卡" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="828136017" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.008849" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2796" name="升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" methodname="升级矩阵_导出_仅当V73_UPGRADE_DUMP存在" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="653404513" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.001458" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <reason>
+                  <message><![CDATA[未设置 V73_UPGRADE_DUMP：不写文件]]></message>
+                </reason>
+              </test-case>
+              <test-case id="2798" name="学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" methodname="学者叠加_升级草稿_基础与追加段都按升级后数值再加学者" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="1710353731" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.003890" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2797" name="学者叠加_升级速读_加一加在升级后的基础与翻开值上" fullname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests.学者叠加_升级速读_加一加在升级后的基础与翻开值上" methodname="学者叠加_升级速读_加一加在升级后的基础与翻开值上" classname="MemoryRouge.Tests.Battle.V73P2GUpgradeMatrixTests" runstate="Runnable" seed="248651089" result="Passed" start-time="2026-11-29 10:56:46Z" end-time="2026-11-29 10:56:46Z" duration="0.000940" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

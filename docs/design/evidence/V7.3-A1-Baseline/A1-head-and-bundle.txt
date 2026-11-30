@@ -1,0 +1,10 @@
+A1-Baseline head: e2dd2df6ab2d4c4076b1a33ee7ad063a677755ed
+Tree: abc65fab84124e73754b86514973113e6c99583e
+Parent (D9-Final): de2f44ef5726dd965a5d996acd8a1867ac0a460c
+Tag: milestone/v73-a1-baseline
+Bundle: G:\project\memoryrouge-backups\memoryrouge-v73-a1-baseline-e2dd2df.bundle
+Bundle SHA-256: 70D3727669CD46D10A3DB284C5BB5270822217A8B295B532D27C572D02336FB0
+Bundle verify: complete history / okay
+ConfigFingerprint: 4720C42E66273164F437C50E8009317BC59C04EC298747C0878A848FC6767DE0
+Unity: 6000.3.27f1 (672d562a42a7)
+Tests: PlayMode 1655/1655; EditMode 72/72

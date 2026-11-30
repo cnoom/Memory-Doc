@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 07:24:11Z" end-time="2026-11-29 07:24:12Z" duration="0.1807006">
+  <test-suite type="TestSuite" id="2789" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1593" result="Passed" start-time="2026-11-29 07:24:11Z" end-time="2026-11-29 07:24:12Z" duration="0.180701" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="2778" name="MemoryRouge.Tests.PlayMode.dll" fullname="G:/project/memoryrouge-a1verify/Library/ScriptAssemblies/MemoryRouge.Tests.PlayMode.dll" runstate="Runnable" testcasecount="1593" result="Passed" start-time="2026-11-29 07:24:11Z" end-time="2026-11-29 07:24:12Z" duration="0.160448" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="23936" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="2779" name="MemoryRouge" fullname="MemoryRouge" runstate="Runnable" testcasecount="1593" result="Passed" start-time="2026-11-29 07:24:11Z" end-time="2026-11-29 07:24:12Z" duration="0.149651" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2780" name="Tests" fullname="MemoryRouge.Tests" runstate="Runnable" testcasecount="1593" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.141888" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="2785" name="Battle" fullname="MemoryRouge.Tests.Battle" runstate="Runnable" testcasecount="1142" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.129936" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="2515" name="V73D5ConsumePairResolvedTests" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.116937" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="2516" name="K5_01_消耗牌与普通牌_实例1_配对1" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_01_消耗牌与普通牌_实例1_配对1" methodname="K5_01_消耗牌与普通牌_实例1_配对1" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="465143052" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.089971" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2517" name="K5_02_双消耗实例_实例2_配对1" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_02_双消耗实例_实例2_配对1" methodname="K5_02_双消耗实例_实例2_配对1" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="149022403" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000582" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2518" name="K5_03_普通与普通_不计数" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_03_普通与普通_不计数" methodname="K5_03_普通与普通_不计数" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="1401801540" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.001034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2519" name="K5_04_无实际消耗_移除牌与普通牌_不计数" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_04_无实际消耗_移除牌与普通牌_不计数" methodname="K5_04_无实际消耗_移除牌与普通牌_不计数" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="283261621" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000520" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2520" name="K5_05_0到4对计数准确" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_05_0到4对计数准确" methodname="K5_05_0到4对计数准确" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="914147888" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.003067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2521" name="K5_06_同PairId不重复派发" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_06_同PairId不重复派发" methodname="K5_06_同PairId不重复派发" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="2130101365" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000479" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2522" name="K5_07_镜像返还不撤销原事件" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_07_镜像返还不撤销原事件" methodname="K5_07_镜像返还不撤销原事件" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="1716529599" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.001920" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2523" name="K5_08_返还不重复触发R11_B03" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_08_返还不重复触发R11_B03" methodname="K5_08_返还不重复触发R11_B03" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="844799885" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.001179" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2524" name="K5_09_返还实例再配对_新PairId" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_09_返还实例再配对_新PairId" methodname="K5_09_返还实例再配对_新PairId" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="734246046" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.002428" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2525" name="K5_10_镜像每场最多一次" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_10_镜像每场最多一次" methodname="K5_10_镜像每场最多一次" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="701681717" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000943" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2526" name="K5_11_空桌重铺补牌不产生事件" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_11_空桌重铺补牌不产生事件" methodname="K5_11_空桌重铺补牌不产生事件" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="25083928" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000477" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2527" name="K5_12_次战计数清零" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_12_次战计数清零" methodname="K5_12_次战计数清零" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="300281751" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000437" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2528" name="K5_13_次战返还资格恢复" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_13_次战返还资格恢复" methodname="K5_13_次战返还资格恢复" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="164068499" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000359" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2529" name="K5_14_Returned与实例数一致" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_14_Returned与实例数一致" methodname="K5_14_Returned与实例数一致" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="1998646524" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.000435" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2530" name="K5_15_消耗事件与遗物遥测一致" fullname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests.K5_15_消耗事件与遗物遥测一致" methodname="K5_15_消耗事件与遗物遥测一致" classname="MemoryRouge.Tests.Battle.V73D5ConsumePairResolvedTests" runstate="Runnable" seed="938545172" result="Passed" start-time="2026-11-29 07:24:12Z" end-time="2026-11-29 07:24:12Z" duration="0.001006" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/MLTZ/AppData/LocalLow/DefaultCompany/MemoryRouge\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

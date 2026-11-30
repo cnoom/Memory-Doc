@@ -1,0 +1,26 @@
+# D1-Pre commits
+
+9e244eb feat(v73-d1pre): wire NextPlayerAttackPair and card-instance sources (1B-1)
+72934db feat(v73-d1pre): add preparation key and registry (1B-0)
+
+72934db feat(v73-d1pre): add preparation key and registry (1B-0)
+ .../Battle/Core/BattleSession.PreparedQueue.cs     | 358 +++++++++++++++++----
+ Assets/Game/Battle/Core/BattleSession.V5Cards.cs   |  14 +-
+ .../Battle/V73D1PreparationRegistryTests.cs        | 236 ++++++++++++++
+ .../Battle/V73D1PreparationRegistryTests.cs.meta   |   2 +
+ .../GameTests/Battle/V73PreparedQueueProbeTests.cs |  35 +-
+ 5 files changed, 559 insertions(+), 86 deletions(-)
+
+9e244eb feat(v73-d1pre): wire NextPlayerAttackPair and card-instance sources (1B-1)
+ .../Battle/Core/BattleSession.PreparedQueue.cs     | 24 ++++++++++---
+ Assets/Game/Battle/Core/BattleSession.V5Cards.cs   |  8 +++--
+ Assets/Game/Battle/Core/BattleSession.V6Cards.cs   | 25 +++++++++-----
+ Assets/GameTests/Battle/LifecycleCleanupTests.cs   | 10 +++---
+ Assets/GameTests/Battle/V73P2CCardTests.cs         | 22 ++++++------
+ Assets/GameTests/Battle/V73P2GComboTests.cs        |  6 ++--
+ .../GameTests/Battle/V73PreparedQueueProbeTests.cs | 40 +++++++++++-----------
+ Assets/GameTests/BattleUi/FeedbackHudTests.cs      |  4 +--
+ 8 files changed, 83 insertions(+), 56 deletions(-)
+
+HEAD=9e244eba68b06eea354e5ba1647592e0ba980090
+TREE=5ea74b29e4f7035f2ee31878a30f28a00ddb78e2
