@@ -1,0 +1,114 @@
+{
+  "P01": {
+    "relic": "旧扣环",
+    "price": 95,
+    "gold_before": 95,
+    "gold_after": 0,
+    "bought_relics": 1,
+    "source": "human-20261130T094746399067Z-12345 relic_purchase step 159",
+    "pass": true
+  },
+  "P02": {
+    "relic": "思维导图",
+    "price": 130,
+    "gold_before": 100,
+    "gold_after": 100,
+    "pass": true,
+    "source": "probe_gate_shop 2026-11-30 shop 52"
+  },
+  "P03": {
+    "button": "Use",
+    "gold_before": 100,
+    "gold_after": 0,
+    "delta": 100,
+    "expansion_flag": 1,
+    "capacity_before": "12/12",
+    "capacity_after": "12/13",
+    "pass": true
+  },
+  "P04": {
+    "step": 146,
+    "before": [
+      "打击",
+      "打击",
+      "打击",
+      "打击",
+      "打击",
+      "页角",
+      "格挡",
+      "格挡",
+      "格挡",
+      "格挡",
+      "笔记",
+      "读书笔记"
+    ],
+    "after": [
+      "打击",
+      "打击",
+      "打击",
+      "打击",
+      "打击",
+      "页角",
+      "破绽打击",
+      "格挡",
+      "格挡",
+      "格挡",
+      "笔记",
+      "读书笔记"
+    ],
+    "chapter": 1,
+    "hp": 47,
+    "gold": 80
+  },
+  "P05": {
+    "removed": "打击(upgraded)",
+    "inserted": "考据(unupgraded)",
+    "pass": true,
+    "source": "probe_p05_exchange + manual center click"
+  },
+  "P06": {
+    "campfire": "Node37",
+    "hp": 34,
+    "upgraded": "打击",
+    "pass": true,
+    "source": "checkpoint 009 + Upgrade UI"
+  },
+  "P07": [
+    {
+      "step": 512,
+      "camp_hp": 34,
+      "next_map_hp": 59,
+      "maxhp": 60
+    },
+    {
+      "step": 621,
+      "camp_hp": 45,
+      "next_map_hp": 60,
+      "maxhp": 60
+    }
+  ],
+  "P08": {
+    "chapter": 2,
+    "hp": 49,
+    "gold": 185,
+    "pass": true,
+    "source": "human-20261130T094746399067Z-12345 result.json"
+  },
+  "P09": {
+    "reused": "Balance-02 F5 production Player reward/shop walkthrough",
+    "pass": true
+  },
+  "P10": {
+    "reused": "Balance-02 F5 battle victory",
+    "pass": true
+  },
+  "P11": {
+    "reused": "Balance-01 memory-thief elite defeat",
+    "pass": true
+  },
+  "P12": {
+    "resume_verified": 2,
+    "pass": true,
+    "source": "human_player resume_verified + continue scenes"
+  }
+}
