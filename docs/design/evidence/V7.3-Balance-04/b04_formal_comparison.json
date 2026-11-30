@@ -1,0 +1,218 @@
+[
+  {
+    "comparison": "H-vs-S",
+    "metric": "reach2",
+    "n": 100,
+    "control": 0.49,
+    "candidate": 0.24,
+    "diff_pp": -25.0,
+    "ci95": [
+      -36.0,
+      -14.0
+    ]
+  },
+  {
+    "comparison": "H-vs-S",
+    "metric": "reach3",
+    "n": 100,
+    "control": 0.12,
+    "candidate": 0.02,
+    "diff_pp": -10.0,
+    "ci95": [
+      -16.0,
+      -5.0
+    ]
+  },
+  {
+    "comparison": "H-vs-S",
+    "metric": "formedChapter1",
+    "n": 100,
+    "control": 0.36,
+    "candidate": 0.24,
+    "diff_pp": -12.0,
+    "ci95": [
+      -24.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-S",
+    "metric": "formedChapter2",
+    "n": 100,
+    "control": 0.03,
+    "candidate": 0.01,
+    "diff_pp": -2.0,
+    "ci95": [
+      -5.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-S",
+    "metric": "formedChapter2Strict",
+    "n": 100,
+    "control": 0.02,
+    "candidate": 0.01,
+    "diff_pp": -1.0,
+    "ci95": [
+      -3.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-S",
+    "metric": "victory",
+    "n": 100,
+    "control": 0.0,
+    "candidate": 0.0,
+    "diff_pp": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "reach2",
+    "n": 100,
+    "control": 0.43,
+    "candidate": 0.24,
+    "diff_pp": -19.0,
+    "ci95": [
+      -29.0,
+      -10.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "reach3",
+    "n": 100,
+    "control": 0.14,
+    "candidate": 0.02,
+    "diff_pp": -12.0,
+    "ci95": [
+      -19.0,
+      -6.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "formedChapter1",
+    "n": 100,
+    "control": 0.4,
+    "candidate": 0.24,
+    "diff_pp": -16.0,
+    "ci95": [
+      -26.0,
+      -7.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "formedChapter2",
+    "n": 100,
+    "control": 0.04,
+    "candidate": 0.01,
+    "diff_pp": -3.0,
+    "ci95": [
+      -7.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "formedChapter2Strict",
+    "n": 100,
+    "control": 0.03,
+    "candidate": 0.01,
+    "diff_pp": -2.0,
+    "ci95": [
+      -5.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "H-vs-Y",
+    "metric": "victory",
+    "n": 100,
+    "control": 0.01,
+    "candidate": 0.0,
+    "diff_pp": -1.0,
+    "ci95": [
+      -3.0,
+      0.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "reach2",
+    "n": 100,
+    "control": 0.49,
+    "candidate": 0.43,
+    "diff_pp": -6.0,
+    "ci95": [
+      -14.0,
+      2.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "reach3",
+    "n": 100,
+    "control": 0.12,
+    "candidate": 0.14,
+    "diff_pp": 2.0,
+    "ci95": [
+      -4.0,
+      8.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "formedChapter1",
+    "n": 100,
+    "control": 0.36,
+    "candidate": 0.4,
+    "diff_pp": 4.0,
+    "ci95": [
+      -5.0,
+      13.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "formedChapter2",
+    "n": 100,
+    "control": 0.03,
+    "candidate": 0.04,
+    "diff_pp": 1.0,
+    "ci95": [
+      -3.0,
+      5.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "formedChapter2Strict",
+    "n": 100,
+    "control": 0.02,
+    "candidate": 0.03,
+    "diff_pp": 1.0,
+    "ci95": [
+      -2.0,
+      5.0
+    ]
+  },
+  {
+    "comparison": "Y-vs-S",
+    "metric": "victory",
+    "n": 100,
+    "control": 0.0,
+    "candidate": 0.01,
+    "diff_pp": 1.0,
+    "ci95": [
+      0.0,
+      3.0
+    ]
+  }
+]
