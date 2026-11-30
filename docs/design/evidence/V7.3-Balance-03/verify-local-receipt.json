@@ -1,0 +1,42 @@
+{
+  "state": "passed",
+  "tasks": {
+    "diff": {
+      "state": "passed"
+    },
+    "design-sync": {
+      "state": "passed",
+      "seconds": 0.55
+    }
+  },
+  "python": "3.11.9",
+  "profile": "memoryrouge",
+  "repository": "cnoom/MemoryRouge",
+  "base": "88a635b2d70502c0e9bc3d16b5dfbd2bdb1d2fbc",
+  "head": "ce472e9a587966e4da09c44f8be77d6c28a7bade",
+  "tree": "309e04d00b1e17d3b839a7e152ea678edea8ab28",
+  "verifier": {
+    "verify_local.py": "d0133036862a2371e414c3d481df3c105c20930c5abc34047bb847175e8f47cd",
+    "local_validation/roslyn/Comments.csproj": "c760007646529dce2247b211210c0aaa9ca634305a78839c63367698525df422",
+    "local_validation/roslyn/global.json": "00784aaaca446686f384582dd8abfa776064c40ec10152afe5af44728159a2ac",
+    "local_validation/roslyn/Program.cs": "475496bb4714097662c60d5984dd35a6a4d298003d5bdc7a3afb424c848aa7f0",
+    "local_validation/unity_assets.py": "ee39f2dfc45e8bf731d1d6c8a75bf5bfeaa310fc095208bd0d0a663fd65988c6"
+  },
+  "plan": {
+    "diff": [
+      "tools/local_validation/contract.json"
+    ],
+    "design-sync": [
+      "tools/local_validation/contract.json"
+    ]
+  },
+  "unknown": [],
+  "worktree": "G:\\project\\memoryrouge-b03-verify\\memoryrouge-worktree-53v5i52b\\project",
+  "contract": {
+    "commit": "0daa5390cba190955dd15c0332209e0b3cbafbfd",
+    "sha256": "31c195f41da6c830c2ec349e19a970a4c30bee1815289fd2c89276984b72fc66"
+  },
+  "cleanup": {
+    "state": "removed"
+  }
+}
