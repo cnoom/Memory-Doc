@@ -1,0 +1,392 @@
+[
+  {
+    "id": 100,
+    "enum": "V2WoodenShield",
+    "name": "木盾",
+    "rarity": "Common",
+    "effectRule": "从第 2 个玩家回合起，每个玩家回合开始时获得 2 格挡；第 1 个玩家回合不触发",
+    "axes": [
+      "Defense"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 101,
+    "enum": "V2TravelKit",
+    "name": "旅行药箱",
+    "rarity": "Common",
+    "effectRule": "每场首次玩家生命降至最大生命 50% 及以下时，恢复 4 生命（一次/场）",
+    "axes": [
+      "Sustain"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 102,
+    "enum": "V2ResonanceStone",
+    "name": "共鸣石",
+    "rarity": "Common",
+    "effectRule": "每个玩家回合首次成功配对后造成1包基础1点独立附伤。",
+    "axes": [
+      "AdditionalDamage",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 103,
+    "enum": "V2TwinDice",
+    "name": "双生骰",
+    "rarity": "Common",
+    "effectRule": "每场首次真实手动翻开两种不同身份的牌后，获得4格挡（一次/场）。",
+    "axes": [
+      "Defense",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 104,
+    "enum": "V2Notebook",
+    "name": "笔记本",
+    "rarity": "Common",
+    "effectRule": "每个玩家回合首次手动翻开一张本场曾真正翻回的玩家牌时，获得 3 格挡；入场预览与详情不算，翻回后被移动仍成立",
+    "axes": [
+      "Defense",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 105,
+    "enum": "V2Whetstone",
+    "name": "磨刃石",
+    "rarity": "Common",
+    "effectRule": "每场首次成功攻击牌配对时，使本对两张攻击牌各自第一段直接攻击基础伤害 +1",
+    "axes": [
+      "Combo"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 107,
+    "enum": "V2BitterVial",
+    "name": "苦液瓶",
+    "rarity": "Common",
+    "effectRule": "每场首次由玩家卡牌向敌人施加中毒时，追加 1 层中毒；此追加不再次触发自身",
+    "axes": [
+      "AdditionalDamage",
+      "Poison"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 108,
+    "enum": "V2BloodClamp",
+    "name": "血纹夹",
+    "rarity": "Common",
+    "effectRule": "每场首次由玩家卡牌向敌人施加流血时，追加 1 层流血；此追加不再次触发自身",
+    "axes": [
+      "AdditionalDamage",
+      "Bleed"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 109,
+    "enum": "V2OldBuckle",
+    "name": "旧扣环",
+    "rarity": "Common",
+    "effectRule": "每个玩家回合首次成功技能牌配对后，获得2格挡。",
+    "axes": [
+      "Defense",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 110,
+    "enum": "V2SealingBandage",
+    "name": "封口绷带",
+    "rarity": "Common",
+    "effectRule": "每次实际将同名两实例一并送入消耗堆后获得3格挡，整对一次。",
+    "axes": [
+      "Defense",
+      "Exhaust"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 111,
+    "enum": "V2ThickStrap",
+    "name": "厚皮背带",
+    "rarity": "Common",
+    "effectRule": "每场战斗开始时若当前生命不高于最大生命的一半，获得 1 护甲与 4 格挡",
+    "axes": [
+      "Defense"
+    ],
+    "category": "条件协同"
+  },
+  {
+    "id": 112,
+    "enum": "V2ChainCore",
+    "name": "连锁核心",
+    "rarity": "Rare",
+    "effectRule": "每次成功攻击牌配对中达6段有效直接命中后，追加1段基础3点直接攻击；整对一次，追加段不再次触发自身。",
+    "axes": [
+      "AdditionalDamage",
+      "Combo"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 113,
+    "enum": "V2ChargeCrystal",
+    "name": "蓄能水晶",
+    "rarity": "Rare",
+    "effectRule": "每场首次在同一玩家回合完成至少 2 种不同牌名的同名配对时，获得 1 力量",
+    "axes": [
+      "Strength"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 114,
+    "enum": "V2VampireFang",
+    "name": "吸血鬼之牙",
+    "rarity": "Rare",
+    "effectRule": "本场每完成 3 次成功配对，恢复 1 生命；每场最多触发 3 次",
+    "axes": [
+      "Sustain"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 115,
+    "enum": "V2EnergyShield",
+    "name": "能量护盾",
+    "rarity": "Rare",
+    "effectRule": "敌人回合结束旧盾清理前保留至多6点格挡。",
+    "axes": [
+      "Defense"
+    ],
+    "category": "通用支持"
+  },
+  {
+    "id": 116,
+    "enum": "V2SlowMark",
+    "name": "减速印记",
+    "rarity": "Rare",
+    "effectRule": "敌人有效行动条阈值 +1；既有进度保持不变；中毒仍在行动条真正满时按一次行动后状态伤害结算，不额外触发灼烧/冰冻机制",
+    "axes": [
+      "Poison"
+    ],
+    "category": "条件协同"
+  },
+  {
+    "id": 117,
+    "enum": "V2MindMap",
+    "name": "思维导图",
+    "rarity": "Rare",
+    "effectRule": "每个敌人回合首次敌方位置效果实际移动了至少 1 张玩家背面牌时，记录 4 格挡，在紧接的玩家回合开始时获得；死亡中断不补发，不揭示身份或记录牌名",
+    "axes": [
+      "Defense"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 118,
+    "enum": "V2SawRing",
+    "name": "锯刃戒",
+    "rarity": "Rare",
+    "effectRule": "每个玩家回合第 3 次有效玩家直接攻击段命中敌人后施加 1 流血；每玩家回合至多一次，附伤与状态包不计数",
+    "axes": [
+      "AdditionalDamage",
+      "Bleed",
+      "Combo"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 120,
+    "enum": "V2AcidFunnel",
+    "name": "酸蚀漏斗",
+    "rarity": "Rare",
+    "effectRule": "每个敌人回合首次敌方实际受到中毒定时伤害（结算前中毒至少 3 层、双方存活）时，记录 4 格挡，在紧接的玩家回合开始时获得；不消耗中毒层数",
+    "axes": [
+      "Defense",
+      "Exhaust",
+      "Poison"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 121,
+    "enum": "V2TearingRing",
+    "name": "撕裂指环",
+    "rarity": "Rare",
+    "effectRule": "每个玩家回合首次直接攻击段成功触发流血附伤时，该次流血不减少层数；其它结算正常",
+    "axes": [
+      "AdditionalDamage",
+      "Bleed",
+      "Combo"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 122,
+    "enum": "V2ReturnGear",
+    "name": "折返齿轮",
+    "rarity": "Rare",
+    "effectRule": "每场首次成功配对且本对任一实例本场曾真实翻回时，获得 1 层力量。",
+    "axes": [
+      "Memory",
+      "Strength"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 123,
+    "enum": "V2OldPageBadge",
+    "name": "旧页徽章",
+    "rarity": "Rare",
+    "effectRule": "每场战斗首次真实有效回访时，造成 1 包基础 1 点独立附伤；重铺、洗回不重复触发。",
+    "axes": [
+      "AdditionalDamage",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 124,
+    "enum": "V2StableAnchor",
+    "name": "稳定锚",
+    "rarity": "Epic",
+    "effectRule": "每场首次完整敌人回合结束且双方存活后，在下一玩家回合开始、护甲产盾前获得 2 护甲。",
+    "axes": [
+      "Defense"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 125,
+    "enum": "V2TwinCharm",
+    "name": "双生符",
+    "rarity": "Epic",
+    "effectRule": "每个玩家回合首次成功配对且本对至少一实例有印刷翻开效果时，造成1包基础3点独立附伤。",
+    "axes": [
+      "AdditionalDamage",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 126,
+    "enum": "V2MirrorEcho",
+    "name": "镜像回声",
+    "rarity": "Epic",
+    "effectRule": "每场首次完成带[消耗]牌的成功配对后，本对两张实例均进入弃牌堆而不进入消耗堆；每场仅一次，当次仍算一次消耗配对",
+    "axes": [
+      "Exhaust",
+      "Memory"
+    ],
+    "category": "条件协同"
+  },
+  {
+    "id": 127,
+    "enum": "V2TrailCompass",
+    "name": "沿迹罗盘",
+    "rarity": "Epic",
+    "effectRule": "每个玩家回合首次成功配对且本对任一实例本场曾真实翻回时，获得 4 格挡并造成 1 包基础 2 点独立附伤。",
+    "axes": [
+      "AdditionalDamage",
+      "Defense",
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 128,
+    "enum": "V2BloodTidePrism",
+    "name": "血潮棱镜",
+    "rarity": "Epic",
+    "effectRule": "每对第三次流血状态伤害结算后补1层流血，整对一次。",
+    "axes": [
+      "Bleed"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 129,
+    "enum": "V2VenomHeart",
+    "name": "毒蚀心脏",
+    "rarity": "Epic",
+    "effectRule": "每次敌人行动后，若本次中毒伤害实际发生且敌人仍存活，并且结算前中毒≥3，则额外施加1流血；每敌方行动最多一次",
+    "axes": [
+      "Bleed",
+      "Poison"
+    ],
+    "category": "条件协同"
+  },
+  {
+    "id": 131,
+    "enum": "V2MarchFlag",
+    "name": "叠页行军旗",
+    "rarity": "Epic",
+    "effectRule": "每场实际消耗的前2个整对后，各获得1层力量。",
+    "axes": [
+      "Exhaust",
+      "Strength"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 132,
+    "enum": "V2OmniscientEye",
+    "name": "全知之眼",
+    "rarity": "Boss",
+    "effectRule": "正面牌上限+1；但每个玩家回合首次手动翻开后未成功配对的有效翻牌额外令敌人行动条+1",
+    "axes": [
+      "Memory"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 133,
+    "enum": "V2ChaosCore",
+    "name": "混沌核心",
+    "rarity": "Boss",
+    "effectRule": "每个敌人回合行动结束后，合法随机交换一对相邻背面牌并显示轨迹；本场前 2 次实际交换后，各获得 1 层力量。无合法对时跳过。",
+    "axes": [
+      "Strength"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 134,
+    "enum": "V2MemoryCrown",
+    "name": "记忆王冠",
+    "rarity": "Boss",
+    "effectRule": "每场实际将同名两实例一并送入消耗堆的前2对，各获得1力量和3格挡；整对一次。",
+    "axes": [
+      "Defense",
+      "Exhaust",
+      "Strength"
+    ],
+    "category": "成型强化"
+  },
+  {
+    "id": 135,
+    "enum": "V2BloodPactSheath",
+    "name": "血契剑鞘",
+    "rarity": "Boss",
+    "effectRule": "获取后最大生命永久降低12（当前生命上限同步裁切，至少保留1最大生命）；此后玩家直接攻击每段基础伤害+1、每包卡牌或遗物来源的独立附伤基础伤害+1；不放大流血、中毒、灼烧等状态来源伤害",
+    "axes": [
+      "AdditionalDamage",
+      "Bleed",
+      "Combo",
+      "Poison"
+    ],
+    "category": "条件协同"
+  }
+]
