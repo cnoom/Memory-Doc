@@ -2,6 +2,13 @@
 
 本仓应只保存玩法、系统和内容策划文档，主要位于 `docs/design/`。Unity 工程位于 [MemoryRouge](https://github.com/cnoom/MemoryRouge)。
 
+## 当前目标平台与验收边界（2026-12-03 所有者裁决）
+
+- 《记忆勇者》当前仅面向 Windows PC；暂不考虑 Android/iOS 等移动端移植。
+- Demo 与正式版本以 Windows 为目标，任务书、问题分级及验收矩阵不得将纯移动端适配、触摸真机或移动端构建列为待办、缺陷或交付门槛；此类事项标记 OUT_OF_SCOPE / Not Planned。共通问题仍按 Windows 场景验收。
+- 不为移动端安排专项适配或清理现有触摸实现；未来仅在所有者明确启动移植后重新评估。历史 NOT_VERIFIED 记录保留其原始证据含义，不代表现行验收债务。
+- 平台范围正本见 [项目总览](docs/design/00-项目总览.md)，相关任务见 [MemoryRouge #92](https://github.com/cnoom/MemoryRouge/issues/92)。
+
 ## 美术资源迁移与源仓清理（2026-11-18）
 
 - **美术规范与制作说明正本**：[Memory-Art](https://github.com/cnoom/Memory-Art) 的 `docs/design/`。
