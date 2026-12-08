@@ -1,3 +1,148 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "path": "docs/design/evidence/V7.3-A1-3/full-playmode-1636.xml",
+      "blob_sha": "0fe258af79a2a4bc995cb14e032beb756ee40707",
+      "max_bytes": 7275803,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-A1-3/player-pure-main-1280x720.png",
+      "blob_sha": "1cdf086b7f1fc39013af7d435033237464d143e9",
+      "max_bytes": 2272032,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-A1-Baseline/full-playmode-1655.xml",
+      "blob_sha": "2e56d01185dcfe0ca42f4b79ca3e5f38fff73e85",
+      "max_bytes": 6847907,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-A1-Baseline/heroselect-focused-12.xml",
+      "blob_sha": "b8c72d693aaeff3b6e0f0d982ea1a0ee23248090",
+      "max_bytes": 1123429,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-Balance-05/player/firewall_dialog.png",
+      "blob_sha": "1b81fb6062cd131a655460ab20c354d25cf2c4b6",
+      "max_bytes": 1961844,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-Balance-05/player/firewall_dialog_after_restore.png",
+      "blob_sha": "1b81fb6062cd131a655460ab20c354d25cf2c4b6",
+      "max_bytes": 1961844,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-Balance-05/player/main_menu.png",
+      "blob_sha": "1b81fb6062cd131a655460ab20c354d25cf2c4b6",
+      "max_bytes": 1961844,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-Balance-05/player/player-build-norelay2.log",
+      "blob_sha": "649bd6e15b04d56e53fa1835c82b3c3e4e4ab5df",
+      "max_bytes": 1284655,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-Balance-05/player/player-build-restored.log",
+      "blob_sha": "0e5418f4413e8048a24d07a26e81c9cfe25c9c89",
+      "max_bytes": 1826857,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/battle-ui-graphics.xml",
+      "blob_sha": "9aa9250b3f988c89b467d740cf2532eb02dccc78",
+      "max_bytes": 6603902,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/full-playmode-graphics.log",
+      "blob_sha": "db20bcea01f07728fcc1a9051e54124773a07c2a",
+      "max_bytes": 10812727,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/full-playmode-graphics.xml",
+      "blob_sha": "5aefc9bea6d9c1d7f37d0af6972c29e9a2841a16",
+      "max_bytes": 6993719,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/player-pure-main-1280x720.png",
+      "blob_sha": "feee9070c77b522e6e989a9267edf34d4d5c15b9",
+      "max_bytes": 2272032,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/prepared-1280x720.png",
+      "blob_sha": "5af4de0721af5280248afe274235088b1a7e28ce",
+      "max_bytes": 1511765,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D1-Final/prepared-1920x1080-prefix.png",
+      "blob_sha": "a71a23df7dfaadb32bbb9247e0bb6d778809a324",
+      "max_bytes": 1781405,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D7-E0/player/player-battle-ready.png",
+      "blob_sha": "1c14f6e163d91084d15a63a161b82a2862213fba",
+      "max_bytes": 1519925,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D9/full-playmode-1644-final.xml",
+      "blob_sha": "8cfdb7bca0a06920e98c50aa56c8b6565041828c",
+      "max_bytes": 7032606,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-D9/full-playmode-1644.xml",
+      "blob_sha": "d23ff3aa464d5e30f8c3d4eec96b17b4039cfa22",
+      "max_bytes": 7050629,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/campfire.png",
+      "blob_sha": "cc07ce27da2bd302431c36a23ad0b329074bf8e4",
+      "max_bytes": 1348782,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/forgotten-monarch.png",
+      "blob_sha": "93570c20c70d6891b5be7ff1a27432e155c894c6",
+      "max_bytes": 1901245,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/formal-continue-map.png",
+      "blob_sha": "a32858b9b0b349e6ef0195a397cce53acfef14cd",
+      "max_bytes": 1708873,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/formal-menu-1280x720.png",
+      "blob_sha": "f335cb9a47622649ee1142f9bb372b1f40fd8bc7",
+      "max_bytes": 2272800,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/formal-menu.png",
+      "blob_sha": "34787224bbed4d116ab0e4ca93cc8ef77ab09ba4",
+      "max_bytes": 2211794,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    },
+    {
+      "path": "docs/design/evidence/V7.3-RC/screenshots/reward-exchange.png",
+      "blob_sha": "24b8f68313b10fe7c5aebd0f20f1a4be9bfbbbca",
+      "max_bytes": 1058589,
+      "reason": "2026-12-08 历史验收证据（所有者裁决保留）；精确绑定路径与 Blob SHA"
+    }
+  ]
 }

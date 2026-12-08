@@ -35,8 +35,10 @@ jobs:
           else
             base="${{ github.event.before }}"
             head="${{ github.sha }}"
-            if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
-              base="$(git rev-list --max-parents=0 "$head")"
-            fi
           fi
-          python tools/check_repo_hygiene.py --base "$base" --head "$head"
+          # base 为空、全零或 force-push 后不可达时，脚本会回退为
+          # 全量严格检查，避免只检查 HEAD^ 而漏掉较早提交。
+          python tools/check_repo_hygiene.py \
+            --base "$base" \
+            --head "$head" \
+            --fallback-all-on-missing-base
