@@ -12,3 +12,10 @@ Thumbs.db
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 已迁移至 Memory-Art 的美术资源目录：禁止回流
+# 正本位置见 AGENTS.md 与 docs/repository-boundaries.md
+/Assets/
+/ImageReview/
+/美术资源v1/
+/tools/art/

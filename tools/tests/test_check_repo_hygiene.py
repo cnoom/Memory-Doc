@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""tools/check_repo_hygiene.py 的回归测试。
+
+运行：python -m unittest discover -s tools/tests -v
+"""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "check_repo_hygiene.py"
+MIB = 1024 * 1024
+
+
+class HygieneCheckerTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self._tmp.name)
+        self._git("init", "-q")
+        self._git("config", "user.email", "test@example.com")
+        self._git("config", "user.name", "Test")
+        (self.repo / "README.md").write_text("# test\n", encoding="utf-8")
+        self.base = self._commit("base")
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def _git(self, *args: str) -> str:
+        proc = subprocess.run(
+            ["git", "-C", str(self.repo), *args],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+        )
+        if proc.returncode != 0:
+            raise AssertionError("git %s 失败: %s" % (" ".join(args), proc.stderr))
+        return proc.stdout
+
+    def _commit(self, message: str) -> str:
+        self._git("add", "-A")
+        self._git("commit", "-q", "-m", message)
+        return self._git("rev-parse", "HEAD").strip()
+
+    def _check(self, base: str, head: str) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            [
+                sys.executable,
+                str(SCRIPT),
+                "--repo",
+                str(self.repo),
+                "--base",
+                base,
+                "--head",
+                head,
+            ],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+        )
+
+    def _write(self, relative: str, data: bytes) -> None:
+        path = self.repo / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+
+    def test_small_text_passes(self) -> None:
+        self._write("docs/design/new-note.md", "# 新策划\n".encode("utf-8"))
+        head = self._commit("add note")
+        result = self._check(self.base, head)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("0 个错误", result.stdout)
+
+    def test_forbidden_paths_fail(self) -> None:
+        for path in (
+            "Assets/UI/icon.png",
+            "ImageReview/batches/a.png",
+            "美术资源v1/cards/a.png",
+            "tools/art/scripts/a.py",
+        ):
+            with self.subTest(path=path):
+                self._write(path, b"x")
+                head = self._commit("add forbidden " + path)
+                result = self._check(self.base, head)
+                self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+                self.assertIn("禁止路径回流", result.stdout)
+                # 回滚到基线，避免用例之间互相污染
+                self._git("reset", "-q", "--hard", self.base)
+
+    def test_large_file_fails(self) -> None:
+        self._write("docs/design/large.bin", b"x" * (6 * MIB))
+        head = self._commit("add large")
+        result = self._check(self.base, head)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("文件超限", result.stdout)
+
+    def test_medium_file_warns_only(self) -> None:
+        self._write("docs/design/medium.bin", b"x" * (int(1.5 * MIB)))
+        head = self._commit("add medium")
+        result = self._check(self.base, head)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("文件较大", result.stdout)
+
+    def test_allowlist_exempts_special_attachment(self) -> None:
+        allowlist = (
+            '{"entries": [{"path": "docs/legit.bin", '
+            '"max_bytes": 8388608, "reason": "owner-approved attachment"}]}'
+        )
+        self._write("tools/repo_hygiene_allowlist.json", allowlist.encode("utf-8"))
+        base = self._commit("allowlist")
+        self._write("docs/legit.bin", b"x" * (6 * MIB))
+        head = self._commit("add exempt attachment")
+        result = self._check(base, head)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("0 个错误", result.stdout)
+
+    def test_allowlist_does_not_exempt_forbidden_path(self) -> None:
+        allowlist = (
+            '{"entries": [{"path": "Assets/keep.png", '
+            '"max_bytes": 8388608, "reason": "should not apply"}]}'
+        )
+        self._write("tools/repo_hygiene_allowlist.json", allowlist.encode("utf-8"))
+        base = self._commit("allowlist")
+        self._write("Assets/keep.png", b"x")
+        head = self._commit("add forbidden with allowlist")
+        result = self._check(base, head)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("禁止路径回流", result.stdout)
+
+    def test_deleting_forbidden_path_passes(self) -> None:
+        self._write("Assets/old.png", b"x")
+        with_art = self._commit("add old art")
+        (self.repo / "Assets" / "old.png").unlink()
+        deleted = self._commit("delete old art")
+        result = self._check(with_art, deleted)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_force_added_ignored_large_file_fails(self) -> None:
+        (self.repo / ".gitignore").write_text("*.bin\n", encoding="utf-8")
+        base = self._commit("ignore bin")
+        self._write("docs/forced.bin", b"x" * (6 * MIB))
+        self._git("add", "-f", "docs/forced.bin")
+        self._git("commit", "-q", "-m", "force add")
+        head = self._git("rev-parse", "HEAD").strip()
+        result = self._check(base, head)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("文件超限", result.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()

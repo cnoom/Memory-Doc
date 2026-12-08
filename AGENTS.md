@@ -45,6 +45,16 @@
 
 策划仓与美术仓的最终边界、文件分类、混合文档拆分和清理顺序，统一遵循 [Memory-Art 仓库清理执行规范](https://github.com/cnoom/Memory-Art/blob/main/docs/repository-boundaries-and-cleanup.md)。本仓只保留玩法/系统/内容策划文档及其文本型附件。美术资源、候选审阅、艺术制作脚本和美术专项文档统一在 Memory-Art 维护；不得在本仓恢复或继续维护已迁移副本。
 
+## 三仓边界与仓库体积治理（2026-12-08）
+
+- **三仓职责**：Memory-Doc 是玩法、系统、内容与交互策划正本；Memory-Art 是美术资源、美术规范与美术工具正本；MemoryRouge 是运行时实现正本。三者不得互相复制已迁移的资产，默认以跨仓链接引用。
+- **禁止资源回流**：`Assets/`、`ImageReview/`、`美术资源v1/`、`tools/art/` 已迁移至 Memory-Art，禁止在 Memory-Doc 重新提交。CI 与 `tools/check_repo_hygiene.py` 会检查包括强制加入（`git add -f`）在内的新增/修改文件。
+- **提交范围**：AI 提交必须限定于当前任务涉及的文件；不得顺手提交无关文件、临时产物或批量生成结果。
+- **体积规则**：新增/修改文件 >1 MiB 警告、>5 MiB 默认拒绝；确需提交的文本附件在 `tools/repo_hygiene_allowlist.json` 中逐项豁免并写明理由。仓库 pack >50 MiB 时应启动专项检查。
+- **历史治理**：普通任务禁止重写 Git 历史；仓库级历史清理须由所有者单独授权并按 Issue 流程执行。
+- **分支策略**：远端长期仅保留 `master`；临时分支在任务完成、合并验收且确认无剩余工作后删除。
+- **克隆策略**：仅需最新策划的常规 AI 工作区优先使用浅克隆：`git clone --depth=1 --single-branch --branch master https://github.com/cnoom/Memory-Doc.git`；需要历史追溯或仓库治理时使用完整克隆。历史重写后，旧的全量克隆须重新克隆，不能直接 `pull` 后 `push`。
+
 ## 个人策划记录（轻量工作台）
 
 - [问题池](docs/backlog/问题池.md)：已观察到的问题；[灵感池](docs/backlog/灵感池.md)：新想法及优化建议；[开发待办](docs/backlog/开发待办.md)：用户已确认需要实施的事项。
