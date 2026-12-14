@@ -4855,6 +4855,1495 @@
       ]
     }
   ],
+  "enemyProfilesV74": {
+    "designBasis": "88a6091763cbd866ab192b6d23e600fb5a281f6a",
+    "implementationCommit": "19dc25b",
+    "reviewDate": "2026-12-14",
+    "normalFloorBands": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        9,
+        15
+      ]
+    ],
+    "verification": "Unity 运行时配置导出与定稿 HP、章、意图顺序、数值和阈值逐项一致。PlayMode 验证 Boss 阶段边界、跳阶与行动重置。真人复测待完成。",
+    "profiles": [
+      {
+        "id": "goblin",
+        "name": "哥林布",
+        "tier": "normal",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              45,
+              50,
+              55
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 7,
+                "strikes": 1
+              },
+              {
+                "type": "strengthen",
+                "threshold": 4,
+                "amount": 1
+              }
+            ],
+            "passives": [
+              {
+                "id": "怯懦",
+                "trigger": "HpBelow",
+                "effect": "Cower",
+                "threshold": 1,
+                "percent": 50,
+                "count": 99,
+                "maxPerCycle": 1
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              65,
+              70,
+              75
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 9,
+                "strikes": 1
+              },
+              {
+                "type": "strengthen",
+                "threshold": 4,
+                "amount": 1
+              }
+            ],
+            "passives": [
+              {
+                "id": "狡诈",
+                "trigger": "InvalidFlip",
+                "effect": "CunningBlock",
+                "threshold": 3,
+                "percent": 0,
+                "count": 3,
+                "maxPerCycle": null
+              },
+              {
+                "id": "怯懦",
+                "trigger": "HpBelow",
+                "effect": "Cower",
+                "threshold": 1,
+                "percent": 50,
+                "count": 99,
+                "maxPerCycle": 1
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              85,
+              90,
+              95
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 5,
+                "strikes": 2
+              },
+              {
+                "type": "strengthen",
+                "threshold": 4,
+                "amount": 1
+              }
+            ],
+            "passives": [
+              {
+                "id": "狡诈",
+                "trigger": "InvalidFlip",
+                "effect": "CunningBlock",
+                "threshold": 3,
+                "percent": 0,
+                "count": 3,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "chaos-slime",
+        "name": "混乱史莱姆",
+        "tier": "normal",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              40,
+              45,
+              50
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "swapTwo",
+                "threshold": 4,
+                "amount": 2
+              },
+              {
+                "type": "rest",
+                "threshold": 4
+              }
+            ],
+            "passives": [
+              {
+                "id": "毒性黏液",
+                "trigger": "InvalidFlip",
+                "effect": "PlayerPoison",
+                "threshold": 3,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              60,
+              65,
+              70
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "swapTwo",
+                "threshold": 4,
+                "amount": 2
+              },
+              {
+                "type": "rest",
+                "threshold": 3
+              }
+            ],
+            "passives": [
+              {
+                "id": "毒性黏液",
+                "trigger": "InvalidFlip",
+                "effect": "PlayerPoison",
+                "threshold": 4,
+                "percent": 0,
+                "count": 2,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              80,
+              85,
+              90
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "swapTwo",
+                "threshold": 3,
+                "amount": 2
+              },
+              {
+                "type": "rest",
+                "threshold": 3
+              }
+            ],
+            "passives": [
+              {
+                "id": "毒性黏液",
+                "trigger": "InvalidFlip",
+                "effect": "PlayerPoison",
+                "threshold": 4,
+                "percent": 0,
+                "count": 2,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "barbarian",
+        "name": "蛮族战士",
+        "tier": "normal",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              50,
+              55,
+              60
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 5,
+                "damage": 2,
+                "strikes": 2
+              }
+            ],
+            "passives": [
+              {
+                "id": "自损",
+                "trigger": "CardRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": 1
+              },
+              {
+                "id": "狂暴",
+                "trigger": "HpLost",
+                "effect": "GainStrength",
+                "threshold": 10,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              70,
+              75,
+              80
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 5,
+                "damage": 2,
+                "strikes": 2
+              }
+            ],
+            "passives": [
+              {
+                "id": "自损",
+                "trigger": "CardRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": 1
+              },
+              {
+                "id": "狂暴",
+                "trigger": "HpLost",
+                "effect": "GainStrength",
+                "threshold": 9,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              90,
+              95,
+              100
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 5,
+                "damage": 2,
+                "strikes": 2
+              }
+            ],
+            "passives": [
+              {
+                "id": "自损",
+                "trigger": "CardRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": 1
+              },
+              {
+                "id": "狂暴",
+                "trigger": "HpLost",
+                "effect": "GainStrength",
+                "threshold": 8,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "corrupted-bud",
+        "name": "腐化花蕾",
+        "tier": "normal",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              45,
+              50,
+              55
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 6,
+                "strikes": 1
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 1,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [
+              {
+                "id": "腐化弱点",
+                "trigger": "OwnVirusRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 3,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              65,
+              70,
+              75
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 8,
+                "strikes": 1
+              },
+              {
+                "type": "pollute",
+                "threshold": 4,
+                "amount": 1,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [
+              {
+                "id": "腐化弱点",
+                "trigger": "OwnVirusRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 4,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              85,
+              90,
+              95
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 2,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [
+              {
+                "id": "腐化弱点",
+                "trigger": "OwnVirusRevealed",
+                "effect": "SelfDamage",
+                "threshold": 1,
+                "percent": 0,
+                "count": 5,
+                "maxPerCycle": null
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "phantom",
+        "name": "幻影",
+        "tier": "normal",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              45,
+              50,
+              55
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 6,
+                "strikes": 1
+              },
+              {
+                "type": "seal",
+                "threshold": 5,
+                "amount": 1
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              65,
+              70,
+              75
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 8,
+                "strikes": 1
+              },
+              {
+                "type": "seal",
+                "threshold": 5,
+                "amount": 1
+              },
+              {
+                "type": "Charge",
+                "threshold": 5,
+                "amount": 3
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              85,
+              90,
+              95
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              },
+              {
+                "type": "seal",
+                "threshold": 4,
+                "amount": 1
+              },
+              {
+                "type": "Charge",
+                "threshold": 5,
+                "amount": 4
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "ink-spirit",
+        "name": "乱序墨灵",
+        "tier": "normal",
+        "homeChapter": 2,
+        "profiles": [
+          {
+            "chapter": 2,
+            "hp": [
+              65,
+              70,
+              75
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 8,
+                "strikes": 1
+              },
+              {
+                "type": "CycleThree",
+                "threshold": 5,
+                "amount": 3
+              },
+              {
+                "type": "Defend",
+                "threshold": 5,
+                "amount": 5
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              85,
+              90,
+              95
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              },
+              {
+                "type": "CycleThree",
+                "threshold": 4,
+                "amount": 3
+              },
+              {
+                "type": "Defend",
+                "threshold": 5,
+                "amount": 7
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "frost-archivist",
+        "name": "霜封典官",
+        "tier": "normal",
+        "homeChapter": 2,
+        "profiles": [
+          {
+            "chapter": 2,
+            "hp": [
+              70,
+              75,
+              80
+            ],
+            "initialArmor": 1,
+            "intentCycle": [
+              {
+                "type": "Armor",
+                "threshold": 5,
+                "amount": 2
+              },
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 8,
+                "strikes": 1
+              },
+              {
+                "type": "Weaken",
+                "threshold": 5,
+                "amount": 1
+              },
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 8,
+                "strikes": 1
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              90,
+              95,
+              100
+            ],
+            "initialArmor": 2,
+            "intentCycle": [
+              {
+                "type": "Armor",
+                "threshold": 5,
+                "amount": 2
+              },
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              },
+              {
+                "type": "Weaken",
+                "threshold": 4,
+                "amount": 1
+              },
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "memory-echo",
+        "name": "蚀忆回响",
+        "tier": "normal",
+        "homeChapter": 3,
+        "profiles": [
+          {
+            "chapter": 3,
+            "hp": [
+              85,
+              90,
+              95
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              },
+              {
+                "type": "Charge",
+                "threshold": 5,
+                "amount": 4
+              },
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 10,
+                "strikes": 1
+              }
+            ],
+            "passives": [
+              {
+                "id": "错忆",
+                "trigger": "InvalidFlip",
+                "effect": "PlayerVulnerable",
+                "threshold": 4,
+                "percent": 0,
+                "count": 1,
+                "maxPerCycle": 1
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "faded-zealot",
+        "name": "褪色狂徒",
+        "tier": "normal",
+        "homeChapter": 3,
+        "profiles": [
+          {
+            "chapter": 3,
+            "hp": [
+              90,
+              95,
+              100
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 11,
+                "strikes": 1
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 11,
+                "strikes": 1
+              },
+              {
+                "type": "strengthen",
+                "threshold": 6,
+                "amount": 1
+              }
+            ],
+            "passives": [
+              {
+                "id": "残血狂热",
+                "trigger": "HpBelow",
+                "effect": "FadedFervor",
+                "threshold": 1,
+                "percent": 50,
+                "count": 2,
+                "maxPerCycle": 1
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "twinblade-executor",
+        "name": "双刃执行者",
+        "tier": "elite",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              85
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "Charge",
+                "threshold": 6,
+                "amount": 4
+              },
+              {
+                "type": "attack",
+                "threshold": 8,
+                "damage": 5,
+                "strikes": 2
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 5,
+                "strikes": 2
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              115
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "Charge",
+                "threshold": 6,
+                "amount": 5
+              },
+              {
+                "type": "attack",
+                "threshold": 8,
+                "damage": 7,
+                "strikes": 2
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 7,
+                "strikes": 2
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              145
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "Charge",
+                "threshold": 5,
+                "amount": 6
+              },
+              {
+                "type": "attack",
+                "threshold": 8,
+                "damage": 8,
+                "strikes": 2
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 8,
+                "strikes": 2
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "memory-thief",
+        "name": "记忆窃贼",
+        "tier": "elite",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              75
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 7,
+                "strikes": 1
+              },
+              {
+                "type": "swapTwo",
+                "threshold": 5,
+                "amount": 2
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 1,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 2,
+            "hp": [
+              105
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 9,
+                "strikes": 1
+              },
+              {
+                "type": "swapTwo",
+                "threshold": 5,
+                "amount": 2
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 1,
+                "virus": "记忆尘埃"
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              135
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 6,
+                "damage": 11,
+                "strikes": 1
+              },
+              {
+                "type": "CycleThree",
+                "threshold": 5,
+                "amount": 3
+              },
+              {
+                "type": "pollute",
+                "threshold": 4,
+                "amount": 1,
+                "virus": "记忆尘埃"
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "sunken-steward",
+        "name": "沉没总管",
+        "tier": "elite",
+        "homeChapter": 2,
+        "profiles": [
+          {
+            "chapter": 2,
+            "hp": [
+              112
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 11,
+                "strikes": 1
+              },
+              {
+                "type": "CycleThree",
+                "threshold": 5,
+                "amount": 3
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 11,
+                "strikes": 1
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 2,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          },
+          {
+            "chapter": 3,
+            "hp": [
+              145
+            ],
+            "initialArmor": 0,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 13,
+                "strikes": 1
+              },
+              {
+                "type": "CycleThree",
+                "threshold": 4,
+                "amount": 3
+              },
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 13,
+                "strikes": 1
+              },
+              {
+                "type": "pollute",
+                "threshold": 5,
+                "amount": 2,
+                "virus": "腐化种子"
+              }
+            ],
+            "passives": [],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "hollow-crown-guard",
+        "name": "空冕卫士",
+        "tier": "elite",
+        "homeChapter": 3,
+        "profiles": [
+          {
+            "chapter": 3,
+            "hp": [
+              160
+            ],
+            "initialArmor": 3,
+            "intentCycle": [
+              {
+                "type": "attack",
+                "threshold": 7,
+                "damage": 14,
+                "strikes": 1
+              },
+              {
+                "type": "Defend",
+                "threshold": 5,
+                "amount": 10
+              },
+              {
+                "type": "seal",
+                "threshold": 5,
+                "amount": 1
+              },
+              {
+                "type": "attack",
+                "threshold": 8,
+                "damage": 7,
+                "strikes": 2
+              }
+            ],
+            "passives": [
+              {
+                "id": "破冕",
+                "trigger": "HpBelow",
+                "effect": "BreakCrown",
+                "threshold": 1,
+                "percent": 50,
+                "count": 2,
+                "maxPerCycle": 1
+              }
+            ],
+            "phaseSwitchHp": null,
+            "phases": null
+          }
+        ]
+      },
+      {
+        "id": "memory-devourer",
+        "name": "记忆吞噬者",
+        "tier": "boss",
+        "homeChapter": 1,
+        "profiles": [
+          {
+            "chapter": 1,
+            "hp": [
+              180
+            ],
+            "initialArmor": 0,
+            "intentCycle": null,
+            "passives": null,
+            "phaseSwitchHp": [
+              108,
+              54
+            ],
+            "phases": [
+              {
+                "name": "遗忘",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 10,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "swapTwo",
+                    "threshold": 5,
+                    "amount": 2
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 10,
+                    "strikes": 1
+                  }
+                ],
+                "passives": [
+                  {
+                    "id": "遗忘错位",
+                    "trigger": "InvalidFlip",
+                    "effect": "SwapTwo",
+                    "threshold": 3,
+                    "percent": 0,
+                    "count": 1,
+                    "maxPerCycle": 1
+                  }
+                ]
+              },
+              {
+                "name": "封锁",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 12,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "seal",
+                    "threshold": 5,
+                    "amount": 1
+                  },
+                  {
+                    "type": "Defend",
+                    "threshold": 5,
+                    "amount": 6
+                  }
+                ],
+                "passives": []
+              },
+              {
+                "name": "侵蚀",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 7,
+                    "strikes": 2
+                  },
+                  {
+                    "type": "pollute",
+                    "threshold": 5,
+                    "amount": 1,
+                    "virus": "虚空裂痕"
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 14,
+                    "strikes": 1
+                  }
+                ],
+                "passives": [
+                  {
+                    "id": "遗忘错位",
+                    "trigger": "InvalidFlip",
+                    "effect": "SwapTwo",
+                    "threshold": 3,
+                    "percent": 0,
+                    "count": 1,
+                    "maxPerCycle": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sunken-warden",
+        "name": "沉沦典狱",
+        "tier": "boss",
+        "homeChapter": 2,
+        "profiles": [
+          {
+            "chapter": 2,
+            "hp": [
+              240
+            ],
+            "initialArmor": 0,
+            "intentCycle": null,
+            "passives": null,
+            "phaseSwitchHp": [
+              144,
+              72
+            ],
+            "phases": [
+              {
+                "name": "守典",
+                "intentCycle": [
+                  {
+                    "type": "Armor",
+                    "threshold": 5,
+                    "amount": 2
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 12,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "CycleThree",
+                    "threshold": 5,
+                    "amount": 3
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 12,
+                    "strikes": 1
+                  }
+                ],
+                "passives": []
+              },
+              {
+                "name": "禁制",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 14,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "seal",
+                    "threshold": 5,
+                    "amount": 1
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 7,
+                    "strikes": 2
+                  },
+                  {
+                    "type": "Weaken",
+                    "threshold": 5,
+                    "amount": 1
+                  }
+                ],
+                "passives": []
+              },
+              {
+                "name": "沉沦",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 16,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "pollute",
+                    "threshold": 5,
+                    "amount": 2,
+                    "virus": "腐化种子"
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 8,
+                    "strikes": 2
+                  },
+                  {
+                    "type": "strengthen",
+                    "threshold": 5,
+                    "amount": 1
+                  }
+                ],
+                "passives": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "forgotten-monarch",
+        "name": "遗忘君王",
+        "tier": "boss",
+        "homeChapter": 3,
+        "profiles": [
+          {
+            "chapter": 3,
+            "hp": [
+              320
+            ],
+            "initialArmor": 2,
+            "intentCycle": null,
+            "passives": null,
+            "phaseSwitchHp": [
+              192,
+              96
+            ],
+            "phases": [
+              {
+                "name": "王权",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 15,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "Defend",
+                    "threshold": 5,
+                    "amount": 10
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 15,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "Armor",
+                    "threshold": 5,
+                    "amount": 2
+                  }
+                ],
+                "passives": []
+              },
+              {
+                "name": "衰落",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 7,
+                    "damage": 8,
+                    "strikes": 2
+                  },
+                  {
+                    "type": "Expose",
+                    "threshold": 5,
+                    "amount": 1
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 16,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "strengthen",
+                    "threshold": 5,
+                    "amount": 1
+                  }
+                ],
+                "passives": [
+                  {
+                    "id": "残王之怒",
+                    "trigger": "PhaseEntry",
+                    "effect": "GainStrength",
+                    "threshold": 1,
+                    "percent": 0,
+                    "count": 2,
+                    "maxPerCycle": 1
+                  }
+                ]
+              },
+              {
+                "name": "终局",
+                "intentCycle": [
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 9,
+                    "strikes": 2
+                  },
+                  {
+                    "type": "pollute",
+                    "threshold": 5,
+                    "amount": 1,
+                    "virus": "虚空裂痕"
+                  },
+                  {
+                    "type": "attack",
+                    "threshold": 6,
+                    "damage": 18,
+                    "strikes": 1
+                  },
+                  {
+                    "type": "Charge",
+                    "threshold": 5,
+                    "amount": 5
+                  }
+                ],
+                "passives": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "chapters": [
     {
       "number": 1,
