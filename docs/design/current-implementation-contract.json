@@ -4857,7 +4857,7 @@
   ],
   "enemyProfilesV74": {
     "designBasis": "88a6091763cbd866ab192b6d23e600fb5a281f6a",
-    "implementationCommit": "0c53ef5",
+    "implementationCommit": "2bd4161",
     "reviewDate": "2026-12-14",
     "normalFloorBands": [
       [
@@ -4873,7 +4873,7 @@
         15
       ]
     ],
-    "verification": "Unity 运行时配置导出与定稿 HP、章、意图顺序、数值和阈值逐项一致。PlayMode 验证 Boss 九个阶段的完整意图循环、阶段边界、跳阶与行动重置。真人复测待完成。",
+    "verification": "Unity 运行时配置导出与定稿章节、楼层生命、初始护甲、被动参数及意图逐项一致。PlayMode 验证 Boss 九个阶段的完整意图循环、阶段边界、跳阶与行动重置，核验看破只响应特殊意图。真人复测待完成。",
     "profiles": [
       {
         "id": "goblin",
