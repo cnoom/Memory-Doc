@@ -4106,39 +4106,39 @@
     {
       "id": "goblin",
       "name": "哥林布",
-      "maxHp": 38,
+      "maxHp": 50,
       "gaugeThreshold": 7,
       "tier": "normal",
       "homeChapter": 1,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 8
+          "damage": 6
         },
         {
           "type": "attack",
-          "damage": 8
+          "damage": 6
         }
       ]
     },
     {
       "id": "chaos-slime",
       "name": "混乱史莱姆",
-      "maxHp": 35,
+      "maxHp": 46,
       "gaugeThreshold": 8,
       "tier": "normal",
       "homeChapter": 1,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 6
+          "damage": 5
         },
         {
           "type": "charge"
         },
         {
           "type": "attack",
-          "damage": 6
+          "damage": 5
         }
       ],
       "abilities": [],
@@ -4154,7 +4154,7 @@
     {
       "id": "barbarian",
       "name": "蛮族战士",
-      "maxHp": 45,
+      "maxHp": 56,
       "gaugeThreshold": 5,
       "tier": "normal",
       "homeChapter": 1,
@@ -4165,7 +4165,7 @@
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 7
+          "damage": 5
         }
       ],
       "abilities": [
@@ -4177,14 +4177,14 @@
     {
       "id": "corrupted-bud",
       "name": "腐化花蕾",
-      "maxHp": 40,
+      "maxHp": 52,
       "gaugeThreshold": 8,
       "tier": "normal",
       "homeChapter": 1,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 7
+          "damage": 5
         },
         {
           "type": "charge"
@@ -4205,7 +4205,7 @@
     {
       "id": "phantom",
       "name": "幻影",
-      "maxHp": 42,
+      "maxHp": 54,
       "gaugeThreshold": 8,
       "tier": "normal",
       "homeChapter": 1,
@@ -4216,14 +4216,14 @@
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 7
+          "damage": 5
         },
         {
           "type": "charge"
         },
         {
           "type": "attack",
-          "damage": 7
+          "damage": 5
         }
       ],
       "abilities": [],
@@ -4240,21 +4240,21 @@
     {
       "id": "ink-spirit",
       "name": "乱序墨灵",
-      "maxHp": 50,
+      "maxHp": 60,
       "gaugeThreshold": 8,
       "tier": "normal",
       "homeChapter": 2,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 9
+          "damage": 7
         },
         {
           "type": "charge"
         },
         {
           "type": "attack",
-          "damage": 9
+          "damage": 7
         }
       ],
       "abilities": [],
@@ -4270,14 +4270,14 @@
     {
       "id": "frost-archivist",
       "name": "霜封典官",
-      "maxHp": 54,
+      "maxHp": 66,
       "gaugeThreshold": 7,
       "tier": "normal",
       "homeChapter": 2,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 10
+          "damage": 8
         },
         {
           "type": "special",
@@ -4289,7 +4289,7 @@
         },
         {
           "type": "attack",
-          "damage": 10
+          "damage": 8
         }
       ],
       "abilities": [
@@ -4301,14 +4301,14 @@
     {
       "id": "memory-echo",
       "name": "蚀忆回响",
-      "maxHp": 72,
+      "maxHp": 86,
       "gaugeThreshold": 8,
       "tier": "normal",
       "homeChapter": 3,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 12
+          "damage": 10
         },
         {
           "type": "special",
@@ -4320,7 +4320,7 @@
         },
         {
           "type": "attack",
-          "damage": 12
+          "damage": 10
         }
       ],
       "abilities": [
@@ -4332,18 +4332,18 @@
     {
       "id": "faded-zealot",
       "name": "褪色狂徒",
-      "maxHp": 78,
+      "maxHp": 94,
       "gaugeThreshold": 9,
       "tier": "normal",
       "homeChapter": 3,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 13
+          "damage": 11
         },
         {
           "type": "attack",
-          "damage": 13
+          "damage": 11
         }
       ],
       "abilities": [
@@ -4363,7 +4363,7 @@
     {
       "id": "twinblade-executor",
       "name": "双刃执行者",
-      "maxHp": 85,
+      "maxHp": 96,
       "gaugeThreshold": 10,
       "tier": "elite",
       "homeChapter": 1,
@@ -4373,12 +4373,12 @@
         },
         {
           "type": "attack",
-          "damage": 10,
+          "damage": 8,
           "strikes": 2
         },
         {
           "type": "attack",
-          "damage": 10,
+          "damage": 8,
           "strikes": 2
         }
       ],
@@ -4394,21 +4394,21 @@
     {
       "id": "memory-thief",
       "name": "记忆窃贼",
-      "maxHp": 75,
+      "maxHp": 84,
       "gaugeThreshold": 8,
       "tier": "elite",
       "homeChapter": 1,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 8
+          "damage": 6
         },
         {
           "type": "charge"
         },
         {
           "type": "attack",
-          "damage": 8
+          "damage": 6
         },
         {
           "type": "charge"
@@ -4429,14 +4429,14 @@
     {
       "id": "sunken-steward",
       "name": "沉没总管",
-      "maxHp": 112,
+      "maxHp": 126,
       "gaugeThreshold": 9,
       "tier": "elite",
       "homeChapter": 2,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 13
+          "damage": 11
         },
         {
           "type": "special",
@@ -4448,7 +4448,7 @@
         },
         {
           "type": "attack",
-          "damage": 13
+          "damage": 11
         },
         {
           "type": "special",
@@ -4477,14 +4477,14 @@
     {
       "id": "hollow-crown-guard",
       "name": "空冕卫士",
-      "maxHp": 160,
+      "maxHp": 180,
       "gaugeThreshold": 9,
       "tier": "elite",
       "homeChapter": 3,
       "intentCycle": [
         {
           "type": "attack",
-          "damage": 16
+          "damage": 13
         },
         {
           "type": "special",
@@ -4496,7 +4496,7 @@
         },
         {
           "type": "attack",
-          "damage": 16
+          "damage": 13
         }
       ],
       "abilities": [
@@ -4511,12 +4511,12 @@
     {
       "id": "memory-devourer",
       "name": "记忆吞噬者",
-      "maxHp": 180,
+      "maxHp": 190,
       "tier": "boss",
       "homeChapter": 1,
       "phaseSwitchHp": [
-        108,
-        54
+        114,
+        57
       ],
       "phases": [
         {
@@ -4524,14 +4524,14 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 12
+              "damage": 10
             },
             {
               "type": "charge"
             },
             {
               "type": "attack",
-              "damage": 12
+              "damage": 10
             }
           ],
           "abilities": [],
@@ -4550,7 +4550,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 14
+              "damage": 12
             },
             {
               "type": "special",
@@ -4562,7 +4562,7 @@
             },
             {
               "type": "attack",
-              "damage": 14
+              "damage": 12
             }
           ],
           "abilities": [
@@ -4585,7 +4585,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 16
+              "damage": 13
             },
             {
               "type": "special",
@@ -4597,7 +4597,7 @@
             },
             {
               "type": "attack",
-              "damage": 16
+              "damage": 13
             }
           ],
           "abilities": [
@@ -4629,7 +4629,7 @@
     {
       "id": "sunken-warden",
       "name": "沉沦典狱",
-      "maxHp": 240,
+      "maxHp": 250,
       "tier": "boss",
       "homeChapter": 2,
       "strengthening": {
@@ -4637,8 +4637,8 @@
         "strengthStacks": 1
       },
       "phaseSwitchHp": [
-        144,
-        72
+        150,
+        75
       ],
       "phases": [
         {
@@ -4646,7 +4646,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 14
+              "damage": 12
             },
             {
               "type": "special",
@@ -4658,7 +4658,7 @@
             },
             {
               "type": "attack",
-              "damage": 14
+              "damage": 12
             }
           ],
           "abilities": [
@@ -4672,7 +4672,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 17
+              "damage": 14
             },
             {
               "type": "special",
@@ -4687,7 +4687,7 @@
             },
             {
               "type": "attack",
-              "damage": 17
+              "damage": 14
             }
           ],
           "abilities": [
@@ -4704,7 +4704,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 20
+              "damage": 16
             },
             {
               "type": "special",
@@ -4725,7 +4725,7 @@
             },
             {
               "type": "attack",
-              "damage": 20
+              "damage": 16
             }
           ],
           "abilities": [
@@ -4748,12 +4748,12 @@
     {
       "id": "forgotten-monarch",
       "name": "遗忘君王",
-      "maxHp": 320,
+      "maxHp": 340,
       "tier": "boss",
       "homeChapter": 3,
       "phaseSwitchHp": [
-        192,
-        96
+        204,
+        102
       ],
       "phases": [
         {
@@ -4761,7 +4761,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 18
+              "damage": 15
             },
             {
               "type": "special",
@@ -4773,7 +4773,7 @@
             },
             {
               "type": "attack",
-              "damage": 18
+              "damage": 15
             }
           ],
           "abilities": [
@@ -4787,7 +4787,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 21
+              "damage": 17
             },
             {
               "type": "special",
@@ -4799,7 +4799,7 @@
             },
             {
               "type": "attack",
-              "damage": 21
+              "damage": 17
             }
           ],
           "abilities": [
@@ -4816,7 +4816,7 @@
           "intentCycle": [
             {
               "type": "attack",
-              "damage": 24
+              "damage": 20
             },
             {
               "type": "special",
@@ -4834,7 +4834,7 @@
             },
             {
               "type": "attack",
-              "damage": 24
+              "damage": 20
             }
           ],
           "abilities": [
@@ -4856,6 +4856,7 @@
     }
   ],
   "enemyProfilesV74": {
+    "scope": "profiles 记录 V7.4 正式战斗配置。enemies 对应 Unity 仍加载的基础表，供敌人身份及旧机制兼容路径核对。",
     "designBasis": "88a6091763cbd866ab192b6d23e600fb5a281f6a",
     "implementationCommit": "2bd4161",
     "reviewDate": "2026-12-14",
@@ -6485,7 +6486,8 @@
     "RelicPriceRare": 130,
     "RelicPriceEpic": 180,
     "ExpansionBasePrice": 100,
-    "ExpansionPriceStep": 50
+    "ExpansionPriceStep": 50,
+    "HealingPrice": 50
   },
   "artReuse": {
     "学术直觉": "CardAbilityXueshuzhijue",
